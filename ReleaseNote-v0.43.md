@@ -1,7 +1,7 @@
-# ※Important Notice※
-The errors in VRM output from earlier versions (UniVRM 0.41 and before) have been fixed since v0.42, but this fix comes along with the following impacts:  
+# ※Important Information※
+The errors in VRM output from earlier versions (UniVRM 0.41 and before) have been fixed since v0.42. However, this fix comes along with the following impact:  
 
-* The exported VRM data in v0.42 or later cannot be imported correctly in the earlier versions.
+* The exported VRM data in v0.42 or later cannot be imported correctly in the earlier versions
 
 When exporting VRM data using UniVRM, please check which version you use to make VRM model.
 If you are using UniVRM to import VRM data, please update UniVRM to the latest version as soon as you can.
@@ -25,9 +25,9 @@ In v0.42, BlendShape.Clips will not be saved if you try to save clips in the fol
 This issue has been fixed in v0.43.
 
 ## How to restore empty BlendShape resulted by v0.42:
-Either ways described below can restore BlendShape clips once UniVRM is updated to v0.43.
+Either way described below can restore BlendShape clips once UniVRM is updated to v0.43.
 
-1. Rigth click VRM file and select Reimport.
+1. Right click VRM file and select Reimport.
 
 ![reimport](https://user-images.githubusercontent.com/68057/45142534-c11ef180-b1f3-11e8-9251-23e15486632c.png)
 
@@ -36,8 +36,8 @@ Either ways described below can restore BlendShape clips once UniVRM is updated 
 ![restore](https://user-images.githubusercontent.com/68057/45142411-70a79400-b1f3-11e8-9d0f-b50108b0a8a6.png)
 
 ↑ Click the gear icon on the top and select `Restore`.
-The set BlendShape clips will be back (the BlendShape clips in the same folder).
+The BlendShape clips set before will be back (the BlendShape clips in the same folder).
 
 # Other Fixes:
-* Normal map transformation fix at runtime loading: https://github.com/ousttrue/UniGLTF/issues/21
-* Add argument: VRMSpringBone.Setup(force)https://github.com/dwango/UniVRM/commit/b99e7cb9a47de77280eece57d6ed5e7718e848db
+* Normal map conversion fix at runtime loading: https://github.com/ousttrue/UniGLTF/issues/21
+* Added the argument: VRMSpringBone.Setup(force)https://github.com/dwango/UniVRM/commit/b99e7cb9a47de77280eece57d6ed5e7718e848db
