@@ -1,7 +1,7 @@
-# ※Important Notice※
-The errors in VRM output from earlier versions (UniVRM 0.41 and before) have been fixed in v0.42, but this fix comes along with the following impacts:  
+# ※Important Information※
+The errors in VRM output from earlier versions (UniVRM 0.41 and before) have been fixed in v0.42. However, this fix comes along with the following impact:  
 
-* The exported VRM data in v0.42 or later cannot be imported correctly in the earlier versions.
+* The exported VRM data in v0.42 or later cannot be imported correctly in the earlier versions
 
 When exporting VRM data using UniVRM, please check which version you use to make VRM model.
 If you are using UniVRM to import VRM data, please update UniVRM to the latest version as soon as you can.
@@ -29,11 +29,11 @@ This change influences both import and export.
 
 |                    |VRM's UV in v0.41 and before|VRM's UV from v0.42|
 |--------------------|----------------------|------------------------|
-|Importer in UniVRM-0.41 and before |〇 (negative x negative = positive) |× (positive x negative) = negative |
+|Importer in UniVRM-0.41 and before |〇 (negative x negative = positive) |× (positive x negative = negative) |
 |Importer from UniVRM-0.42 |〇              |〇            |
 |General GLTF loader |×                     |〇                      |
 
-* To developers: please update UniVRM to v0.42 as soon as possible
+* To developers: please update UniVRM to v0.42 as soon as possible.
 * We created a judger based on the string `UniGLTF-1.16 (v0.42)` in GLTF `/assets/generator` in importer to detect whether a VRM model is made by the version before 0.42. For v0.42, it can import VRM model correctly.
 
 # Tangents Bugs Fix:
@@ -45,15 +45,15 @@ It influences the use of normal map.
 ## Tangents processing modification: 
 * Tangents can be calculated and generated from Normal and UV
 * The differences of coordinate axes between GLTF and Unity can be absorbed
-* File size can be decreased if Tangents is not recorded.
+* File size can be decreased if Tangents is not recorded
 
-Based on these reasons above, we decided not to export Tangents.
+Based on the reasons above, we decided not to export Tangents.
 (If any problem occurs, please let us know through https://github.com/ousttrue/UniGLTF/issues)
 
 # GLTF Improvement:
 
 ## `/bufferViews/*/byteStride`will not output
-It seems necessary for outputting interleaved vbo format in OpenGL, but not for our case.
+It seems necessary for outputting OpenGL's interleaved vbo format:
 
 ```cs
 // Example of interleaved format
