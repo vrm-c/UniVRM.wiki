@@ -1,10 +1,10 @@
-# ※Important Notice※
+# ※Important Information※
 # Major Updates:
 * [Exporter] Corrected exported normal map (for DXT5)
-* [Exporter] Fixed gone material parameters when exporting VRM at runtime (for ShaderProperty that cannot be enumerated)
-* [BlendShape] Fixed the bug that the list was gone when BlendShapeClip was deleted
+* [Exporter] Fixed bugs that material parameters were gone when exporting VRM at runtime (for ShaderProperty that cannot be enumerated)
+* [BlendShape] Fixed bugs that the list was missing when BlendShapeClip was deleted
 * [BlendShape] Manipulation of UV value of Material Animation
-* [BLendShape] Added the function to move horizontally with MainTex_ST_S / move vertically with Matex_ST_T
+* [BLendShape] Added a function to move horizontally with MainTex_ST_S / move vertically with Matex_ST_T
 * [BLendShape] When adding new BlendShapeClip, the file name can be put into BlendShapeName
 * [SpringBoneColliderGroup] Enhanced NullCheck
 
@@ -15,7 +15,7 @@
 * [Editor] Added UnitTest
 
 # API Updates:
-* [Importer] Added argument: show. Now you can choose to undisplay VRM model when VrmImporter.LoadVrmAsync is ended. 
+* [Importer] Added the argument: show. Now you can choose to undisplay VRM model when VrmImporter.LoadVrmAsync is ended
 * [Importer] Extended code that relies on unpacking textures in the same path as glb                    
 * [Importer] Change Task's version check from `UNITY_2018_1_OR_NEWER` to `UNITY_2017_1_OR_NEWER`
 * [Exporter] Organized interface
