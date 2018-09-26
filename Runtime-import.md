@@ -1,18 +1,24 @@
 # Sync
 
 ```cs
-    Debug.LogFormat("{0}", path);
-    var context = new VRMImporterContext();
+var bytes = File.ReadAllBytes(path);
+// なんらかの方法でByte列を得る
 
-    var file = File.ReadAllBytes(path);
-    context.ParseGlb(file);
+var context = new VRMImporterContext();
 
-    m_texts.UpdateMeta(context);
-    //UniJSON.JsonParser.Parse(context.Json);
+context.ParseGlb(bytes);
 
-    VRMImporter.LoadVrmAsync(context, SetModel);
+// metaを取得
+bool createThumbnail=true;
+var meta = context.ReadMeta(createThumbnail);
+
+var thumbnail = meta.Thumbnail;
+
+context.LoadAsync(_ =>
+{
+    context.ShowMeshes();
+    var go = context.Root;
+    // load完了
+},
+Debug.LogError);
 ```
-
-# Async
-
-# Async(Task)
