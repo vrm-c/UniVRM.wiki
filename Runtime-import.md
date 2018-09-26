@@ -1,5 +1,3 @@
-# Sync
-
 ```cs
 var bytes = File.ReadAllBytes(path);
 // なんらかの方法でByte列を得る
