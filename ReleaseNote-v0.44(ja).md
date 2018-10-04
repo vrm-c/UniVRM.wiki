@@ -4,6 +4,7 @@
 
 ### NormalMap import
 ### NormalMap export
+* https://github.com/ousttrue/UniGLTF/issues/29
 ### MetallicRoughnessOcclusion import
 ### MetallicRoughnessOcclusion export
 
@@ -29,4 +30,8 @@ GameObjectに対する、 `localPosition`, `localRotation`, `localScale` とBlen
 新規に `UniGLTF/Unlit` を導入しました。GLTFからのImport時に `KHR_material_unlit` 拡張が有効な場合はこのシェーダーを使用します。
 VRMの対応シェーダーに追加しました(既存のunlit系シェーダーも引き続き有効です)。
 
+## [MToon]更新
+* https://github.com/Santarh/MToon/releases/tag/v1.5
+
 ## [GLTF]Importerインタフェース整理
+* https://github.com/dwango/UniVRM/wiki/Runtime-import
