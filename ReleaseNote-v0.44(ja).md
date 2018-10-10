@@ -30,6 +30,9 @@ VRMデータをインポートするためにUniVRMをご利用いただいて�
 
 を設定できます。
 
+## [VRM] UnlitとStandardのVRMマテリアルの出力をせずにGLTFマテリアルを使うように変更
+
+
 ## [VRM]正規化する時にDisableのGameObjectがあると失敗する場合があるのを修正
 
 ## [GLTF]NormalMap等のマテリアル対応関連
@@ -87,3 +90,5 @@ GameObjectに対する、 `localPosition`, `localRotation`, `localScale` とBlen
 
 ## [GLTF]Importerインタフェース整理
 * https://github.com/dwango/UniVRM/wiki/Runtime-import
+
+## [VRM] Auto指定のMeshRendererが一人称視点で非表示になるのを修正
