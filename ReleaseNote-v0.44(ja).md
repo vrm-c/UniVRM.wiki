@@ -3,20 +3,18 @@
 ## ※大切なお知らせ※
 0.44で新シェーダー`UniGLTF/Unlit` を追加しました。
 
-`UniGLTF/Unlit` を使ったVRMデータを 0.43 以前のバージョンでロードした場合の挙動
+### 新シェーダーを0.43以前のバージョンでImportしたとき
+* `UniGLTF/Unlit` は `not found` となり、マテリアルはGLTFのパラメータでロードされる。
+* GLTFのパラメーターには、 `unlit` として記述されています。
 
-* 未知のShaderが指定されていた場合は、GLTFとして処理する
-* GLTFは `KHR_material_unlit` フラグの有無で `Standard` と `Unlit/Color, Texture, Transparent, Transparent Coutout` に振り分ける
+* 0.43の以前の `Unlit` で表現できない設定があります。
+このパラメーターを使う場合は、ロード側のライブラリがv0.44以降に更新されるのをお待ちください。
 
-* 0.43の以前の `Unlit` で表現できない設定
     * TextureとColorの乗算
     * DoubleSided
     * VertexColor
     * ColorでTransparent
 
-などの場合に表示が変わってしまう。
-
-UniVRMを用いてVRMデータをエクスポートする際は、影響をご確認の上ご利用ください
 VRMデータをインポートするためにUniVRMをご利用いただいているかたは、UniVRMの更新をお願いいたします。
 
 ## [GLTF]UniUnlitの導入
@@ -30,12 +28,20 @@ VRMデータをインポートするためにUniVRMをご利用いただいて�
 
 を設定できます。
 
-## [VRM] UnlitとStandardのVRMマテリアルの出力をせずにGLTFマテリアルを使うように変更
-
+## [VRM] UnlitとStandardマテリアルに関しては、VRM部に重複した情報を保存しない仕様変更
+0.43以前では、`/materials` と `/extensions/VRM/materialProperties` に2重に情報を保存していました。
+0.44から、GLTFで記述可能な `Unlit` と `Standard` は `/materials` に一本化することにしました。
 
 ## [VRM]正規化する時にDisableのGameObjectがあると失敗する場合があるのを修正
+HumanBoneに割り当てられていてDisableなど、一定の条件で失敗するのを修正しました。
+* https://github.com/dwango/UniVRM/issues/36
+* https://github.com/dwango/UniVRM/issues/31
 
 ## [GLTF]NormalMap等のマテリアル対応関連
+* https://github.com/dwango/UniVRM/issues/17
+* https://github.com/dwango/UniVRM/issues/46
+* https://github.com/dwango/UniVRM/issues/39
+* https://github.com/dwango/UniVRM/issues/38
 
 ### NormalMap asset import
 
