@@ -32,6 +32,10 @@ VRMデータをインポートするためにUniVRMをご利用いただいて�
 0.43以前では、`/materials` と `/extensions/VRM/materialProperties` に2重に情報を保存していました。
 0.44から、GLTFで記述可能な `Unlit` と `Standard` は `/materials` に一本化することにしました。
 
+GLTFで表現できないマテリアル情報は、
+
+`VRM/MToon` と `VRM/UnlitTransparentZWrite` です。
+
 ## [VRM]正規化する時にDisableのGameObjectがあると失敗する場合があるのを修正
 HumanBoneに割り当てられていてDisableなど、一定の条件で失敗するのを修正しました。
 * https://github.com/dwango/UniVRM/issues/36
