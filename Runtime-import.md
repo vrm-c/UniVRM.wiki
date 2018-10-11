@@ -39,6 +39,7 @@ async static Task<GameObject> LoadAsync(Byte[] bytes)
         // ParseしたJSONをシーンオブジェクトに変換していく
         await context.LoadAsyncTask();
 
+        // T-Poseのモデルを表示したくない場合、ShowMeshesする前に準備する
         // ロード後に表示する
         context.ShowMeshes();
 
