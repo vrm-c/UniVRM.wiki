@@ -98,6 +98,6 @@ GameObjectに対する、 `localPosition`, `localRotation`, `localScale` とBlen
 ## [VRM] Auto指定のMeshRendererが一人称視点で非表示になるのを修正
 * https://github.com/dwango/UniVRM/commit/b7ab741b16c9037b12defc6a34c885953635bd7c
 
-## [GLTF]エクスポーター
-GLTFエクスポーターが動作するようになりました。
+## [GLB]エクスポーター
+GLBエクスポーターが動作するようになりました。
 * https://github.com/dwango/UniVRM/wiki/glb%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E4%BD%9C%E3%82%8A%E6%96%B9
