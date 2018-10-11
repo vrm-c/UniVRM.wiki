@@ -42,6 +42,7 @@ HumanBoneに割り当てられていてDisableなど、一定の条件で失敗�
 * https://github.com/dwango/UniVRM/issues/46
 * https://github.com/dwango/UniVRM/issues/39
 * https://github.com/dwango/UniVRM/issues/38
+* https://github.com/dwango/UniVRM/issues/36
 
 ### NormalMap asset import
 
@@ -73,13 +74,6 @@ unpack
 
 * https://github.com/ousttrue/UniGLTF/issues/29
 
-### MetallicRoughnessOcclusion import
-
-
-
-### MetallicRoughnessOcclusion export
-
-
 ## [GLTF]Animation関連
 GLTFのアニメーション対応を更新しました。
 
@@ -98,3 +92,4 @@ GameObjectに対する、 `localPosition`, `localRotation`, `localScale` とBlen
 * https://github.com/dwango/UniVRM/wiki/Runtime-import
 
 ## [VRM] Auto指定のMeshRendererが一人称視点で非表示になるのを修正
+* https://github.com/dwango/UniVRM/commit/b7ab741b16c9037b12defc6a34c885953635bd7c
