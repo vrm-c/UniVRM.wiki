@@ -26,6 +26,7 @@ Debug.LogError);
 # taskを使う例
 
 ```cs
+#if (NET_4_6 && UNITY_2017_1_OR_NEWER)
 async static Task<GameObject> LoadAsync(Byte[] bytes)
 {
     var context = new VRMImporterContext();
@@ -48,4 +49,5 @@ async static Task<GameObject> LoadAsync(Byte[] bytes)
         throw;
     }
 }
+#endif
 ```
