@@ -38,7 +38,10 @@ async static Task<GameObject> LoadAsync(Byte[] bytes)
     {
         // ParseしたJSONをシーンオブジェクトに変換していく
         await context.LoadAsyncTask();
+
+        // ロード後に表示する
         context.ShowMeshes();
+
         return context.Root;
     }
     catch(Exception ex)
