@@ -1,3 +1,5 @@
+# 
+
 ```cs
 var bytes = File.ReadAllBytes(path);
 // なんらかの方法でByte列を得る
@@ -6,7 +8,7 @@ var context = new VRMImporterContext();
 
 context.ParseGlb(bytes);
 
-// metaを取得
+// metaが必要な場合
 bool createThumbnail=true;
 var meta = context.ReadMeta(createThumbnail);
 var thumbnail = meta.Thumbnail;
@@ -19,4 +21,31 @@ context.LoadAsync(_ =>
     // load完了
 },
 Debug.LogError);
+```
+
+# taskを使う例
+
+```cs
+async static Task<GameObject> LoadAsync(Byte[] bytes)
+{
+    var context = new VRMImporterContext();
+
+    // GLB形式でJSONを取得しParseします
+    context.ParseGlb(bytes);
+
+    try
+    {
+        // ParseしたJSONをシーンオブジェクトに変換していく
+        await context.LoadAsyncTask();
+        context.ShowMeshes();
+        return context.Root;
+    }
+    catch(Exception ex)
+    {
+        Debug.LogError(ex);
+        // 関連するリソースを破棄する
+        context.Destroy(true);
+        throw;
+    }
+}
 ```
