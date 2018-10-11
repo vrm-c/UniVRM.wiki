@@ -1,4 +1,4 @@
-リリース準備中。`67a6` ~~`da2a`~~
+`67a6` https://github.com/dwango/UniVRM/releases/tag/v0.44
 
 ## ※大切なお知らせ※
 
