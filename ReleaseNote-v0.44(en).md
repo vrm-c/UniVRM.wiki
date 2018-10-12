@@ -103,7 +103,7 @@ Fixed a bug that MeshRenderer specified as Auto is not rendered in first person 
 
 ## [GLTF] GLB Exporter
 The GLB Exporter now is working.
-* https://github.com/dwango/UniVRM/wiki/glb%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E4%BD%9C%E3%82%8A%E6%96%B9
+* https://github.com/dwango/UniVRM/wiki/How-to-create-glb-file
 
 ## Sample Fix
 
