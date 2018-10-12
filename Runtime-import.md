@@ -1,4 +1,6 @@
-# 
+この記事は `Version 0.44以降` のAPIについてです。
+
+# LoadAsyncの例 
 
 ```cs
 var bytes = File.ReadAllBytes(path);
@@ -23,7 +25,7 @@ context.LoadAsync(_ =>
 Debug.LogError);
 ```
 
-# taskを使う例
+# LoadAsyncTaskを使う例
 
 ```cs
 #if (NET_4_6 && UNITY_2017_1_OR_NEWER)
@@ -59,3 +61,9 @@ async static Task<GameObject> LoadAsync(Byte[] bytes)
 }
 #endif
 ```
+
+# 関連する記事など
+
+こちらの記事がわかりやすいです。
+
+* [UniVRMを使ってVRMモデルをランタイムロードする方法](https://qiita.com/sh_akira/items/8155e4b69107c2a7ede6)
