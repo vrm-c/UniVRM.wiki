@@ -10,6 +10,6 @@ https://dwango.github.io/vrm/univrm/components/univrm_lookat/
 `WIP`
 
 # TextureのUV操作による視線制御
-最近追加された機能で、UVのOffsetにより瞳を移動させる方法です。
+最近追加された機能で、Textureを上下左右にスライドさせることで目線を移動させる方法です。
 
 `WIP`
