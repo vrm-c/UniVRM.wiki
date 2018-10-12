@@ -9,7 +9,7 @@ The following is the procedure for creating the glb file with UniGLTF included i
 3. Select an object you want to export and add it to the created parent GameObject.
 (In this example a Cube object is created. You can add arbitrary objects such as Prefab.)
 
-> The shaders that can be used in GLTF are `Standard` and` Unlit / Color`, `Unlit / Texture`,` Unlit / Transparent`, `Unlit / Transparent Cutout`,` UniGLTF / UniUnlit`.
+> The shaders that can be used in GLTF are `Standard`, ` Unlit / Color`, `Unlit / Texture`, `Unlit / Transparent`, `Unlit / Transparent Cutout` and `UniGLTF / UniUnlit`.
 
 ![Scene](images/root_cube.png)
 
