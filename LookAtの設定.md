@@ -10,6 +10,8 @@ https://dwango.github.io/vrm/univrm/components/univrm_lookat/
 Textureを上下左右にスライドさせることで目線を移動させる方法です。
 `Unityちゃん` がこのタイプです。
 
+> GUIが未整備でわかりにくいです🙇
+
 先にVRM化とマテリアル設定を済ませておいてください。
 
 ## 目のマテリアルを探す
@@ -35,10 +37,18 @@ BlendShapeProxyのBlendShapeAvatarをダブルクリックして設定画面に�
 * プルダウンから先ほど探し出した目のテクスチャがセットアップされたマテリアルを探します
 * 次に目のテクスチャを指すプロパティ名(`_MainTex_ST`)を選択します
 * X, Y, Z, W値がそれぞれテクスチャの `Tiling X`, `Tiling Y`, `Offset X`, `Offset Y` に相当するので `1, 1, 0, 0` に設定してください
-* 次にインスペクタの下の方のPreviewを見ながら `LookUp` な感じなるように `W` 値を操作します( `-0.2` )など
-* インスペクタの上の方のスライダを動かして目の動き具合を確認できます。
+* `LookUp` な感じなるように `W` 値を操作します( `-0.2` )など
 
-### LookDown, LookLeft, LookRightも同様に設定してください
+* `Offset X` と `Offset Y` を別々に動かすために追加の作業を行います
+* インスペクタをデバッグモードにします ![debug_mode](images/debug_mode.png)
+* MaterialValuesの `Value Name` に `_MainTex_ST` と書いてあるところを探します
+* `_MainTex_ST` を　`_MainTex_ST_T` に書き換えます。
+
+### LookDown
+* `_MainTex_ST_T` を設定します。
+
+### LookLeft, LookRight
+* `_MainTex_ST_S` を設定します。
 
 ## VRMLookAtBlendShapeApplyerをセットする
 
