@@ -39,8 +39,7 @@ BlendShapeProxyのBlendShapeAvatarをダブルクリックして設定画面に�
 * X, Y, Z, W値がそれぞれテクスチャの `Tiling X`, `Tiling Y`, `Offset X`, `Offset Y` に相当するので `1, 1, 0, 0` に設定してください
 * `LookUp` な感じなるように `W` 値を操作します( `-0.2` )など
 
-
-* `Offset X` と `Offset Y` を別々に動かすために追加の作業を行います
+`Offset X` と `Offset Y` を別々に動かすために追加の作業を行います
 * インスペクタをデバッグモードにします ![debug_mode](images/debug_mode.png)
 * MaterialValuesの `Value Name` に `_MainTex_ST` と書いてあるところを探します
 * `_MainTex_ST` を　`_MainTex_ST_T` に書き換えます。
