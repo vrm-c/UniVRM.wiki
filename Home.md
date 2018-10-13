@@ -1,9 +1,7 @@
 # Setup Guide
 
+* [[Material]]
 * [[LookAtの設定]]
-
-# How to
-
 * [[glbファイルの作り方]]([[How to create glb file]])
 
 # Programming Guide
