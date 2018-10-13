@@ -1,6 +1,6 @@
 # Setup Guide
 
-* [[Material]]
+* [[Material設定]]
 * [[LookAtの設定]]
 * [[glbファイルの作り方]]([[How to create glb file]])
 
