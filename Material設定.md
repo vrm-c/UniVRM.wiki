@@ -13,7 +13,7 @@ UnityのデフォルトでGLTF標準のPBRマテリアルとほぼ互換性が�
 
 # Unlit系
 Unityでは、`Unlit/Color`, `Unlit/Texture`, `Unlit/Transparent`, `Unilt/Transparent Cutout` があります。
-GLTFでは、 `KHR_material_unlit` 拡張でサポートしています。この拡張は、GLTFのアプリケーションでサポートしている場合が多いです。
+GLTFでは、 `KHR_material_unlit` 拡張でサポートしています。
 
 GLTFでは、`doubleSided`、`Texture`と`Color`の乗算、`VertexColor`, `Color` のアルファモードが表現できますが Unityでは対応するシェーダーがありませんでした。
 まとめて対応するために `UniGLTF/Unlit` シェーダーを追加しました(v0.44)。
