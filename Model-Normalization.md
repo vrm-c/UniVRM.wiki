@@ -1,0 +1,3 @@
+* The position of the jaw changes: There is a possibility that the position of the jaw changes in the middle of T-Pose process. Please unassign the `jaw` (chin) bone from the model's (FBX) `Import setting` -> `Rig`. For VRM, there is no problem with the program when unassinging the jawbone that is not used by the model.
+
+* Facial parts such as the bangs move instead: Please check whether the bone (the bangs, etc.) is assigned to the `jaw` (chin) in the model's (FBX) `Import setting` -> `Rig`. There is a possibility that the position of the jaw changes in the middle of T-Pose process and the bangs, etc. move instead.
