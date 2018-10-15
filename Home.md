@@ -1,8 +1,8 @@
 # Setup Guide
 
-* [[モデルの正規化]]
+* [[モデルの正規化]]([[Model Normalization]])
 * [[Material設定]]
-* [[LookAtの設定]]
+* [[LookAtの設定]]([[LookAt Settings]])
 * [[glbファイルの作り方]]([[How to create glb file]])
 
 # Programming Guide
