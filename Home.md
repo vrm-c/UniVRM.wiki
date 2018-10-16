@@ -1,13 +1,13 @@
 # Setup Guide
 
 * [[モデルの正規化]]([[Model Normalization]])
-* [[Material設定]]
+* [[Material設定]]([[Material Settings]])
 * [[LookAtの設定]]([[LookAt Settings]])
 * [[glbファイルの作り方]]([[How to create glb file]])
 
 # Programming Guide
 
-* [[Runtime import]]
+* [[Runtime import]]([[Runtime-import(en)]])
 * [[Runtime export]]
 
 # ReleaseNote
