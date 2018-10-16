@@ -4,6 +4,7 @@
 * [[Material設定]]([[Material Settings]])
 * [[LookAtの設定]]([[LookAt Settings]])
 * [[glbファイルの作り方]]([[How to create glb file]])
+* [[アニメーションの設定]]
 
 # Programming Guide
 
