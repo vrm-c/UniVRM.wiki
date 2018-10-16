@@ -41,11 +41,13 @@ async static Task<GameObject> LoadAsync(Byte[] bytes)
         // Converting Parsed JSON to Scene Object
         await context.LoadAsyncTask();
 
-        // Prevent from being cut off by the positional relation between the bounding box and the camera
+        // Prevent from being cut off by the positional relation 
+        // between the bounding box and the camera
         // SkinnedMeshRenderer.updateWhenOffscreen = true
         context.EnableUpdateWhenOffscreen();
 
-        // If you do not want the program display the model's T-Pose during the loading, prepare it before ShowMeshes
+        // If you do not want the program display the model's T-Pose 
+        // during the loading, prepare it before ShowMeshes
         // Display the model when the loading is finished
         context.ShowMeshes();
 
