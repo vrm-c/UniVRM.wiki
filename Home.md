@@ -7,7 +7,7 @@
 
 # Programming Guide
 
-* [[Runtime import]]([[Runtime-import(en)]])
+* [[Runtime import]]([[Runtime import(en)]])
 * [[Runtime export]]
 
 # ReleaseNote
