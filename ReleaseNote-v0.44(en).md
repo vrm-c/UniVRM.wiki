@@ -35,7 +35,7 @@ The settings above are functional in the new introduced shader.
 ## [VRM] Specification Change for Saved Information in VRM
 Regarding the Unlit and Standard materials: Duplicate information is not saved in VRM.
 In previous versions, the information is saved twice in `/ materials` and` / extensions / VRM / materialProperties`.
-From 0.44, `Unlit` and` Standard` that can be described in GLTF is only saved in `/materials`.
+From 0.44, `Unlit` and` Standard` that can be described in GLTF are only saved in `/materials`.
 
 Material's information that cannot be utilized by GLTF: `VRM/MToon` and `VRM/UnlitTransparentZWrite`.
 
