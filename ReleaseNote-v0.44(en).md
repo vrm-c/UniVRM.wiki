@@ -23,7 +23,7 @@ Please wait until applications are upgraded to v0.44 or later and then export yo
 
 ## [GLTF] Introduction of UniUnlit
 We introduced the new shader `UniGLTF/Unlit`. <br>
-The existing Unlit-typed shaders are unable to perform the following features: <br>
+The existing Unlit type shaders are unable to perform the following features: <br>
 
 * The multiplication of Texture and Color
 * DoubleSided
