@@ -46,8 +46,8 @@ async static Task<GameObject> LoadAsync(Byte[] bytes)
         // SkinnedMeshRenderer.updateWhenOffscreen = true
         context.EnableUpdateWhenOffscreen();
 
-        // If you do not want the program display the model's T-Pose 
-        // during the loading, prepare it before ShowMeshes
+        // If you do not want the program display the model's T-Pose,
+        // prepare it before ShowMeshes
         // Display the model when the loading is finished
         context.ShowMeshes();
 
