@@ -11,7 +11,7 @@ A method that can move the model's eyes by sliding Texture up, down, left, or ri
 > Currently GUI is underprepared and hard to understand 🙇
 https://github.com/dwango/UniVRM/issues/51
 
-Please finish up VRM and material settings first and wait for further instructions.
+Please finish up VRM and material settings first.
 
 ## Search the eye material
 
