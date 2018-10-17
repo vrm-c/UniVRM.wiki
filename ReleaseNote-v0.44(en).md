@@ -86,7 +86,7 @@ Update GLTF's animation support.
 
 ### Import
 Animation can be loaded as Unity's legacy AnimationClip.
-It supports `localPosition`, `localRotation`, `localScale`and the keyframe of BlendShape for GameObject.
+It supports the keyframe of `localPosition`, `localRotation`, `localScale`and BlendShape for GameObject.
 
 ### Editor Export
 The `Animation` attached to the root of export target and the `localPosition`, ` localRotation`, `localScale` of `AnimationClip` (legacy or generic, non-humanoid `Animator`) can be exported. BlendShape is not supported yet.
