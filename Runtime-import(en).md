@@ -41,8 +41,8 @@ async static Task<GameObject> LoadAsync(Byte[] bytes)
         // Converting Parsed JSON to Scene Object
         await context.LoadAsyncTask();
 
-        // Prevent from being cut off by the positional relation 
-        // between the bounding box and the camera
+        // Prevent the model's surface from being penetrated by
+        // the positional relation between the bounding box and the camera
         // SkinnedMeshRenderer.updateWhenOffscreen = true
         context.EnableUpdateWhenOffscreen();
 
