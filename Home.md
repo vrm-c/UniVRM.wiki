@@ -1,19 +1,19 @@
 # Setup Guide
 
-* [[モデルの正規化]]([[Model Normalization]])
-* [[Material設定]]([[Material Settings]])
-* [[LookAtの設定]]([[LookAt Settings]])
-* [[glbファイルの作り方]]([[How to create glb file]])
-* [[アニメーションのエクスポート対応状況]]([[Support Status for Animation Exporter]])
+* [[モデルの正規化]] ([[Model Normalization]])
+* [[Material設定]] ([[Material Settings]])
+* [[LookAtの設定]] ([[LookAt Settings]])
+* [[glbファイルの作り方]] ([[How to create glb file]])
+* [[アニメーションのエクスポート対応状況]] ([[Support Status for Animation Exporter]])
 
 # Programming Guide
 
-* [[Runtime import]]([[Runtime import(en)]])
+* [[Runtime import]] ([[Runtime import(en)]])
 * [[Runtime export]]
 
 # ReleaseNote
 
-* [[ReleaseNote v0.44(ja)]]([[ReleaseNote v0.44(en)]])
+* [[ReleaseNote v0.44(ja)]] ([[ReleaseNote v0.44(en)]])
 * [[ReleaseNote v0.43]]
 * [[ReleaseNote v0.42]]
 * [[ReleaseNote v0.41]]
