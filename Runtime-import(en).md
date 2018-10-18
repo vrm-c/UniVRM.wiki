@@ -38,7 +38,7 @@ async static Task<GameObject> LoadAsync(Byte[] bytes)
 
     try
     {
-        // Converting Parsed JSON to Scene Object
+        // Convert the parsed JSON to the scene object
         await context.LoadAsyncTask();
 
         // Prevent the model's surface from being penetrated by
