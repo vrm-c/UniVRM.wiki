@@ -1,4 +1,4 @@
-The followings are examples of runtime VRM import in `v0.44 or later version`:
+The followings are examples of runtime VRM import in `v0.44 and later versions`:
 
 # LoadAsync Example 
 
