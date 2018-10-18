@@ -24,7 +24,9 @@ UniVRMに含まれるUniGLTFでglbファイルを作成することが出来ま�
 
 # Glbのエクスポート対象になるコンポーネント
 
-* MeshRenderer + MeshFilter(一番親以外の子供につけてください)
-* SkinnedMeshRenderer(一番より子供につけてください)
-* Animation + AnimationClip(legacy)(一番親のオブジェクトに付けてください。回転はQuaternionのキーフレームを打ってください。移動・回転・拡縮に対応しています。BlendShapeは未対応)
-* Standard もしくは Unlit/Color, Unlit/Texture, Unlit/Transparent, Unlit/Transparent Coutout
+* `MeshRenderer + MeshFilter` (一番親以外の子供につけてください)
+* `SkinnedMeshRenderer` (一番親以外の子供につけてください)
+* `Animation` (一番親のオブジェクトに付けてください。回転はQuaternionのキーフレームを打ってください。移動・回転・拡縮に対応しています。BlendShapeは未対応)
+
+# 対応しているShader
+* `Standard` もしくは `Unlit/Color`, `Unlit/Texture`, `Unlit/Transparent`, `Unlit/Transparent Coutout`, `UniGLTF/UniUnlit`
