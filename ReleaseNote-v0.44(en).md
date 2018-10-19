@@ -17,7 +17,7 @@ Please wait for the application's library to be upgraded to v0.44 or later versi
 Also, if you are using UniVRM to import VRM data, please upgrade UniVRM to the latest version. <br>
 
 ### Normal Map Import / Export
-Normal Map can be exported / imported correctly from v0.44. <br>
+Normal Map can be exported / imported correctly starting from v0.44. <br>
 Therefore, exported models containing normals from v0.44 or later versions can only be used in applications made by v0.44 or later. <br>
 Please wait until applications are upgraded to v0.44 or later and then export your model again. Sorry for any inconvenience caused. <br>
 
@@ -35,7 +35,7 @@ The settings above are functional in the new introduced shader.
 ## [VRM] Specification Change for Saved Information in VRM
 Regarding the Unlit and Standard materials: Duplicate information is not saved in VRM.
 In previous versions, the information is saved twice in `/ materials` and` / extensions / VRM / materialProperties`.
-From 0.44, `Unlit` and` Standard` that can be described in GLTF are only saved in `/materials`.
+Starting from 0.44, `Unlit` and` Standard` that can be described in GLTF are only saved in `/materials`.
 
 Material's information that cannot be utilized by GLTF: `VRM/MToon` and `VRM/UnlitTransparentZWrite`.
 
