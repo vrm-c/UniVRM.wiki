@@ -33,21 +33,21 @@ Double click the `Current clip` in gray and you can then see the setting interfa
 Create a setting for manipulating texture Offset in `MaterialValueBinds`.
 
 * click `+` to add a setting item
-* In the pulldown menu, find out the eye material we checked before
+* In the pulldown menu, find out the eye material we checked before (e.g. left eye, right eye)
 * Next, select the property name (`_MainTex_ST`) for the eye texture
 * Please set the Target Value to `1, 1, 0, 0` since the X, Y, Z and W values ​​are `Tiling X`, `Tiling Y`, `Offset X` and `Offset Y`, respectively
 * Adjust and set `W` value for the model's `LookUp` (e.g. `-0.2`)
 
-We plan to do additional works to make `Offset X` and` Offset Y` move separately in the future update (tentative list):
-* The Inspector in debug mode ![debug_mode](images/debug_mode.png)
-* In `MaterialValues` -> `Value Name`, search the location where `_MainTex_ST` is written
-* `_MainTex_ST` will be changed to `_MainTex_ST_T`
+Then, we need to do additional settings to make `Offset X` and` Offset Y` move separately:
+* Click the icon in the upper right of the Inspector window to switch from Normal Mode to Debug Mode ![debug_mode](images/debug_mode.png)
+* Search the location where `_MainTex_ST` is put (`MaterialValues` -> `Value Name`)
+* Change `_MainTex_ST` to `_MainTex_ST_T`
 
 ### LookDown
-* Set `_MainTex_ST_T`.
+* Change `_MainTex_ST` to `_MainTex_ST_T`
 
 ### LookLeft, LookRight
-* Set `_MainTex_ST_S`.
+* Change `_MainTex_ST` to `_MainTex_ST_S`.
 
 ## Add VRMLookAtBlendShapeApplyer in the model's Inspector window
 
