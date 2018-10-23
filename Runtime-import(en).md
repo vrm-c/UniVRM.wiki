@@ -33,7 +33,7 @@ async static Task<GameObject> LoadAsync(Byte[] bytes)
 {
     var context = new VRMImporterContext();
 
-    // Get JSON in GLB format and Parse it
+    // Get JSON in GLB format and parse it
     context.ParseGlb(bytes);
 
     try
