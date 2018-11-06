@@ -10,9 +10,11 @@
 
 * [[Runtime import]] ([[Runtime import(en)]])
 * [[Runtime export]]
+* [[Use BlendShapeProxy]]
 
 # ReleaseNote
 
+* [[ReleaseNote v0.45(ja)]]
 * [[ReleaseNote v0.44(ja)]] ([[ReleaseNote v0.44(en)]])
 * [[ReleaseNote v0.43]]
 * [[ReleaseNote v0.42]]
