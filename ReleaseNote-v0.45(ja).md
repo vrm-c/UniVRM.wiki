@@ -24,3 +24,7 @@ Base
     + (TargetB - Base) * WeightB 
     + ...
 ```
+
+* BlendShapeAvatarのインスペクタを更新
+
+* BlendShapeClipのインスペクタを更新
