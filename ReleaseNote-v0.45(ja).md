@@ -5,10 +5,14 @@
 * 法線マップ、MettalicRoughnessなどのテクスチャが無変換でエクスポートされる(最後のマテリアル以外変換・コピー前をエクスポートするバグ)
 * sRGBWriteの指定が不足している場合があるのを修正(sRGBをlinearとして出力していまい、テクスチャの色が濃く変わってしまう。プロジェクトのカラースペースがlinear設定になっているなどが条件と思われる）
 
+* BlendShapeProxy.SetValuesの修正。同じBlendShapeを違うウェイトで参照するBlendShapeClipが複数あったときに合成されずに最後の値で上書きされてしまう。
+
 # 更新
 
 * Mtoon更新(1.6)
-* Glbのブレンドシェイプアニメーション
+
+* GlbアニメーションのBlendShapeキーフレームのエクスポート
+
 * BlendShapeClipに2値フラグ(値を四捨五入することで中間状態にならない)を追加
 
 * BlendShapeClipのMaterial適用ロジックを修正
@@ -27,5 +31,11 @@ Base
 ```
 
 * BlendShapeAvatarのインスペクタを更新
+リストインタフェースを追加
+
 
 * BlendShapeClipのインスペクタを更新
+
+* BlendShape設定のPreviewの中ドラッグで移動
+
+* Importerの高速化
