@@ -32,10 +32,10 @@ Base
 
 * BlendShapeAvatarのインスペクタを更新
 リストインタフェースを追加
-https://raw.githubusercontent.com/wiki/dwango/UniVRM/images/list.png
+![BlendShapeAvatarのBlendShapeClipリスト](https://raw.githubusercontent.com/wiki/dwango/UniVRM/images/list.png)
 
 * BlendShapeClipのインスペクタを更新
-https://raw.githubusercontent.com/wiki/dwango/UniVRM/images/clip.png
+![BlendShapeClipのマテリアル値のTextureのtilingとoffset](https://raw.githubusercontent.com/wiki/dwango/UniVRM/images/clip.png)
 
 * BlendShape設定のPreviewの中ドラッグで移動
 
