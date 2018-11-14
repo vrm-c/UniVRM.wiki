@@ -14,10 +14,12 @@ BlendShapeAvatarアセット。
 
 ### BlendShapeAvatarのインスペクタ
 
-#### BlendShapeClip選択・設定作成タブ
+#### Editorタブ
+BlendShapeClip選択・設定作成
 <img src="images/select_blendshapeavatar.png" width=300>
 
-#### BlendShapeClipのリストタブ(v0.45から)
+#### Listタブ(v0.45から)
+BlendShapeClipのリスト
 <img src="images/list.png" width=300>
 
 ### BlendShapeClipアセットのインスペクタ。
@@ -41,10 +43,27 @@ BlendShapeタブで作成した値を見ることが出来ます。
 各BlendShapeClipに対して顔を作ります(顔以外も可)。
 
 ### 1. 対象のBlendShapeClipを選ぶ
+BlendShapeAvatarのインスペクタから選択する
+
+<img src="images/select_blendshapeavatar.png" width=300>
+
+アセットのBlendShapeClipを直接選択する
+
+<img src="images/select_blendshapeclip.png" width=600>
 
 ### 2. スライダを操作して顔を作る
-Inspectorの実装を更新して`Apply`ボタン不要になりました。
+`Apply`ボタン不要になりました(v0.45)。
 
+モデルに存在するSKinnedMeshRendererの名前から、
+目的のBlendShapeのスライダーを探して値を設定します。
+
+### 3. Previewの操作
+
+`Preview Weight Slider` で0~1の効き具合をテストできます。
+
+`左ドラッグ・右ドラッグ`向きを変えられます。
+
+`中ドラッグ`移動できます。
 
 ### 中間値を許可しない設定(v0.45)
 
