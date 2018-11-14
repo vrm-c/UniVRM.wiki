@@ -14,7 +14,8 @@
 * GlbアニメーションのBlendShapeキーフレームのエクスポート
 
 * BlendShapeClipに2値フラグ(値を四捨五入することで中間状態にならない)を追加
-![BlendShapeAvatarのBlendShapeClipリスト](https://raw.githubusercontent.com/wiki/dwango/UniVRM/images/binary.png)
+
+<img src="https://raw.githubusercontent.com/wiki/dwango/UniVRM/images/binary.png" width="200">
 
 * BlendShapeClipのMaterial適用ロジックを修正
 
@@ -33,10 +34,10 @@ Base
 
 * BlendShapeAvatarのインスペクタを更新
 リストインタフェースを追加
-![BlendShapeAvatarのBlendShapeClipリスト](https://raw.githubusercontent.com/wiki/dwango/UniVRM/images/list.png)
+<img src="https://raw.githubusercontent.com/wiki/dwango/UniVRM/images/list.png" width=200>
 
 * BlendShapeClipのインスペクタを更新
-![BlendShapeClipのマテリアル値のTextureのtilingとoffset](https://raw.githubusercontent.com/wiki/dwango/UniVRM/images/clip.png)
+<img src="https://raw.githubusercontent.com/wiki/dwango/UniVRM/images/clip.png" width=200>
 
 * BlendShape設定のPreviewの中ドラッグで移動
 
