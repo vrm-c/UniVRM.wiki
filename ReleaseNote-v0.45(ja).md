@@ -9,7 +9,7 @@
 
 # 更新
 
-* Mtoon更新(1.6)
+* [Mtoon-1.7](https://github.com/Santarh/MToon/releases)
 
 * GlbアニメーションのBlendShapeキーフレームのエクスポート
 
