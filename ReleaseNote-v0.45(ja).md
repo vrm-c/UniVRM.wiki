@@ -1,4 +1,4 @@
-`準備中`
+`0c49` https://github.com/dwango/UniVRM/releases/tag/v0.45
 
 # バグ修正
 
