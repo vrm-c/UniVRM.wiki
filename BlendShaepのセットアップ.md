@@ -68,7 +68,7 @@ BlendShapeAvatarのインスペクタから選択する
 
 ### 中間値を許可しない設定(v0.45)
 
-<img src=images/alicia_binary.png width=300> スクリーンショットのような記号的表現でBlendShapeの中間値を表示したくない場合を想定して、二値化フラグを追加しました。
+<img src=images/alicia_binary.png width=300> スクリーンショットのような記号的表現でBlendShapeの中間値を表示したくない場合を想定して、二値化フラグを追加しました。四捨五入(round)で実装しています。
 
 <img src=images/binary.png width=200>
 
