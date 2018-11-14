@@ -12,7 +12,7 @@
 
 * [[Runtime import]] ([[Runtime import(en)]])
 * [[Runtime export]]
-* [[Use BlendShapeProxy]]
+* [[BlendShapeProxyの使い方]]
 
 # ReleaseNote
 
