@@ -14,6 +14,7 @@
 * GlbアニメーションのBlendShapeキーフレームのエクスポート
 
 * BlendShapeClipに2値フラグ(値を四捨五入することで中間状態にならない)を追加
+![BlendShapeAvatarのBlendShapeClipリスト](https://raw.githubusercontent.com/wiki/dwango/UniVRM/images/binary.png)
 
 * BlendShapeClipのMaterial適用ロジックを修正
 
