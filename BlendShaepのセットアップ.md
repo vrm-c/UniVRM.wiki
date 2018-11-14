@@ -12,7 +12,7 @@ BlendShapeAvatarアセット。
 ## 設定画面
 アセットには以下の設定画面があります。
 
-### BlendShapeAvatarのインスペクタ
+### BlendShapeAvatarアセットのインスペクタ
 
 #### Editorタブ
 BlendShapeClip選択・設定作成
@@ -52,10 +52,11 @@ BlendShapeAvatarのインスペクタから選択する
 <img src="images/select_blendshapeclip.png" width=600>
 
 ### 2. スライダを操作して顔を作る
-`Apply`ボタン不要になりました(v0.45)。
 
 モデルに存在するSKinnedMeshRendererの名前から、
 目的のBlendShapeのスライダーを探して値を設定します。
+変更値は即座に反映されます。
+`Apply`ボタン不要になりました(v0.45)。
 
 ### 3. Previewの操作
 
