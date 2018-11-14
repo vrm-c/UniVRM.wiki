@@ -12,11 +12,11 @@ UniVRMに含まれるUniGLTFでglbファイルを作成することが出来ま�
 3. エクスポートしたいオブジェクトをemptyの子にします。
 (この例ではCubeを作成しました。Prefab等任意のオブジェクトを追加できます)
 
-<img src="images/root_cube.png" width=200>
+<img src="images/root_cube.png" width=400>
 
 4. 一番親のオブジェクトを選択して、エクスポートメニューを起動します。
 
-![メニュー](images/menu_unigltf_export.png)
+<img src="images/menu_unigltf_export.png" width=200>
 
 5. ファイル名を選択して `glb` ファイルを書き出せば完了です。
 
