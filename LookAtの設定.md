@@ -22,6 +22,7 @@ Textureを上下左右にスライドさせることで目線を移動させる�
 目的の設定が見つかったので `0` に戻して次に進みます。
 
 ## LookUp, LookDown, LookLeft, LookRightを設定する
+例では、Materialに `unlit/transparent cutout` を使用しています。
 
 ### LookLeftの例
 `LookLeft` アセットを選択してください。
