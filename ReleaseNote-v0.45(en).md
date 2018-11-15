@@ -2,7 +2,7 @@
 
 # Bug Fixes
 
-* Textures such as Normal Map and MettalicRoughness were exported without the conversion. This was a bug that only the last material was exported correctly. The other exported textures were exported before the conversion and copy.
+* Textures such as Normal Map and MettalicRoughness were exported without the conversion. This was a bug that only the last material was exported correctly. The others were exported before the conversion and copy.
 * Fixed an issue when specifying sRGBWrite was insufficient. This might be because sRGB was output as Linear and the texture color became dark. The Color Space was set to Linear in the Unity project (`Edit` -> `Project Settings` -> `Player` -> `Other Settings`), etc.
 
 * Fixed BlendShapeProxy.SetValues. When multiple BlendShapeClips refer to the same BlendShape with different weights, the output value was not determined by merging all the weights but the last one.
