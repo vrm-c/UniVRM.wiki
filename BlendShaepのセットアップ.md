@@ -70,4 +70,6 @@ BlendShapeAvatarのインスペクタから選択する
 
 <img src=images/alicia_binary.png width=300> スクリーンショットのような記号的表現でBlendShapeの中間値を表示したくない場合を想定して、二値化フラグを追加しました。四捨五入(round)で実装しています。
 
+ロードするアプリケーションがv0.45以降になっていると有効になります。
+
 <img src=images/binary.png width=200>
