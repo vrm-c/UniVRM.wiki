@@ -13,7 +13,8 @@ Textureを上下左右にスライドさせることで目線を移動させる�
 ## 目のマテリアルを探す
 
 マテリアルのインスペクタの目のテクスチャの `Tiling Offset` の設定に注目してください。
-![tilling offset](images/tiline_offset.png)
+
+<img src="images/material_tiling_offset.png" width=300>
 
 `1, 1, 0, 0` になっているはずです(なっていない場合は特殊なので以降を適切に読み替えてください・・・)。
 
