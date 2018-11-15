@@ -10,8 +10,8 @@
 # APIの変更
 追記しました。
 
-ToDo: publicの変更を明記する
-ToDo: 内部用の関数にそれと分かる名前を付ける
+* ToDo: publicの変更を明記する
+* ToDo: 内部用の関数にそれと分かる名前を付ける
 
 ## VRMBlendShapeProxy.Clearの削除
 * 名前通りの機能で無くApplyとほぼ同じ効果
