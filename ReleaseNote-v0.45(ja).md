@@ -7,8 +7,7 @@
 
 * BlendShapeProxy.SetValuesの修正。同じBlendShapeを違うウェイトで参照するBlendShapeClipが複数あったときに合成されずに最後の値で上書きされてしまう。
 
-# APIの変更
-追記しました。
+# APIの変更(追記)
 
 * ToDo: publicの変更を明記する
 * ToDo: 内部用の関数にそれと分かる名前を付ける
