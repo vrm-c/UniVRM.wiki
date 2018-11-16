@@ -5,7 +5,7 @@
 * [[LookAtの設定]] ([[LookAt Settings]])
 * [[glbファイルの作り方]] ([[How to create glb file]])
 * [[アニメーションのエクスポート対応状況]] ([[Support Status for Animation Exporter]])
-* [[BlendShaepのセットアップ]]
+* [[BlendShapeのセットアップ]] ([[BlendShape Setup]])
 * [[PrefabがImportされるタイミングと上書きの注意]]
 
 # Programming Guide
