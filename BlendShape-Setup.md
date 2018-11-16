@@ -43,7 +43,7 @@ You can see the values created from the BlendShape tab.
 
 #### Material List tab
 
-You can create a [BlendShape version of LookAt](https://github.com/dwango/UniVRM/wiki/LookAt-Settings), change the color with BlendShape and so forth.
+You can create a [BlendShape version of LookAt](https://github.com/dwango/UniVRM/wiki/LookAt-Settings), change the color with BlendShape, etc.
 
 <img src=images/material_color.png width=300>
 
