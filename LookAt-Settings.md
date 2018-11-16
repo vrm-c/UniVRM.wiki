@@ -49,5 +49,4 @@ Please select the `LookLeft` asset in the Project window
 
 <img src="images/blendshape_applyer.png" width=300>
 
-In the default setting, when the look angle between the target and the model's head reaches 90 degrees, the BlendShape value is set to 1. Any angle greater than 90 degrees will be clamped to 1.0.
-By setting Curve X Range Degree to a lower degree, the pupil will move widely even at a small angle change.
+In the default setting, when the look angle between the target and the model's head reaches 90 degrees, the BlendShape value is set to 1. Any angle greater than 90 degrees will clamp the BlendShape value to 1. By setting Curve X Range Degree to a lower degree, the pupil will move widely even at a small angle change.
