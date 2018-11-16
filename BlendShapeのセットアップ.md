@@ -6,6 +6,7 @@ VRMをImportすると、`モデル名から拡張子を除いた名前 + BlendSh
 <img src=images/blendshapeclip_assets.png width=200>
 
 BlendShapeAvatarアセット。
+
 <img src=images/blendshapeavatar.png width=500>
 
 
@@ -15,25 +16,34 @@ BlendShapeAvatarアセット。
 ### BlendShapeAvatarアセットのインスペクタ
 
 #### Editorタブ
+
 BlendShapeClip選択・設定作成
+
 <img src="images/select_blendshapeavatar.png" width=300>
 
 #### Listタブ(v0.45から)
+
 BlendShapeClipのリスト
+
 <img src="images/list.png" width=300>
 
 ### BlendShapeClipアセットのインスペクタ。
+
 #### BlendShapeタブ
+
 設定作成します。
+
 <img src="images/alicia_binary.png" width=300>
 
 #### BlendShape Listタブ
+
 BlendShapeタブで作成した値を見ることが出来ます。
 あまり使わない。
 
 <img src="images/blendshape_angry.png" width=300>
 
 #### Material Listタブ
+
 `BlendShapeによるLookAt`(後述)や、BlendShapeで色を変える設定を作成することができます。
 
 <img src=images/material_color.png width=300>
@@ -43,6 +53,7 @@ BlendShapeタブで作成した値を見ることが出来ます。
 各BlendShapeClipに対して顔を作ります(顔以外も可)。
 
 ### 1. 対象のBlendShapeClipを選ぶ
+
 BlendShapeAvatarのインスペクタから選択する
 
 <img src="images/select_blendshapeavatar.png" width=300>
@@ -68,7 +79,9 @@ BlendShapeAvatarのインスペクタから選択する
 
 ### 中間値を許可しない設定(v0.45)
 
-<img src=images/alicia_binary.png width=300> スクリーンショットのような記号的表現でBlendShapeの中間値を表示したくない場合を想定して、二値化フラグを追加しました。四捨五入(round)で実装しています。
+<img src=images/alicia_binary.png width=300> 
+
+スクリーンショットのような記号的表現でBlendShapeの中間値を表示したくない場合を想定して、二値化フラグを追加しました。四捨五入(round)で実装しています。
 
 ロードするアプリケーションがv0.45以降になっていると有効になります。
 
