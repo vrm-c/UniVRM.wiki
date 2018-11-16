@@ -8,52 +8,46 @@ Please refer to https://dwango.github.io/en/vrm/univrm/components/univrm_lookat/
 A method that can move the model's eyes by sliding Texture up, down, left, or right.
 `Unity chan` belongs to this type.
 
-> Currently GUI is underprepared and hard to understand 🙇
-https://github.com/dwango/UniVRM/issues/51
-
-Please finish up VRM and material settings first.
-
 ## Search the eye material
 
-Please search and select the eye material in the Project view. The `Tiling Offset` setting will be displayed in the Inspector window.   
-![tilling offset](images/tiline_offset.png)
+Please search the eye material in the Project window. The `Tiling Offset` setting will be displayed in the Inspector window.
+
+<img src="images/material_tiling_offset.png" width=300>
 
 The values should be `1, 1, 0, 0` (if the values are different, the followings are for reference only).
 
 Now you can try to change the values of `Offset` X and Y. X value is left or right movements for the eyes. Y value is for moving the eyes up and down.
 Since we have found where the eye materials are, we set the X and Y values back to `0` and proceed to the next step.
 
-## Create BlendShape to manipulate the eye texture
-Double click the BlendShapeAvatar box in BlendShapeProxy. The BlendShapeClip interface can be shown.
+## Set up LookUp, LookDown, LookLeft and LookRight
+In the following example, we choose `unlit/transparent cutout` for material
 
-### LookUp
-Please select `LOOKUP`.
-Double click the `Current clip` in gray and you can then see the setting interface. Another way is directly click BlendShape.LookUp in the Project window.
+### LookLeft example
+Please select the `LookLeft` asset in the Project window
 
-Create a setting for manipulating texture Offset in `MaterialValueBinds`.
+<img src="images/lookleft.png" width=200>
 
-* click `+` to add a setting item
-* In the pulldown menu, find out the eye material we checked before (e.g. left eye, right eye)
-* Next, select the property name (`_MainTex_ST`) for the eye texture
-* Please set the Target Value to `1, 1, 0, 0` since the X, Y, Z and W values ​​are `Tiling X`, `Tiling Y`, `Offset X` and `Offset Y`, respectively
-* Adjust and set `W` value for the model's `LookUp` (e.g. `-0.2`)
+* Click `Material List`
+* Click `+`
+* Select `eye_L1` - `_MainTex_ST`
+* Set `Tliling = 1, 1`, `Offset = 0, 0`
 
-Then, we need to do additional settings to make `Offset X` and` Offset Y` move separately:
-* Click the icon in the upper right of the Inspector window to switch from Normal Mode to Debug Mode ![debug_mode](images/debug_mode.png)
-* Search the location where `_MainTex_ST` is put (`MaterialValues` -> `Value Name`)
-* Change `_MainTex_ST` to `_MainTex_ST_T`
+<img src="images/tiling_offset_1100.png" width=300>
 
-### LookDown
-* Change `_MainTex_ST` to `_MainTex_ST_T`
+* Adjust Offset value in the LookLeft setting
+* Repeat the same procedure for `eye_R1`
+* Adjust `Offset` X for Left and Right and `Offset` Y for Up and Down. For example, `LookLeft Offset = -0.2, 0`, `LookRight Offset = 0.2, 0`, `LookUp Offset = 0, -0.2`, `LookDown Offset = 0, 0.2`
 
-### LookLeft, LookRight
-* Change `_MainTex_ST` to `_MainTex_ST_S`.
+<img src="images/look_left.png" width=300>
 
-## Add VRMLookAtBlendShapeApplyer in the model's Inspector window
+[© UTJ/UCL](http://unity-chan.com/)
+
+## Add VRMLookAtBlendShapeApplyer in the VRM model's Inspector window
 
 * Remove VRMLookAtBoneApplyer
 * Add VRMLookAtBlendShapeApplyer
 
-You are all set.
+<img src="images/blendshape_applyer.png" width=300>
 
-`ToDo: Screenshot`
+In the default setting, when the look angle between the target and the model's head reaches 90 degrees, the BlendShape value is set to 1. Any angle greater than 90 degrees will be clamped to 1.0.
+By setting Curve X Range Degree to a lower degree, the pupil will move widely even at a small angle change.
