@@ -37,6 +37,6 @@ Base
 * Updated the Inspector of BlendShapeClip
 <img src="https://raw.githubusercontent.com/wiki/dwango/UniVRM/images/clip.png" width=200>
 
-* In the BlendShape's preview image, you can click the middle mouse button and drag to different positions so you can view the character model from different angles
+* In the BlendShape's preview image, you can click the middle mouse button and drag the mouse pointer to different locations so you can view the character model from different angles
 
 * High speed importer
