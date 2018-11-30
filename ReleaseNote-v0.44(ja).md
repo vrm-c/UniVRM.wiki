@@ -35,7 +35,7 @@
 
 ## [VRM] UnlitとStandardマテリアルに関しては、VRM部に重複した情報を保存しない仕様変更
 0.43以前では、`/materials` と `/extensions/VRM/materialProperties` に2重に情報を保存していました。
-0.44から、GLTFで記述可能な `Unlit` と `Standard` は `/materials` に一本化することにしました。
+0.44から、~~GLTFで記述可能な~~GLTFとだいたい互換できる `Unlit` と `Standard` は `/materials` に一本化することにしました。
 
 GLTFで表現できないマテリアル情報は、
 
