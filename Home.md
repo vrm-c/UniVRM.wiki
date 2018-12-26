@@ -1,6 +1,6 @@
 # Setup Guide
 
-* [[T Poseとモデルの正規化の詳細]] ([[Model Normalization]])
+* [[T Poseとモデルの正規化の詳細]] ([[T Pose Normalization for Model]])
 * [[Material設定]] ([[Material Settings]])
 * [[LookAtの設定]] ([[LookAt Settings]])
 * [[glbファイルの作り方]] ([[How to create glb file]])
