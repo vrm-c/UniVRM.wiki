@@ -22,3 +22,7 @@
 * [[ReleaseNote v0.42]]
 * [[ReleaseNote v0.41]]
 * [[ReleaseNote v0.40]]
+
+# 仕様補足
+
+* [[ヒューマノイド]]
