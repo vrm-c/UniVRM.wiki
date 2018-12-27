@@ -51,7 +51,7 @@ Runtimeのリソース破棄に使えるように仕様変更しました。
 
 # APIの変更
 
-## BlendShapeProxy.SetValue(key, value, immediatly)
+## BlendShapeProxy.SetValue(key, value, immediately)
 
 3引数 `SetValue` の代わりに２引数の明示的な関数を用意しました。
 
