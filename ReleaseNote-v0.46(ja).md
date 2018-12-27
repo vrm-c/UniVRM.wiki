@@ -6,7 +6,7 @@
 ImporterContext.Destroy(bool destroySubAssets)
 ```
 
-が名前から期待される動作をしていないのでObsoleteにして用途を明確にした関数を用意しました。
+が名前から期待される動作をしていないので `Obsolete` にして用途を明確にした関数を用意しました。
 
 * ImporterContext.Dispose: runtimeインポーターのリソース解放
 * EditorDestroyRoot: editorインポート時のprefabの元になったGameObjectをシーンから削除。旧Destroy(destroySubAssets=false)
