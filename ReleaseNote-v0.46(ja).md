@@ -25,11 +25,16 @@
 
 3引数 `SetValue` の代わりに２引数の明示的な関数を用意しました。
 
+値を貯めて、後で `Apply` したときに反映する。
+`SetValues` の最後にも `Apply` されます。
+
 ```cs
 void BlendShapeProxy.AccumerateValue(key, value)
 
 // 旧 SetValue(key, value, false)
 ```
+
+即反映する。
 
 ```cs
 void BlendShapeProxy.ImmediatelySetValue(key, value)
