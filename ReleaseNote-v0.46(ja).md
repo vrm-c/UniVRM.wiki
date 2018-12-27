@@ -95,7 +95,7 @@ runtimeインポーター向けのリソース解放。
 editorインポート時のprefabの元になったGameObjectをシーンから削除。
 旧Destroy(destroySubAssets=false)
 
-### EditorEditorDestroyRootAndAssets
+### EditorDestroyRootAndAssets
 
 editorインポート時にエラーが発生した場合などに作ったアセットを削除する。
 旧Destroy(destroySubAssets=true)
