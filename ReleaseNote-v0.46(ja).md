@@ -47,7 +47,7 @@ Runtimeのリソース破棄に使えるように仕様変更しました。
 
 ## VRMFirstPerson.Setupの最適化
 
-設定が `auto` のとき SubMesh の index 配列(`mesh.getIndices`)が長大なモデルで異常に負荷がかかるのを修正しました。
+設定が `auto` のとき SubMesh の index 配列(`mesh.getIndices`)が長い(10万以上)モデルで異常に負荷がかかるのを修正しました。
 
 # APIの変更
 
