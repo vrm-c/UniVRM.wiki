@@ -63,7 +63,7 @@ Runtimeのリソース破棄に使えるように仕様変更しました。
 ```cs
 void BlendShapeProxy.AccumulateValue(key, value)
 
-// 旧 SetValue(key, value, false)
+// [Obsolete] SetValue(key, value, false)
 ```
 
 ### ImmediatelySetValue
@@ -73,7 +73,7 @@ void BlendShapeProxy.AccumulateValue(key, value)
 ```cs
 void BlendShapeProxy.ImmediatelySetValue(key, value)
 
-// 旧 SetValue(key, value, true)
+// [Obsolete] SetValue(key, value, true)
 ```
 
 ## ImporterContext.Destroy
