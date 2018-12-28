@@ -7,7 +7,7 @@
 ## ImporterContext.Destroy
 
 We have changed the API to handle the resource release at runtime.
-See details in `API Change` - `ImporterContext.Destroy`
+See details in `API Change` - `ImporterContext.Destroy`.
 
 ## Material Clearing Error with BlendShapeProxy
 
@@ -23,7 +23,7 @@ Fixed: The material value is reset to the reference value in every frame. If the
 
 ## Nan and Inf value
 
-Nan and Inf value now can be parsed in float type
+Nan and Inf value now can be parsed in float type.
 
 * ToDo: Make Exporter capable of detecting Nan and Inf
 
@@ -34,7 +34,7 @@ Nan and Inf value now can be parsed in float type
 ```
 
 ## File Overwritten during the Import
-Existing files (BlendShapeClip, BlendShapeAvatar, Material) are not overwritten by the new VRM import
+Fixed: Existing files (BlendShapeClip, BlendShapeAvatar, Material) are not overwritten by the new VRM import:
 
 * https://github.com/dwango/UniVRM/issues/56
 
