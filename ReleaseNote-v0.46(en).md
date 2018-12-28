@@ -56,7 +56,7 @@ Fixed a bug that the abnormally loading occurs when the model's SubMesh index ar
 
 ## BlendShapeProxy.SetValue(key, value, immediately)
 
-New explicit functions of two arguments have been made instead of the three arguments function `SetValue`.
+New explicit functions of two arguments have been used for replacing the out -of-date three arguments function `SetValue`.
 
 ### AccumulateValue
 
