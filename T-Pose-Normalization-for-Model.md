@@ -1,7 +1,7 @@
 Work In Progress
 
 # Supplementary Information about T-Pose
-When normalizing a model, the system requires the model posing as T-Pose. Therefore, to make a T-Pose for a model (assuming the target model does not have one):
+When normalizing a model, the system requires the model posing as T-Pose. Therefore, to make a model in a T-Pose:
 
 * Navigate to `UniVRM-0.XX` -> `Export humanoid` from the menu bar and check `force T-Pose`
 * Another option is adjusting the rotation of the arm etc. manually to make a T-Pose (without checking the `force T-Pose` box)
