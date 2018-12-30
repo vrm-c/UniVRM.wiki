@@ -13,7 +13,6 @@
 * [[Runtime import]] ([[Runtime import(en)]])
 * [[Runtime export]]
 * [[BlendShapeProxyの使い方]] ([[How to Use BlendShapeProxy]])
-* [[フォルダ構成]]
 
 # ReleaseNote
 
@@ -25,6 +24,7 @@
 * [[ReleaseNote v0.41]]
 * [[ReleaseNote v0.40]]
 
-# 仕様補足
+# その他
 
-* [[ヒューマノイド]]
+* 仕様補足: [[ヒューマノイド]]
+* [[フォルダ構成]]
