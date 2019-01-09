@@ -1,5 +1,5 @@
 今回は、メンテナンスリリースです。
-リポジトリの構成を変更しました。
+リポジトリの構成を変更しました。加えて、typo修正や特定の処理系でビルドできない問題の解消などが含まれています。
 
 > v0.46からの機能変更・バグフィックスはありません。
 
@@ -20,10 +20,10 @@ after
 Assets/
   + VRM
     + MToon(SubModule)
-    + UniGLTF(合体)
-       + DepthFirstScheduler(合体)
-       + UniHumanoid(合体)
-       + UniJSON(合体)
+    + UniGLTF(統合)
+       + DepthFirstScheduler(統合)
+       + UniHumanoid(統合)
+       + UniJSON(統合)
 ```
 
 * MToon以外のSubModuleをUniVRMリポジトリに統合しました
