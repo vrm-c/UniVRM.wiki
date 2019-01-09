@@ -21,9 +21,9 @@ Assets/
   + VRM
     + MToon(SubModule)
     + UniGLTF(統合)
-       + DepthFirstScheduler(統合)
-       + UniHumanoid(統合)
-       + UniJSON(統合)
+    + DepthFirstScheduler(統合)
+    + UniHumanoid(統合)
+    + UniJSON(統合)
 ```
 
 * MToon以外のSubModuleをUniVRMリポジトリに統合しました
