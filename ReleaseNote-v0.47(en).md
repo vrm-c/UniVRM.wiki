@@ -1,5 +1,5 @@
 This is a maintenance release.  
-Directory structures in the repository is changed. And some minimum changes are also contained like a fix for typos and a solution for an issue that cannot be built on specific environments.
+Directory structures in the repository are changed. And some minimum changes are also contained like a fix for typos and a solution for an issue that cannot be built on specific environments.
 
 No problem without updating, if your usage is only for exporting VRM files.
 
