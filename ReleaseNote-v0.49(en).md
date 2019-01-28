@@ -4,7 +4,7 @@
 # Bug fixes
 
 - [**closed**] Fix same mesh but different material [#143](https://github.com/dwango/UniVRM/pull/143)
-  - Fixed a bug that always export a mesh which references first material when some renderers which reference same mesh but different materials are exists.
+  - Fixed a bug that always export a mesh which references a first material when there are some renderers which reference same mesh but different materials.
 - [**closed**] Add UniGLTF/UniUnlit to VRMShaders [#141](https://github.com/dwango/UniVRM/pull/141)
   - Fixed a bug that `UniGLTF/UniUnlit` which have already supported is not appended to `VRMShaders`.
 - [**closed**] Fix normal maps are broken on Android(and also iOS) platforms [#139](https://github.com/dwango/UniVRM/pull/139)
@@ -27,8 +27,7 @@
 - [**closed**] Fix spec for fields which have indices, add minimum=0 for them [#129](https://github.com/dwango/UniVRM/pull/129)
   - [Internal changes] Changed not to export fields that `-1` have been exported as a value until now.
 - [**closed**] Feature/fix schemas and use json schema instead of to json [#123](https://github.com/dwango/UniVRM/pull/123)
-  - [Internal changes] Changed to use a new implementation of a JSON serializer by default and prepared to unify two kind of internal JSON serializers.
-  - [内部]今まで2系統あったJSONのシリアライザを統一するための準備を行い、デフォルトで新実装を用いるようにしました。`v0.49`段階では両方選択可能ですが、次以降のバージョンで実装が統一される予定です。
+  - [Internal changes] Changed to use a new implementation of a JSON serializer by default and prepared to unify two kind of internal JSON serializers. `v0.49`段階では両方選択可能ですが、次以降のバージョンで実装が統一される予定です。
 - [**closed**] add execution order number (avoid order conflict with vrik) [#124](https://github.com/dwango/UniVRM/pull/124) (by @neon-izm) 
   - IK操作を行うようなその他コンポーネントの計算後に`VRMSpringBone`関連のコンポーネントが実行されるように、デフォルトの実行優先度を変更しました。計算順序の問題による`VRMSpringBone`の動作の違和感が発生する可能性を下げます。
 - [**closed**] Feature/improve error checks for gltf [#119](https://github.com/dwango/UniVRM/pull/119)
