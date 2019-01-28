@@ -8,7 +8,7 @@
 - [**closed**] Fix same mesh but different material [#143](https://github.com/dwango/UniVRM/pull/143)
   - Fixed a bug that always export a mesh which references a first material when there are some renderers which reference same mesh but different materials.
 - [**closed**] Add UniGLTF/UniUnlit to VRMShaders [#141](https://github.com/dwango/UniVRM/pull/141)
-  - Fixed a bug that `UniGLTF/UniUnlit` which have already supported is not appended to `VRMShaders`.
+  - Fixed a bug that `UniGLTF/UniUnlit` which have been already supported is not appended to `VRMShaders`.
 - [**closed**] Fix normal maps are broken on Android(and also iOS) platforms [#139](https://github.com/dwango/UniVRM/pull/139)
   - Fixed a bug that normal maps are not interpreted correctly on Android and iOS environments.
 - [**closed**] Always SkinnedMeshRenderer.updateWhenOffscreen is true for SkinnedMes… [#135](https://github.com/dwango/UniVRM/pull/135)
