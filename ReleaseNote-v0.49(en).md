@@ -18,6 +18,8 @@
 
 # Improvements
 
+- [**closed**] Update MToon to v1.8 [#149](https://github.com/dwango/UniVRM/pull/149)
+  - MToonのバージョンをv1.8に更新しました。
 - [**closed**] UniGLTF menu to VRM/UniGLTF. UniVRM menu to VRM/UniVRM [#131](https://github.com/dwango/UniVRM/pull/131)
   - Moved locations of `UniVRM` and `UniGLTF` to under `VRM`.
 - [**closed**] Remove code using legacy VRMLookAt in exporter [#134](https://github.com/dwango/UniVRM/pull/134)
@@ -27,7 +29,7 @@
 - [**closed**] Feature/fix schemas and use json schema instead of to json [#123](https://github.com/dwango/UniVRM/pull/123)
   - [Internal changes] Changed to use a new implementation of a JSON serializer by default and prepared to unify two kind of internal JSON serializers.
   - [内部]今まで2系統あったJSONのシリアライザを統一するための準備を行い、デフォルトで新実装を用いるようにしました。`v0.49`段階では両方選択可能ですが、次以降のバージョンで実装が統一される予定です。
-- [**closed**] add execution order number (avoid order conflict with vrik) [#124](https://github.com/dwango/UniVRM/pull/124)
+- [**closed**] add execution order number (avoid order conflict with vrik) [#124](https://github.com/dwango/UniVRM/pull/124) (by @neon-izm) 
   - IK操作を行うようなその他コンポーネントの計算後に`VRMSpringBone`関連のコンポーネントが実行されるように、デフォルトの実行優先度を変更しました。計算順序の問題による`VRMSpringBone`の動作の違和感が発生する可能性を下げます。
 - [**closed**] Feature/improve error checks for gltf [#119](https://github.com/dwango/UniVRM/pull/119)
   - Notify errors instead of ignoring when exporting unexpected values as GLTF. This makes bugs can be found earlier by not ignoring unexpected data.
@@ -36,5 +38,7 @@
 
 - [**closed**] Added GenericCallUtility [#148](https://github.com/dwango/UniVRM/pull/148)
   - AOT対策にExpression.Compileを回避する準備を行いました。
+- [**closed**] Fix unity 5 symbol [#150](https://github.com/dwango/UniVRM/pull/150)
+  - 上記のコーナーケースにおけるバグ修正。
 - [**closed**] Pure C # Project for UniJSON [#147](https://github.com/dwango/UniVRM/pull/147)
   - Unityに依存していないUniJSONを通常のC#として開発するプロジェクトを追加しました。
