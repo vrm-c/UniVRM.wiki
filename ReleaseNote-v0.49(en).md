@@ -1,6 +1,8 @@
 - commit: `43af` https://github.com/dwango/UniVRM/releases/tag/v0.49
 - milestone: https://github.com/dwango/UniVRM/milestone/8?closed=1
 
+(Now translating to English 🙏)
+
 # Bug fixes
 
 - [**closed**] Fix same mesh but different material [#143](https://github.com/dwango/UniVRM/pull/143)
