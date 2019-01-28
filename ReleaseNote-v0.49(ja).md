@@ -10,12 +10,12 @@
 - [**closed**] Fix normal maps are broken on Android(and also iOS) platforms [#139](https://github.com/dwango/UniVRM/pull/139)
   - AndroidやiOS上で法線マップが正しく読み込まれていなかった問題を修正しました。
 - [**closed**] Always SkinnedMeshRenderer.updateWhenOffscreen is true for SkinnedMes… [#135](https://github.com/dwango/UniVRM/pull/135)
-  - VRMFirstPerson.Setupにより生成される頭なしモデル(VRの一人称用)にデフォルトで `updateWhenOffscreen=true` を適用するようにしました。VRで自キャラの一部が出たり消えたりする問題の対策。
+  - VRMFirstPerson.Setupにより生成される頭なしモデル(VRの一人称用)にデフォルトで `updateWhenOffscreen=true` を適用するようにしました。VRで自キャラの一部が出たり消えたりする問題の対策です。
 - [**closed**] fixed BlendShapeProxy.OnDestroy [#132](https://github.com/dwango/UniVRM/pull/132)
   - BlendShapeProxyからMaterialを操作したときにOnDestroyで元に戻す処理を、EditorでMaterialアセットが見つかった時だけにしました。
-ランタイムではマテリアル・デストロイ済みのエラーになる場合がある。
+ランタイムではマテリアル・デストロイ済みのエラーになる場合がありました。
 - [**closed**] Fixed IFormatter.Clear that JsonFormatter.Clear dose not called. [#130](https://github.com/dwango/UniVRM/pull/130)
-  - バグ修正
+  - バグ修正。
 
 # 改良
 
@@ -35,6 +35,6 @@
 # その他
 
 - [**closed**] Added GenericCallUtility [#148](https://github.com/dwango/UniVRM/pull/148)
-  - AOT対策にExpression.Compileを回避する準備
+  - AOT対策にExpression.Compileを回避する準備を行いました。
 - [**closed**] Pure C # Project for UniJSON [#147](https://github.com/dwango/UniVRM/pull/147)
-  - Unityに依存していないUniJSONを通常のC#として開発するプロジェクト
+  - Unityに依存していないUniJSONを通常のC#として開発するプロジェクトを追加しました。
