@@ -29,7 +29,7 @@
   - [内部]いままで`-1`が出力されていたフィールドを出力しないように変更しました。
 - [**closed**] Feature/fix schemas and use json schema instead of to json [#123](https://github.com/dwango/UniVRM/pull/123)
   - [内部]今まで2系統あったJSONのシリアライザを統一するための準備を行い、デフォルトで新実装を用いるようにしました。`v0.49`段階では両方選択可能ですが、次以降のバージョンで実装が統一される予定です。
-- [**closed**] add execution order number (avoid order conflict with vrik) [#124] (neon-izm) (https://github.com/dwango/UniVRM/pull/124)
+- [**closed**] add execution order number (avoid order conflict with vrik) [#124](https://github.com/dwango/UniVRM/pull/124) (by @neon-izm) 
   - IK操作を行うようなその他コンポーネントの計算後に`VRMSpringBone`関連のコンポーネントが実行されるように、デフォルトの実行優先度を変更しました。計算順序の問題による`VRMSpringBone`の動作の違和感が発生する可能性を下げます。
 - [**closed**] Feature/improve error checks for gltf [#119](https://github.com/dwango/UniVRM/pull/119)
   - 意図しない値をGLTFとしてエクスポートしようとしたときに、今までは無視されていましたがエラーを出力するように変更しました。予期しないデータを無視しないことにより、バグの早期発見を行えるようにします。
