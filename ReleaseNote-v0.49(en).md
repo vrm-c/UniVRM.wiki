@@ -25,7 +25,7 @@
 - [**closed**] Remove code using legacy VRMLookAt in exporter [#134](https://github.com/dwango/UniVRM/pull/134)
   - Removed obsolete codes left from earlier versions.
 - [**closed**] Fix spec for fields which have indices, add minimum=0 for them [#129](https://github.com/dwango/UniVRM/pull/129)
-  - [Internal changes] the value -1 will not be output from the filed starting from v0.49.
+  - [Internal changes] the value -1 will not be output from the field starting from v0.49.
 - [**closed**] Feature/fix schemas and use json schema instead of to json [#123](https://github.com/dwango/UniVRM/pull/123)
   - [Internal changes] A new implementation of a JSON serializer set as Default has been prepared for unifying two current internal JSON serializers. While both of them are still available in v0.49, we will adopt the new implementation in the next version.
 - [**closed**] add execution order number (avoid order conflict with vrik) [#124](https://github.com/dwango/UniVRM/pull/124) (by @neon-izm) 
