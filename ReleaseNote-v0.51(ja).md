@@ -1,0 +1,2 @@
+- [**closed**] Bump version to 0.51.0. Support Semver [#193](https://github.com/dwango/UniVRM/pull/193)
+- [**closed**] Fix to restore Smoothness value when setting Metallic map [#185](https://github.com/dwango/UniVRM/pull/185)
