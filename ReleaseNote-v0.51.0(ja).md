@@ -1,4 +1,4 @@
-commit: 61c3 https://github.com/dwango/UniVRM/releases/tag/v0.51.0  
+commit: 1b36 https://github.com/dwango/UniVRM/releases/tag/v0.51.0  
 milestone: https://github.com/dwango/UniVRM/milestone/10?closed=1
 
 # バグ修正
