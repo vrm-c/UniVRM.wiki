@@ -12,7 +12,7 @@
 * タイトルを見ただけで話題が分かるようにしてください
 * ひとつのIssueの話題はひとつにしてください
 
-(TODO: Issue templateを用意する。)
+[issueの作成はこちらから行えます](https://github.com/dwango/UniVRM/issues/new/choose)。
 
 ### Pull requests
 
@@ -58,10 +58,10 @@
 ビルドに関する注意点は以下の2点です。
 
 - **submoudleを含んでいるため、`git submodule update --init --recursive`を初回に忘れないようにしてください。**
-- **Unityのプロジェクトバージョンは`5.6.3p1`としています。git commit時にバージョンに関する設定の変更を含まないようにしてください。**
+- **Unityのプロジェクトバージョンは`5.6.7f1`としています。git commit時にバージョンに関する設定の変更を含まないようにしてください。**
 
 ### `UniVRM`のテスト方法
 
-Unity Editorからは、(Unity `5.6.3p1`では)メニューの`Window/Test Runner`からテストを実行することができます。
+Unity Editorからは、(Unity `5.6.7f1`では)メニューの`Window/Test Runner`からテストを実行することができます。
 
 現時点ではPull requestを作成する前に、必ず全てのテストが通っていることを確認するようにお願いいたします。
