@@ -16,7 +16,7 @@
 - [**closed**] If Emission keyword is false, do not output a value [#227](https://github.com/vrm-c/UniVRM/pull/227)
   * Standerdシェーダを使用してエクスポートした時に、EmissionEnable = falseの状態でもEmissionColorが書き込まれてしまい、インポート時にEmissionColorが(0,0,0)でなかった場合はEmissionEnable = trueになってしまうバグの修正
 - [**closed**] Bake smoothness and roughnessFactor into textures.  [#222](https://github.com/vrm-c/UniVRM/pull/222)
-  * StanderdShaderでエクスポートする場合に、smoothness の値をMetaricTextureにベイクするように変更
+  * StanderdShaderでエクスポートする場合に、smoothness の値をMetallicTextureにベイクするように変更
 - [**closed**] Update minimum support Unity version to 5.6.7f1 [#210](https://github.com/vrm-c/UniVRM/pull/210)
   * Unityの最小サポートバージョンを5.6.7f1に変更
 - [**closed**] Save FirstPerson values on GUI correctly [#217](https://github.com/vrm-c/UniVRM/pull/217)
