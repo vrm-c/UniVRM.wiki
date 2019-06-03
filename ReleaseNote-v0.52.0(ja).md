@@ -6,6 +6,7 @@
 - [**closed**] Update MToon to v3.0 [#255](https://github.com/vrm-c/UniVRM/pull/255)
 - [**material**] update MToon v2.0 [#249](https://github.com/vrm-c/UniVRM/pull/249)
   * MToonの更新
+  * Unity2019.1で正常に動作するように修正
 - [**closed**] Move UnityEditorScripts items to the bottom of menu. [#252](https://github.com/vrm-c/UniVRM/pull/252)
   * UnityEditorScriptsの場所を移動
 - [**closed**] Add utility menu for VRMSpringBoneColliderGroup. [#253](https://github.com/vrm-c/UniVRM/pull/253)
