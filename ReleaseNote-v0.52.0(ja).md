@@ -1,7 +1,7 @@
 * commit: 1b36 https://github.com/dwango/UniVRM/releases/tag/v0.52.0
 * milestone: https://github.com/dwango/UniVRM/milestone/11?closed=1
 
-## v0.52.0 (03/06/2019)
+## v0.52.0 (04/06/2019)
 ### 更新内容
 - [**closed**] Update MToon to v3.0 [#255](https://github.com/vrm-c/UniVRM/pull/255)
 - [**material**] update MToon v2.0 [#249](https://github.com/vrm-c/UniVRM/pull/249)
