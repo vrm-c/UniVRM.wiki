@@ -1,3 +1,6 @@
+* commit: https://github.com/vrm-c/UniVRM/releases/tag/v0.53.0
+* milestone: https://github.com/vrm-c/UniVRM/milestone/12?closed=1
+
 ### 変更内容
 
 ## v0.53.0 (05/06/2019)
