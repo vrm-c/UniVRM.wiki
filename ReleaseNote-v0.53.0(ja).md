@@ -6,6 +6,6 @@
 - [**closed**] update shaderProp [#260](https://github.com/vrm-c/UniVRM/pull/260)
   * MToonのShaderPropが一部エクスポート出来ていなかったバグの修正
 - [**closed**] Overwrite the mtoon version of the material [#262](https://github.com/vrm-c/UniVRM/pull/262) 
-  * Import時にUniVRMが所持しているMToonバージョンに変換する処理を追加
+  * Import時にUniVRMが所持しているMToonのバージョン番号に変換する処理を追加
 - [**closed**] update version numbder [#261](https://github.com/vrm-c/UniVRM/pull/261) 
   * バージョン番号更新
