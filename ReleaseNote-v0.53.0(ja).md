@@ -1,0 +1,11 @@
+### 変更内容
+
+## v0.53.0 (05/06/2019)
+- [**closed**] update MToon v3.1 [#263](https://github.com/vrm-c/UniVRM/pull/263)
+- [**closed**] add Mtoon new props [#259](https://github.com/vrm-c/UniVRM/pull/259)
+- [**closed**] update shaderProp [#260](https://github.com/vrm-c/UniVRM/pull/260)
+  * MToonのShaderPropが一部エクスポート出来ていなかったバグの修正
+- [**closed**] Overwrite the mtoon version of the material [#262](https://github.com/vrm-c/UniVRM/pull/262) 
+  * UniVRMが所持しているMToonバージョンに変換する処理を追加
+- [**closed**] update version numbder [#261](https://github.com/vrm-c/UniVRM/pull/261) 
+  * バージョン番号更新
