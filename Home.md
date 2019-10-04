@@ -6,7 +6,7 @@
 * [[glbファイルの作り方]] ([[How to create glb file]])
 * [[アニメーションのエクスポート対応状況]] ([[Support Status for Animation Exporter]])
 * [[BlendShapeのセットアップ]] ([[BlendShape Setup]])
-* [[PrefabがImportされるタイミングと上書きの注意]]
+* [[PrefabがImportされるタイミングと上書きの注意]] ([[Prefab Importer Behaviour]])
 
 # Programming Guide
 
