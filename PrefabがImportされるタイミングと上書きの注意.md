@@ -1,5 +1,3 @@
-# PrefabがImportされるタイミングと上書きの注意
-
 ## 0.49
 
 UnityEditorでVRMをAssetImportしたときに、Material, BlendShapeAvatarが既存の場合は上書きしません。
