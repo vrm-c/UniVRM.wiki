@@ -3,7 +3,7 @@
 
 ### 変更内容
 
-## v0.54.0 (16/12/2019)
+## v0.54.0 (17/12/2019)
 
 - [**closed**] Refer to vertex color when importing with UniUnlit [#343](https://github.com/vrm-c/UniVRM/pull/343)
     * UniUnlitシェーダかつ頂点カラーが書き込まれている場合、VColBlendModeが変更されるように修正
