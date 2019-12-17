@@ -34,6 +34,8 @@
     * Vector3Colorが読み込めなかった問題の修正
 - [**closed**] fix texture max size when import vrm [#310](https://github.com/vrm-c/UniVRM/pull/310)
     * TextureのMaxSizeを2048固定からTextureサイズに応じてMaxSizeを512~8192の間で設定するように修正
+- [**closed**] Feature fix vrm export parameter [#346](https://github.com/vrm-c/UniVRM/pull/346)
+    * ExportSettingsの設定が、入力順番によってUndoで戻ってしまう場合があった問題の修正
 
 ### その他修正
 
