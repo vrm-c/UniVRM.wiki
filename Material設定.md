@@ -21,5 +21,5 @@ GLTFでは、`doubleSided`、`Texture`と`Color`の乗算、`VertexColor`, `Colo
 `WIP`
 
 # MToon
-* https://niconare.nicovideo.jp/watch/kn3485
+* https://www.slideshare.net/VirtualCast/vrm-mtoon
 * https://vrm.dev/univrm/shaders/mtoon/
