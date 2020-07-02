@@ -82,7 +82,7 @@ public bool Equals(BlendShapeKey other)
     return ID == other.ID;
 }
 
-// #330以降でだいたい同じような動きをするコード
+// v0.56 でだいたい同じような動きをするコード
 static BlendShapeKey CreateKeyOld(string src)
 {
     // Enum があまり速くない(GC出たり)ようなので、パフォーマンス要件が厳しい場合は結果をキャッシュするなど一工夫することをおすすめします
