@@ -49,14 +49,42 @@ Since it was unclear how to create the BlendShapeKey, we have replaced with an e
 |public BlendShapeKey(string name, BlendShapePreset preset)|private|BlendShapePreset.Unknown's behavior was unclear when it was on. Use CreateFromPreset or CreateUnknown instead|
 |BlendShapeKey.CreateFrom|BlendShapeKey.CreateFromClip|Function's name indicates what it does|
 |new BlendShpaeKey(BlendShapePreset)|BlendShapeKey.CreateFromPreset|Replace overload with explicit function|
-|new BlendShpaeKey(string)|BlendShapeKey.CreateUnknown|Replace overload with explicit function. Prior to [#330](https://github.com/vrm-c/UniVRM/pull/330), Enum.Parse was used but it was fixed to Unknown|
+|new BlendShpaeKey(string)|BlendShapeKey.CreateUnknown|Replace overload with explicit function. Prior to [#330](https://github.com/vrm-c/UniVRM/pull/330), it operated like Enum.Parse(ignoreCase=true). If BlendShape was created by this function, it would become BlendShapePreset.Unknown|
 
-Reproduce the same behavior as #330 before
+* https://github.com/vrm-c/UniVRM/pull/330
+
+Reference codes
+
 ```cs
+// Behavior prior to #330
+public BlendShapeKey(string name) : this(name, BlendShapePreset.Unknown)
+{
+}
+
+public BlendShapeKey(string name, BlendShapePreset preset)
+{
+    Name = name.ToUpper();
+    Preset = preset;
+    if (Preset != BlendShapePreset.Unknown)
+    {
+        m_id = Preset.ToString().ToUpper();
+    }
+    else
+    {
+        m_id = Name;
+    }
+}
+
+public bool Equals(BlendShapeKey other)
+{
+    return ID == other.ID;
+}
+
+// Reproduce the same behavior in v0.56
 static BlendShapeKey CreateKeyOld(string src)
 {
-    // Since Enum.TryParse seems not fast enough (Garbage Collection issue), if performance requirements are high, 
-    // it is recommended to improve the performance like caching the results, etc.
+    // Since Enum seems not fast enough (Garbage Collection issue), if performance requirements are high, 
+    // it is recommended to improve the performance like using caching technique, etc.
     if (Enum.TryParse<BlendShapePreset>(src, true, out BlendShapePreset preset))
     {
         if (preset != BlendShapePreset.Unknown)
@@ -67,6 +95,7 @@ static BlendShapeKey CreateKeyOld(string src)
     return BlendShapeKey.CreateUnknown(src);
 }
 ```
+
 - [**closed**] **Update BlendShapeKey interface** [\#427](https://github.com/vrm-c/UniVRM/pull/427)
 
 
