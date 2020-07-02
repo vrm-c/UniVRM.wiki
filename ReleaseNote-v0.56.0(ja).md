@@ -49,9 +49,9 @@ BlendShapeKeyを作成する方法が不明瞭だったため、
 |before|after|備考|
 |-|-|-|
 |public BlendShapeKey(string name, BlendShapePreset preset)|private|BlendShapePreset.Unknownのときの挙動が不明瞭だった。代わりに、CreateFromPreset または CreateUnknown を使用してください|
-|BlendShapeKey.CreateFrom|BlendShapeKey.CreateFromClip|他の関数に名前を合わせる|
+|BlendShapeKey.CreateFrom|BlendShapeKey.CreateFromClip|他の関数に合わせて、名前を変更|
 |new BlendShpaeKey(BlendShapePreset)|BlendShapeKey.CreateFromPreset|オーバーロードをやめて明示的な関数に変更|
-|new BlendShpaeKey(string)|BlendShapeKey.CreateUnknown|オーバーロードをやめて明示的な関数に変更。#330 以前は、Enum.Parse してましたがUnknown固定です|
+|new BlendShpaeKey(string)|BlendShapeKey.CreateUnknown|オーバーロードをやめて明示的な関数に変更。#330 以前は、Enum.Parse(ignoreCase=true)　のような動作をしていました。この関数で作成した場合は、 BlendShapePreset.Unknown になります。|
 
 * https://github.com/vrm-c/UniVRM/pull/330
 
@@ -85,7 +85,7 @@ public bool Equals(BlendShapeKey other)
 // v0.56 でだいたい同じような動きをするコード
 static BlendShapeKey CreateKeyOld(string src)
 {
-    // Enum があまり速くない(GC出たり)ようなので、パフォーマンス要件が厳しい場合は結果をキャッシュするなど一工夫することをおすすめします
+    // Enum があまり速くない(GC出たり)ようなので、パフォーマンス要件が厳しい場合はキャッシュするなど工夫することをおすすめします
     if (Enum.TryParse<BlendShapePreset>(src, true, out BlendShapePreset preset))
     {
         if (preset != BlendShapePreset.Unknown)
