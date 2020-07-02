@@ -16,7 +16,7 @@ UniVRMのv0.56.0リリースです。以下の変更を注意してください�
 [Full Changelog](https://github.com/vrm-c/UniVRM/compare/v0.55.0...HEAD)
 
 - [**closed**] **Separate vrmshaders** [\#436](https://github.com/vrm-c/UniVRM/pull/436)
-  *`VRM`からパッケージを分割して、`VRMShaders`が独立。シェーダは`VRMShaders`に移動した
+  * `VRM`からパッケージを分割して、`VRMShaders`が独立。シェーダは`VRMShaders`に移動した
 - [**closed**] **update MToon** [\#435](https://github.com/vrm-c/UniVRM/pull/435)
   * MToonバージョンはv3.3に更新した
 - [**closed**] **Add mesh utility** [\#434](https://github.com/vrm-c/UniVRM/pull/434)
@@ -30,6 +30,8 @@ UniVRMのv0.56.0リリースです。以下の変更を注意してください�
   * UniVRMはパッケージとして使えるようになった
 - [**closed**] **Add texture transform extensions** [\#229](https://github.com/vrm-c/UniVRM/pull/229)
   * textureInfoの拡張であるKHR_texture_transformの対応
+- [**closed**] Fix vrm look at blend shape applyer [\#449](https://github.com/vrm-c/UniVRM/pull/449)
+  * BlendShapeで制御される目が動かないの問題を修正した
 - [**closed**] add error messages for export validation [\#447](https://github.com/vrm-c/UniVRM/pull/447)
   * エクスポート時、ルートに移動・回転・スケールがある場合にメッセージを出す
 - [**closed**] check invalid file name [\#445](https://github.com/vrm-c/UniVRM/pull/445)
