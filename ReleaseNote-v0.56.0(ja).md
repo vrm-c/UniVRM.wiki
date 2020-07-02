@@ -16,27 +16,6 @@
 * ShaderProperty 
 
 を `VRMShaders` フォルダに移動して、独立した UPM パッケージとしました。
-
-`https://github.com/vrm-c/UniVRM.git?path=/Assets/VRM`
-
-## UniVRM 作業中
-
-* commit: https://github.com/vrm-c/UniVRM/releases/tag/v0.56.0
-* milestone: https://github.com/vrm-c/UniVRM/milestone/15?closed=1
-
-# 大きい変更
-
-## Unity対応バージョンを更新
-
-* サポートバージョンを `Unity-2018.4LTS 以降` `.Net4` のみに更新しました。
-
-## VRMShaders フォルダを独立
-
-* MToon
-* UniUnlit
-* ShaderProperty 
-
-を `VRMShaders` フォルダに移動して、独立した UPM パッケージとしました。
 UniVRM-0.55 以前からアップグレードする場合は、 `Assets/VRM` を一度削除してからインストールしなおすことをおすすめします(unitypackageはファイルの移動に対応していないため)。
 
 - [**closed**] **Separate vrmshaders** [\#436](https://github.com/vrm-c/UniVRM/pull/436)
