@@ -9,6 +9,9 @@
 
 * サポートバージョンを `Unity-2018.4LTS 以降` `.Net4` のみに更新しました。
 
+- [**closed**] Update Unity version [\#420](https://github.com/vrm-c/UniVRM/pull/420)
+  * UnVRMのUnityバージョンは`5.6.7f1`から`2018.4.23f1`に更新した
+
 ## VRMShaders フォルダを独立
 
 * MToon
@@ -59,35 +62,44 @@ SkinnedMeshRenderer + Mesh を
 - [**closed**] **Add mesh utility** [\#434](https://github.com/vrm-c/UniVRM/pull/434)
   * メッシュを分割するUtilityを追加した
 
-# その他のChangelog
-
-[Full Changelog](https://github.com/vrm-c/UniVRM/compare/v0.55.0...HEAD)
+## Exporter の更新
 
 - [**closed**] **Add blendshape options to export dialog** [\#421](https://github.com/vrm-c/UniVRM/pull/421)
   * BlendShapeオプションをエクスポートダイアログに追加した
 - [**closed**] **ExporterWindowに警告メッセージを実装** [\#404](https://github.com/vrm-c/UniVRM/pull/404)
-- [**closed**] **Add texture transform extensions** [\#229](https://github.com/vrm-c/UniVRM/pull/229)
-  * textureInfoの拡張であるKHR_texture_transformの対応
-- [**closed**] Fix vrm look at blend shape applyer [\#449](https://github.com/vrm-c/UniVRM/pull/449)
-  * BlendShapeで制御される目が動かないの問題を修正した
 - [**closed**] add error messages for export validation [\#447](https://github.com/vrm-c/UniVRM/pull/447)
   * エクスポート時、ルートに移動・回転・スケールがある場合にメッセージを出す
-- [**closed**] check invalid file name [\#445](https://github.com/vrm-c/UniVRM/pull/445)
-  * テクスチャ名前が長すぎるとVRMファイルがエクスポート禁止。インポート時に制御文字のエスケープを追加した
-- [**closed**] update export UnityPackage menu [\#441](https://github.com/vrm-c/UniVRM/pull/441)
-  * VRMShadersを追加してUniJSON-standalone、UniHumanoid-standaloneとUniGLTF-standaloneを削除した
 - [**closed**] EditorExport時にアセットが見つかったTextureは、それを使う [\#433](https://github.com/vrm-c/UniVRM/pull/433)
   * Jpgフォマットのテクスチャは出力できるようになった
 - [**closed**] Fix nullcheck [\#432](https://github.com/vrm-c/UniVRM/pull/432)
   * BlendShapeProxyの無いモデルのエクスポート時(Vrmになる前の初回エクスポート)にエラーなっていた問題を修正した
-- [**closed**] Fix: SpringBone LateUpdate to FixedUpdate [\#430](https://github.com/vrm-c/UniVRM/pull/430) ([yoship1639](https://github.com/yoship1639))
-  * `fixed update`を追加して、`fixed update`か`late update`かを選べるようになった
 - [**closed**] Add an option to remove vertex color in export menu [\#428](https://github.com/vrm-c/UniVRM/pull/428)
   * 頂点カラー情報を削除するオプションを追加した
-- [**closed**] Update Unity version [\#420](https://github.com/vrm-c/UniVRM/pull/420)
-  * UnVRMのUnityバージョンは`5.6.7f1`から`2018.4.23f1`に更新した
 - [**closed**] Save the export directory [\#419](https://github.com/vrm-c/UniVRM/pull/419)
   * VRMエクスポート二回目からダイアログのデフォルトは前回の出力先を指定するようになった
+- [**closed**] Fix export nonactive mesh [\#401](https://github.com/vrm-c/UniVRM/pull/401)
+  * BlendShapeBindingによって参照される非アクティブなメッシュはエクスポートしない。対象オブジェクトはアクティブなメッシュがない場合、エクスポートしない
+- [**closed**] Check bone names duplicate when export vrm file. [\#378](https://github.com/vrm-c/UniVRM/pull/378) ([neon-izm](https://github.com/neon-izm))
+  * 名前同じのボーンはエクスポート禁止
+
+## unitypackage
+
+- [**closed**] update export UnityPackage menu [\#441](https://github.com/vrm-c/UniVRM/pull/441)
+  * VRMShadersを追加してUniJSON-standalone、UniHumanoid-standaloneとUniGLTF-standaloneを削除した
+- [**closed**] asmdef をpackageに同梱するように変更 [\#405](https://github.com/vrm-c/UniVRM/pull/405)
+
+# その他のChangelog
+
+[Full Changelog](https://github.com/vrm-c/UniVRM/compare/v0.55.0...v0.56.0)
+
+- [**closed**] **Add texture transform extensions** [\#229](https://github.com/vrm-c/UniVRM/pull/229)
+  * textureInfoの拡張であるKHR_texture_transformの対応
+- [**closed**] Fix vrm look at blend shape applyer [\#449](https://github.com/vrm-c/UniVRM/pull/449)
+  * BlendShapeで制御される目が動かないの問題を修正した
+- [**closed**] check invalid file name [\#445](https://github.com/vrm-c/UniVRM/pull/445)
+  * テクスチャ名前が長すぎるとVRMファイルがエクスポート禁止。インポート時に制御文字のエスケープを追加した
+- [**closed**] Fix: SpringBone LateUpdate to FixedUpdate [\#430](https://github.com/vrm-c/UniVRM/pull/430) ([yoship1639](https://github.com/yoship1639))
+  * `fixed update`を追加して、`fixed update`か`late update`かを選べるようになった
 - [**closed**] fix MaterialImporter and TextureTransformTest [\#417](https://github.com/vrm-c/UniVRM/pull/417)
   * ImporterContextをMaterialImporterに持ち運ばなくても動くように変更した。それに伴ってテストも修正した
 - [**closed**] Add cache enum [\#416](https://github.com/vrm-c/UniVRM/pull/416)
@@ -99,11 +111,8 @@ SkinnedMeshRenderer + Mesh を
 - [**closed**] Fix argument textureitem [\#409](https://github.com/vrm-c/UniVRM/pull/409)
 - [**closed**] Changed to be able to extend texture loader. [\#408](https://github.com/vrm-c/UniVRM/pull/408)
   * テクスチャローダーを拡張できるように変更した
-- [**closed**] asmdef をpackageに同梱するように変更 [\#405](https://github.com/vrm-c/UniVRM/pull/405)
 - [**closed**] fix glTFPbrMetallicRoughness init. [\#403](https://github.com/vrm-c/UniVRM/pull/403)
   * materials[]->pbrMetallicRoughnessの項目が無い場合にImportに失敗するの問題を修正した
-- [**closed**] Fix export nonactive mesh [\#401](https://github.com/vrm-c/UniVRM/pull/401)
-  * BlendShapeBindingによって参照される非アクティブなメッシュはエクスポートしない。対象オブジェクトはアクティブなメッシュがない場合、エクスポートしない
 - [**closed**] Fix blendshape uppercase bug. [\#399](https://github.com/vrm-c/UniVRM/pull/399) ([sh-akira](https://github.com/sh-akira))
   * BlendShap大文字のためにエラーが発生するバグを修正した
 - [**closed**] Fix: Large heap allocation in BoneMeshEraser.ExcludeTriangles [\#389](https://github.com/vrm-c/UniVRM/pull/389)
@@ -117,6 +126,4 @@ SkinnedMeshRenderer + Mesh を
   * Blenderから*.gltfや*.glbを書き出した際にモーフ名付きのメッシュが読み込まれない問題の修正を行いました
 - [**closed**] Adding support for editor preview on non-windows platforms [\#379](https://github.com/vrm-c/UniVRM/pull/379) ([sator-imaging](https://github.com/sator-imaging))
   * Windowsじゃないのプラットフォームのサポートの追加した。エディターのプレビューのみ
-- [**closed**] Check bone names duplicate when export vrm file. [\#378](https://github.com/vrm-c/UniVRM/pull/378) ([neon-izm](https://github.com/neon-izm))
-  * 名前同じのボーンはエクスポート禁止
 - [**closed**] Fix: memory leak in editor preview [\#325](https://github.com/vrm-c/UniVRM/pull/325) ([ropo](https://github.com/ropo))
