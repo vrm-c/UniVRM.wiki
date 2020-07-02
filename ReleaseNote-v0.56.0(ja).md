@@ -1,125 +1,83 @@
-# Changelog
+作業中
 
-## [Unreleased](https://github.com/vrm-c/UniVRM/tree/HEAD)
+* commit: https://github.com/vrm-c/UniVRM/releases/tag/v0.56.0
+* milestone: https://github.com/vrm-c/UniVRM/milestone/15?closed=1
+
+UniVRMのv0.56.0リリースです。以下の変更を注意してください：
+
+- `MToon`、`UniUnlit`、`ShaderProperty` は `VRMShaders`フォルダーに移動した。リポジトリから直接プルする場合、`VRM`フォルダー内の元の`MToon`を削除する必要があるかもしれません
+- BlendShapeのAPIが作り直されました
+
+最近、開発者のプロジェクトを管理しやすいのツール`Unity Package Manager`(UPM)を導入しましたので、
+これまでのところ、`VRM`、`VRMShaders`、`MeshUtility`はパッケージとして使えるようになっています。
+
+# Changelog
 
 [Full Changelog](https://github.com/vrm-c/UniVRM/compare/v0.55.0...HEAD)
 
-**Implemented enhancements:**
-
-- \[bug + fix idea\] VrmSpringbone.cs The higher the fps, the more "weird bounces" it does, found a possible fix that may improve performance. [\#425](https://github.com/vrm-c/UniVRM/issues/425)
-- Unity Package Manager \(UPM\) integration [\#395](https://github.com/vrm-c/UniVRM/issues/395)
-- asmdef を本体の unitypackage へ同梱 [\#391](https://github.com/vrm-c/UniVRM/issues/391)
-- BlendShapeの数が多いとファイルサイズが肥大化しがちである [\#295](https://github.com/vrm-c/UniVRM/issues/295)
-- Support exporting texture as jpg [\#245](https://github.com/vrm-c/UniVRM/issues/245)
-- KHR\_texture\_transformの対応 [\#216](https://github.com/vrm-c/UniVRM/issues/216)
-- タンジェントがプリプロセッサで自動的生成されている [\#55](https://github.com/vrm-c/UniVRM/issues/55)
-- Spring Bones Not Working Well With Colliders [\#52](https://github.com/vrm-c/UniVRM/issues/52)
-- BlendShapeProxyの各BlendShapeClipの値について [\#29](https://github.com/vrm-c/UniVRM/issues/29)
-- 半透明テクスチャの扱い [\#28](https://github.com/vrm-c/UniVRM/issues/28)
-
-**Fixed bugs:**
-
-- Humanoidのボーンと同名のボーンを持っているモデルをExportするとEditorが固まる問題 [\#376](https://github.com/vrm-c/UniVRM/issues/376)
-- pbrMetallicRoughnessの項目が無い場合にImportに失敗する [\#371](https://github.com/vrm-c/UniVRM/issues/371)
-- Export時にエラーが発生する [\#366](https://github.com/vrm-c/UniVRM/issues/366)
-- uniGLTF1.28 export when the model contain animator, it can't work [\#365](https://github.com/vrm-c/UniVRM/issues/365)
-- EditModeテスト「VRM.Samples.Editor.Tests.VRMImportExportTests」が失敗している [\#357](https://github.com/vrm-c/UniVRM/issues/357)
-- Experimental Exportをしたときに、マテリアルのシェーダーが unlit から Standard に変わる [\#351](https://github.com/vrm-c/UniVRM/issues/351)
-- Experimental Exportをしたときに、nodes配下のchildrenが空配列になる [\#350](https://github.com/vrm-c/UniVRM/issues/350)
-- fbxからExportするときにReduce Blendshape sizeをチェックするとvrmファイルが生成されない [\#349](https://github.com/vrm-c/UniVRM/issues/349)
-- fbx/vrmからExportするとVRMファイルは生成されるがエラーが出る [\#348](https://github.com/vrm-c/UniVRM/issues/348)
-- 「Compress Assets on Import」のチェックを外すとVRMのインポートに失敗する場合がある [\#336](https://github.com/vrm-c/UniVRM/issues/336)
-- textureのmap類のカラースペースについて [\#309](https://github.com/vrm-c/UniVRM/issues/309)
-- Key miss [\#290](https://github.com/vrm-c/UniVRM/issues/290)
-- \[GLTF\] Animation読み書き [\#96](https://github.com/vrm-c/UniVRM/issues/96)
-
-**Closed issues:**
-
-- エクスポート時に Reduce blendshape size を有効にすると、シーンの元のモデルのblendShapeまで減少してしまう [\#423](https://github.com/vrm-c/UniVRM/issues/423)
-- VROID Model Face Clipping when Camera too close, when animator attached [\#422](https://github.com/vrm-c/UniVRM/issues/422)
-- VRMファイルをテキストエディタで開くと文字化けする? [\#418](https://github.com/vrm-c/UniVRM/issues/418)
-- Not exporting shader [\#414](https://github.com/vrm-c/UniVRM/issues/414)
-- Changed to be able to extend texture loader [\#407](https://github.com/vrm-c/UniVRM/issues/407)
-- サポート外のシェーダを使用している場合はExport時に警告を出す [\#402](https://github.com/vrm-c/UniVRM/issues/402)
-- BlendShapeClipから直接Keyを参照出来るプロパティを追加する [\#400](https://github.com/vrm-c/UniVRM/issues/400)
-- ルートオブジェクトが非アクティブのVRMモデルをExportするとImportできないVRMファイルが出力される [\#398](https://github.com/vrm-c/UniVRM/issues/398)
-- Add export option to remove vertex color on export. [\#390](https://github.com/vrm-c/UniVRM/issues/390)
-- Change ImporterContext.OnLoadModel return value to IEnumerator for RuntimeImport [\#385](https://github.com/vrm-c/UniVRM/issues/385)
-- 特定の言語環境下において、BVHロードに失敗する [\#382](https://github.com/vrm-c/UniVRM/issues/382)
-- Unity2017.4.28f1でExport時に応答なしになる。 [\#374](https://github.com/vrm-c/UniVRM/issues/374)
-- Unity 2019.3 へのプロジェクトアップグレード時にVRMが再インポートされる [\#373](https://github.com/vrm-c/UniVRM/issues/373)
-- could you add  KHR\_Texture\_transform extension? [\#367](https://github.com/vrm-c/UniVRM/issues/367)
-- Unlitシェーダーについて提案 [\#364](https://github.com/vrm-c/UniVRM/issues/364)
-- BlendShape一覧と頭が表示されずVRM書き出しが出来なくなる [\#363](https://github.com/vrm-c/UniVRM/issues/363)
-- UniVRM 0.55のバージョン文字列が0.54のままになっている [\#361](https://github.com/vrm-c/UniVRM/issues/361)
-- 0.54.0のExperimental Exportのデフォルトをfalseにしたものをいったん年内リリースお願いしたいです [\#355](https://github.com/vrm-c/UniVRM/issues/355)
-- Unity Asset Store への登録 [\#334](https://github.com/vrm-c/UniVRM/issues/334)
-- 法線の転写情報がMtoonで反映されない [\#327](https://github.com/vrm-c/UniVRM/issues/327)
-- AliciaSolid\_vrm-0.40 validation fails [\#315](https://github.com/vrm-c/UniVRM/issues/315)
-- Loading uses too much memory [\#303](https://github.com/vrm-c/UniVRM/issues/303)
-- When I imported the vrm file, the Unity crashed. [\#292](https://github.com/vrm-c/UniVRM/issues/292)
-- \[エディタ拡張\] VRM正規化時のデフォルト出力先フォルダ [\#282](https://github.com/vrm-c/UniVRM/issues/282)
-- Can add support for gltf  export?   [\#248](https://github.com/vrm-c/UniVRM/issues/248)
-- 正規化されたVRMモデルにてNormalマップが動作しない [\#235](https://github.com/vrm-c/UniVRM/issues/235)
-- refactoring MaterialImporter  [\#230](https://github.com/vrm-c/UniVRM/issues/230)
-- x.extensions.KHR\_materials\_unlit != null always true [\#209](https://github.com/vrm-c/UniVRM/issues/209)
-- MToon: We need descriptions about these materialProperties [\#172](https://github.com/vrm-c/UniVRM/issues/172)
-- Remove mesh that created VRMFirstPerson when OnDestory [\#138](https://github.com/vrm-c/UniVRM/issues/138)
-- Call VRMFirstPerson.CreateHeadlessModelForSkinnedMeshRenderer only for SkinnedMeshRenderer that contains target bone weight [\#136](https://github.com/vrm-c/UniVRM/issues/136)
-- Clean up at BlendShapeProxy.OnDestroy is only for Editor [\#121](https://github.com/vrm-c/UniVRM/issues/121)
-- 正規化を繰り返すと足が内側に移動する [\#87](https://github.com/vrm-c/UniVRM/issues/87)
-- BlendShapeKeyのHash値キャッシュ [\#83](https://github.com/vrm-c/UniVRM/issues/83)
-- プロファイラの計測追加 [\#82](https://github.com/vrm-c/UniVRM/issues/82)
-- VRM export humanoid時に警告出す [\#80](https://github.com/vrm-c/UniVRM/issues/80)
-- 正規化時に足の接地補正 [\#79](https://github.com/vrm-c/UniVRM/issues/79)
-- AnimationImport時の不正なQuaternion対応 [\#78](https://github.com/vrm-c/UniVRM/issues/78)
-- standardシェーダーの取り扱いについて [\#70](https://github.com/vrm-c/UniVRM/issues/70)
-- materialPropatiesでシリアライズされるパラメータについて [\#69](https://github.com/vrm-c/UniVRM/issues/69)
-- colliderGroupのoffset座標のz軸のシリアライズについて [\#65](https://github.com/vrm-c/UniVRM/issues/65)
-- blendshapeGroupのマテリアルバインドについて [\#64](https://github.com/vrm-c/UniVRM/issues/64)
-
-**Merged pull requests:**
-
-- add error messages for export validation [\#447](https://github.com/vrm-c/UniVRM/pull/447) ([PoChang007](https://github.com/PoChang007))
-- fix invalid asset path [\#446](https://github.com/vrm-c/UniVRM/pull/446) ([PoChang007](https://github.com/PoChang007))
-- check invalid file name [\#445](https://github.com/vrm-c/UniVRM/pull/445) ([PoChang007](https://github.com/PoChang007))
-- correct git url [\#443](https://github.com/vrm-c/UniVRM/pull/443) ([PoChang007](https://github.com/PoChang007))
-- add constant UniGLTF.UniUnlit.Utils.ShaderName [\#442](https://github.com/vrm-c/UniVRM/pull/442) ([ousttrue](https://github.com/ousttrue))
-- update export UnityPackage menu [\#441](https://github.com/vrm-c/UniVRM/pull/441) ([ousttrue](https://github.com/ousttrue))
-- Unityのバージョン更新 [\#440](https://github.com/vrm-c/UniVRM/pull/440) ([ousttrue](https://github.com/ousttrue))
-- package作成のバグ修正 [\#439](https://github.com/vrm-c/UniVRM/pull/439) ([ousttrue](https://github.com/ousttrue))
-- Separate vrmshaders [\#436](https://github.com/vrm-c/UniVRM/pull/436) ([ousttrue](https://github.com/ousttrue))
-- update MToon [\#435](https://github.com/vrm-c/UniVRM/pull/435) ([ousttrue](https://github.com/ousttrue))
-- Add mesh utility [\#434](https://github.com/vrm-c/UniVRM/pull/434) ([PoChang007](https://github.com/PoChang007))
-- EditorExport時にアセットが見つかったTextureは、それを使う [\#433](https://github.com/vrm-c/UniVRM/pull/433) ([ousttrue](https://github.com/ousttrue))
-- Fix nullcheck [\#432](https://github.com/vrm-c/UniVRM/pull/432) ([ousttrue](https://github.com/ousttrue))
-- Fix: SpringBone LateUpdate to FixedUpdate [\#430](https://github.com/vrm-c/UniVRM/pull/430) ([yoship1639](https://github.com/yoship1639))
-- Remove multi byte character from English template. [\#429](https://github.com/vrm-c/UniVRM/pull/429) ([ousttrue](https://github.com/ousttrue))
-- Add an option to remove vertex color in export menu [\#428](https://github.com/vrm-c/UniVRM/pull/428) ([PoChang007](https://github.com/PoChang007))
-- Update BlendShapeKey interface [\#427](https://github.com/vrm-c/UniVRM/pull/427) ([ousttrue](https://github.com/ousttrue))
-- Add blendshape options to export dialog [\#421](https://github.com/vrm-c/UniVRM/pull/421) ([ousttrue](https://github.com/ousttrue))
-- Update Unity version [\#420](https://github.com/vrm-c/UniVRM/pull/420) ([ousttrue](https://github.com/ousttrue))
-- Save the export directory [\#419](https://github.com/vrm-c/UniVRM/pull/419) ([PoChang007](https://github.com/PoChang007))
-- fix MaterialImporter and TextureTransformTest [\#417](https://github.com/vrm-c/UniVRM/pull/417) ([hiroj](https://github.com/hiroj))
-- Add cache enum [\#416](https://github.com/vrm-c/UniVRM/pull/416) ([hiroj](https://github.com/hiroj))
-- Suppress gabage collection due to using linq [\#413](https://github.com/vrm-c/UniVRM/pull/413) ([Kohei-Yanagida](https://github.com/Kohei-Yanagida))
-- VrmFirstPersonを修正 [\#412](https://github.com/vrm-c/UniVRM/pull/412) ([ousttrue](https://github.com/ousttrue))
-- fix multi frame blendShape [\#410](https://github.com/vrm-c/UniVRM/pull/410) ([hiroj](https://github.com/hiroj))
-- Fix argument textureitem [\#409](https://github.com/vrm-c/UniVRM/pull/409) ([hiroj](https://github.com/hiroj))
-- Changed to be able to extend texture loader. [\#408](https://github.com/vrm-c/UniVRM/pull/408) ([hiroj](https://github.com/hiroj))
-- License To VRM Consortium [\#406](https://github.com/vrm-c/UniVRM/pull/406) ([hiroj](https://github.com/hiroj))
-- asmdef をpackageに同梱するように変更 [\#405](https://github.com/vrm-c/UniVRM/pull/405) ([hiroj](https://github.com/hiroj))
-- ExporterWindowに警告メッセージを実装 [\#404](https://github.com/vrm-c/UniVRM/pull/404) ([ousttrue](https://github.com/ousttrue))
-- fix glTFPbrMetallicRoughness init. [\#403](https://github.com/vrm-c/UniVRM/pull/403) ([hiroj](https://github.com/hiroj))
-- Fix export nonactive mesh [\#401](https://github.com/vrm-c/UniVRM/pull/401) ([ousttrue](https://github.com/ousttrue))
-- Fix blendshape uppercase bug. [\#399](https://github.com/vrm-c/UniVRM/pull/399) ([sh-akira](https://github.com/sh-akira))
-- Add Basic UPM integration [\#393](https://github.com/vrm-c/UniVRM/pull/393) ([eelstork](https://github.com/eelstork))
-- Fix: Large heap allocation in BoneMeshEraser.ExcludeTriangles [\#389](https://github.com/vrm-c/UniVRM/pull/389) ([TORISOUP](https://github.com/TORISOUP))
-- onloadmodel to return ienumerator [\#386](https://github.com/vrm-c/UniVRM/pull/386) ([hiroj](https://github.com/hiroj))
-- Bvhのfloat.parseのロケール問題を修正 [\#383](https://github.com/vrm-c/UniVRM/pull/383) ([ousttrue](https://github.com/ousttrue))
-- Add non-string based method to search prefab [\#381](https://github.com/vrm-c/UniVRM/pull/381) ([sator-imaging](https://github.com/sator-imaging))
-- Support mesh sharing morph target [\#380](https://github.com/vrm-c/UniVRM/pull/380) ([mkc1370](https://github.com/mkc1370))
-- Adding support for editor preview on non-windows platforms [\#379](https://github.com/vrm-c/UniVRM/pull/379) ([sator-imaging](https://github.com/sator-imaging))
-- Check bone names duplicate when export vrm file. [\#378](https://github.com/vrm-c/UniVRM/pull/378) ([neon-izm](https://github.com/neon-izm))
-- Fix: memory leak in editor preview [\#325](https://github.com/vrm-c/UniVRM/pull/325) ([ropo](https://github.com/ropo))
-- Add texture transform extensions [\#229](https://github.com/vrm-c/UniVRM/pull/229) ([hiroj](https://github.com/hiroj))
+- [**closed**] **Separate vrmshaders** [\#436](https://github.com/vrm-c/UniVRM/pull/436)
+  *`VRM`からパッケージを分割して、`VRMShaders`が独立。シェーダは`VRMShaders`に移動した
+- [**closed**] **update MToon** [\#435](https://github.com/vrm-c/UniVRM/pull/435)
+  * MToonバージョンはv3.3に更新した
+- [**closed**] **Add mesh utility** [\#434](https://github.com/vrm-c/UniVRM/pull/434)
+  * メッシュを分割するUtilityを追加した
+- [**closed**] **Update BlendShapeKey interface** [\#427](https://github.com/vrm-c/UniVRM/pull/427)
+  * BlendShapeKeyのインタフェースを厳格化、整理
+  - [**closed**] **Add blendshape options to export dialog** [\#421](https://github.com/vrm-c/UniVRM/pull/421)
+  * BlendShapeオプションをエクスポートダイアログに追加した
+- [**closed**] **ExporterWindowに警告メッセージを実装** [\#404](https://github.com/vrm-c/UniVRM/pull/404)
+- [**closed**] **Add Basic UPM integration** [\#393](https://github.com/vrm-c/UniVRM/pull/393) ([eelstork](https://github.com/eelstork))
+  * UniVRMはパッケージとして使えるようになった
+- [**closed**] **Add texture transform extensions** [\#229](https://github.com/vrm-c/UniVRM/pull/229)
+  * textureInfoの拡張であるKHR_texture_transformの対応
+- [**closed**] add error messages for export validation [\#447](https://github.com/vrm-c/UniVRM/pull/447)
+  * エクスポート時、ルートに移動・回転・スケールがある場合にメッセージを出す
+- [**closed**] check invalid file name [\#445](https://github.com/vrm-c/UniVRM/pull/445)
+  * テクスチャ名前が長すぎるとVRMファイルがエクスポート禁止。インポート時に制御文字のエスケープを追加した
+- [**closed**] add constant UniGLTF.UniUnlit.Utils.ShaderName [\#442](https://github.com/vrm-c/UniVRM/pull/442)
+- [**closed**] update export UnityPackage menu [\#441](https://github.com/vrm-c/UniVRM/pull/441)
+  * VRMShadersを追加してUniJSON-standalone、UniHumanoid-standaloneとUniGLTF-standaloneを削除した
+- [**closed**] EditorExport時にアセットが見つかったTextureは、それを使う [\#433](https://github.com/vrm-c/UniVRM/pull/433)
+  * Jpgフォマットのテクスチャは出力できるようになった
+- [**closed**] Fix nullcheck [\#432](https://github.com/vrm-c/UniVRM/pull/432)
+  * BlendShapeProxyの無いモデルのエクスポート時(Vrmになる前の初回エクスポート)にエラーなっていた問題を修正した
+- [**closed**] Fix: SpringBone LateUpdate to FixedUpdate [\#430](https://github.com/vrm-c/UniVRM/pull/430) ([yoship1639](https://github.com/yoship1639))
+  * `fixed update`を追加して、`fixed update`か`late update`かを選べるようになった
+- [**closed**] Add an option to remove vertex color in export menu [\#428](https://github.com/vrm-c/UniVRM/pull/428)
+  * 頂点カラー情報を削除するオプションを追加した
+- [**closed**] Update Unity version [\#420](https://github.com/vrm-c/UniVRM/pull/420)
+  * UnVRMのUnityバージョンは`5.6.7f1`から`2018.4.23f1`に更新した
+- [**closed**] Save the export directory [\#419](https://github.com/vrm-c/UniVRM/pull/419)
+  * VRMエクスポート二回目からダイアログのデフォルトは前回の出力先を指定するようになった
+- [**closed**] fix MaterialImporter and TextureTransformTest [\#417](https://github.com/vrm-c/UniVRM/pull/417)
+  * ImporterContextをMaterialImporterに持ち運ばなくても動くように変更した。それに伴ってテストも修正した
+- [**closed**] Add cache enum [\#416](https://github.com/vrm-c/UniVRM/pull/416)
+  * Enum.Parse and Enum.GetValuesをキャッシュする
+- [**closed**] Suppress garbage collection due to using linq [\#413](https://github.com/vrm-c/UniVRM/pull/413)
+  * LINQ構文使用によってVRMロード時に発生していたGCを抑制を対応した
+- [**closed**] VrmFirstPersonを修正 [\#412](https://github.com/vrm-c/UniVRM/pull/412)
+- [**closed**] fix multi frame blendShape [\#410](https://github.com/vrm-c/UniVRM/pull/410)
+- [**closed**] Fix argument textureitem [\#409](https://github.com/vrm-c/UniVRM/pull/409)
+- [**closed**] Changed to be able to extend texture loader. [\#408](https://github.com/vrm-c/UniVRM/pull/408)
+  * テクスチャローダーを拡張できるように変更した
+- [**closed**] asmdef をpackageに同梱するように変更 [\#405](https://github.com/vrm-c/UniVRM/pull/405)
+- [**closed**] fix glTFPbrMetallicRoughness init. [\#403](https://github.com/vrm-c/UniVRM/pull/403)
+  * materials[]->pbrMetallicRoughnessの項目が無い場合にImportに失敗するの問題を修正した
+- [**closed**] Fix export nonactive mesh [\#401](https://github.com/vrm-c/UniVRM/pull/401)
+  * BlendShapeBindingによって参照される非アクティブなメッシュはエクスポートしない。対象オブジェクトはアクティブなメッシュがない場合、エクスポートしない
+- [**closed**] Fix blendshape uppercase bug. [\#399](https://github.com/vrm-c/UniVRM/pull/399) ([sh-akira](https://github.com/sh-akira))
+  * BlendShap大文字のためにエラーが発生するバグを修正した
+- [**closed**] Fix: Large heap allocation in BoneMeshEraser.ExcludeTriangles [\#389](https://github.com/vrm-c/UniVRM/pull/389)
+  * 頂点数が多いモデルを読み込んだ時に、BoneMeshEraser.ExcludeTriangles内で大量のヒープアロケートが発生していたの問題を対応した
+- [**closed**] onloadmodel to return ienumerator [\#386](https://github.com/vrm-c/UniVRM/pull/386)
+  * ImporterContext.OnLoadModelの戻り値をIEnumeratorに変更した
+- [**closed**] Bvhのfloat.parseのロケール問題を修正 [\#383](https://github.com/vrm-c/UniVRM/pull/383)
+  * ロケールを無視して英語で処理してしまうため、小数点が、ピリオドでないロケール(フランス語など)に対する修正
+- [**closed**] Add non-string based method to search prefab [\#381](https://github.com/vrm-c/UniVRM/pull/381) ([sator-imaging](https://github.com/sator-imaging))
+- [**closed**] Support mesh sharing morph target [\#380](https://github.com/vrm-c/UniVRM/pull/380) ([mkc1370](https://github.com/mkc1370))
+  * Blenderから*.gltfや*.glbを書き出した際にモーフ名付きのメッシュが読み込まれない問題の修正を行いました
+- [**closed**] Adding support for editor preview on non-windows platforms [\#379](https://github.com/vrm-c/UniVRM/pull/379) ([sator-imaging](https://github.com/sator-imaging))
+  * Windowsじゃないのプラットフォームのサポートの追加した。エディターのプレビューのみ
+- [**closed**] Check bone names duplicate when export vrm file. [\#378](https://github.com/vrm-c/UniVRM/pull/378) ([neon-izm](https://github.com/neon-izm))
+  * 名前同じのボーンはエクスポート禁止
+- [**closed**] Fix: memory leak in editor preview [\#325](https://github.com/vrm-c/UniVRM/pull/325) ([ropo](https://github.com/ropo))
