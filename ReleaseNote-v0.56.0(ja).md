@@ -76,6 +76,9 @@ static BlendShapeKey CreateKeyOld(string src)
 * `https://github.com/vrm-c/UniVRM.git?path=/Assets/MeshUtilty`
 
 で導入できます。
+
+https://github.com/vrm-c/UniVRM/tree/master/Assets/MeshUtility
+
 SkinnedMeshRenderer + Mesh を 
 
 * SkinnedMeshRenderer + Mesh(BlendShapeのある三角形を含むコピー)
