@@ -53,11 +53,39 @@ BlendShapeKeyを作成する方法が不明瞭だったため、
 |new BlendShpaeKey(BlendShapePreset)|BlendShapeKey.CreateFromPreset|オーバーロードをやめて明示的な関数に変更|
 |new BlendShpaeKey(string)|BlendShapeKey.CreateUnknown|オーバーロードをやめて明示的な関数に変更。#330 以前は、Enum.Parse してましたがUnknown固定です|
 
-#330 以前と同じ動きにする方法
+* https://github.com/vrm-c/UniVRM/pull/330
+
+参考コード
+
 ```cs
+// #330以前の動作
+public BlendShapeKey(string name) : this(name, BlendShapePreset.Unknown)
+{
+}
+
+public BlendShapeKey(string name, BlendShapePreset preset)
+{
+    Name = name.ToUpper();
+    Preset = preset;
+    if (Preset != BlendShapePreset.Unknown)
+    {
+        m_id = Preset.ToString().ToUpper();
+    }
+    else
+    {
+        m_id = Name;
+    }
+}
+
+public bool Equals(BlendShapeKey other)
+{
+    return ID == other.ID;
+}
+
+// #330以降でだいたい同じような動きをするコード
 static BlendShapeKey CreateKeyOld(string src)
 {
-    // Enum.TryParse があまり速くない(GC出たり)ようなので、パフォーマンス要件が厳しい場合は結果をキャッシュするなど一工夫することをおすすめします
+    // Enum があまり速くない(GC出たり)ようなので、パフォーマンス要件が厳しい場合は結果をキャッシュするなど一工夫することをおすすめします
     if (Enum.TryParse<BlendShapePreset>(src, true, out BlendShapePreset preset))
     {
         if (preset != BlendShapePreset.Unknown)
@@ -68,6 +96,7 @@ static BlendShapeKey CreateKeyOld(string src)
     return BlendShapeKey.CreateUnknown(src);
 }
 ```
+
 - [**closed**] **Update BlendShapeKey interface** [\#427](https://github.com/vrm-c/UniVRM/pull/427)
 
 
