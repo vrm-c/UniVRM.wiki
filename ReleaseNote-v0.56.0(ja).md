@@ -54,7 +54,19 @@ BlendShapeKeyを作成する方法が間違えやすく分かりにくかった�
 |new BlendShpaeKey(string)|BlendShapeKey.CreateUnknown|前は、Enum.Parse してましたが、しない挙動に変更|
 
 ```cs
-// 依然と同じ動きにする方法
+// 以前と同じ動きにする方法
+static BlendShapeKey CreateKeyOld(string src)
+{
+    // Enum.TryParse があまり速くない(GC出たり)ようなので、パフォーマンス要件が厳しい場合は結果をキャッシュするなど一工夫することをおすすめします
+    if (Enum.TryParse<BlendShapePreset>(src, true, out BlendShapePreset preset))
+    {
+        if (preset != BlendShapePreset.Unknown)
+        {
+            return BlendShapeKey.CreateFromPreset(preset);
+        }
+    }
+    return BlendShapeKey.CreateUnknown(src);
+}
 ```
 
 - [**closed**] **Update BlendShapeKey interface** [\#427](https://github.com/vrm-c/UniVRM/pull/427)
