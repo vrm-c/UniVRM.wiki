@@ -44,6 +44,19 @@ VRM が VRMShaders に依存しています。
 BlendShapeKeyを作成する方法が間違えやすく分かりにくかったため、
 明示的な API に置き換えました。
 
+* BlendShapeClip.Key 追加
+
+|before|after|備考|
+|-|-|-|
+|public BlendShapeKey(string name, BlendShapePreset preset)|private|Preset.Unknownのときの挙動が不明瞭だった。代わりに、CreateFromPreset または CreateUnknown を使用してください|
+|BlendShapeKey.CreateFrom|BlendShapeKey.CreateFromClip|他の関数に名前を合わせる|
+|new BlendShpaeKey(BlendShapePreset)|BlendShapeKey.CreateFromPreset|オーバーロードをやめて明示的な関数に変更|
+|new BlendShpaeKey(string)|BlendShapeKey.CreateUnknown|前は、Enum.Parse してましたが、しない挙動に変更|
+
+```cs
+// 依然と同じ動きにする方法
+```
+
 - [**closed**] **Update BlendShapeKey interface** [\#427](https://github.com/vrm-c/UniVRM/pull/427)
   * BlendShapeKeyのインタフェースを厳格化、整理
 
