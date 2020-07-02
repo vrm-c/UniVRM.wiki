@@ -118,6 +118,8 @@ SkinnedMeshRenderer + Mesh を
 
 - [**closed**] **Add texture transform extensions** [\#229](https://github.com/vrm-c/UniVRM/pull/229)
   * textureInfoの拡張であるKHR_texture_transformの対応
+- [**closed**] BuildMesh load balancing in ImporterContext [\#451](https://github.com/vrm-c/UniVRM/pull/451)
+  * 動的読み込み時のフレームレート低下を防ぐためBuildMeshの処理をフレーム分散させるオプションを用意しました
 - [**closed**] Fix vrm look at blend shape applyer [\#449](https://github.com/vrm-c/UniVRM/pull/449)
   * BlendShapeで制御される目が動かないの問題を修正した
 - [**closed**] check invalid file name [\#445](https://github.com/vrm-c/UniVRM/pull/445)
