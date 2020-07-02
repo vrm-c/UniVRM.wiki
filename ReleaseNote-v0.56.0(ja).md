@@ -1,7 +1,7 @@
-作業中
-
 * commit: https://github.com/vrm-c/UniVRM/releases/tag/v0.56.0
 * milestone: https://github.com/vrm-c/UniVRM/milestone/15?closed=1
+
+[Full Changelog](https://github.com/vrm-c/UniVRM/compare/v0.55.0...v0.56.0)
 
 # 主な変更
 
@@ -113,8 +113,6 @@ SkinnedMeshRenderer + Mesh を
 - [**closed**] asmdef をpackageに同梱するように変更 [\#405](https://github.com/vrm-c/UniVRM/pull/405)
 
 # その他のChangelog
-
-[Full Changelog](https://github.com/vrm-c/UniVRM/compare/v0.55.0...v0.56.0)
 
 - [**closed**] **Add texture transform extensions** [\#229](https://github.com/vrm-c/UniVRM/pull/229)
   * textureInfoの拡張であるKHR_texture_transformの対応
