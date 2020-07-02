@@ -3,7 +3,7 @@
 * commit: https://github.com/vrm-c/UniVRM/releases/tag/v0.56.0
 * milestone: https://github.com/vrm-c/UniVRM/milestone/15?closed=1
 
-# 大きい変更
+# 主な変更
 
 ## Unity対応バージョンを更新
 
