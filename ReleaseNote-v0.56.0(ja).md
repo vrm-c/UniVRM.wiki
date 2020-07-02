@@ -29,7 +29,7 @@ UniVRM-0.55 以前からアップグレードする場合は、 `Assets/VRM` を
 
 ## UniVRM の UPM 対応
 
-`Unity-2019.3` で導入された `git url` によるパッケージ指定に対応しました。
+`Unity-2019.3` で導入された [git url](https://docs.unity3d.com/Manual/upm-ui-giturl.html) によるパッケージ指定に対応しました。
 以下の２つを登録することで UniVRM を使用できます。
 VRM が VRMShaders に依存しています。
 
