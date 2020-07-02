@@ -3,31 +3,90 @@
 * commit: https://github.com/vrm-c/UniVRM/releases/tag/v0.56.0
 * milestone: https://github.com/vrm-c/UniVRM/milestone/15?closed=1
 
-UniVRMのv0.56.0リリースです。以下の変更を注意してください：
+# 大きい変更
 
-- `MToon`、`UniUnlit`、`ShaderProperty` は `VRMShaders`フォルダーに移動した。リポジトリから直接プルする場合、`VRM`フォルダー内の元の`MToon`を削除する必要があるかもしれません
-- BlendShapeのAPIが作り直されました
+## Unity対応バージョンを更新
 
-最近、開発者のプロジェクトを管理しやすいのツール`Unity Package Manager`(UPM)を導入しましたので、
-これまでのところ、`VRM`、`VRMShaders`、`MeshUtility`はパッケージとして使えるようになっています。
+* サポートバージョンを `Unity-2018.4LTS 以降` `.Net4` のみに更新しました。
 
-# Changelog
+## VRMShaders フォルダを独立
 
-[Full Changelog](https://github.com/vrm-c/UniVRM/compare/v0.55.0...HEAD)
+* MToon
+* UniUnlit
+* ShaderProperty 
+
+を `VRMShaders` フォルダに移動して、独立した UPM パッケージとしました。
+
+`https://github.com/vrm-c/UniVRM.git?path=/Assets/VRM`
+
+## UniVRM 作業中
+
+* commit: https://github.com/vrm-c/UniVRM/releases/tag/v0.56.0
+* milestone: https://github.com/vrm-c/UniVRM/milestone/15?closed=1
+
+# 大きい変更
+
+## Unity対応バージョンを更新
+
+* サポートバージョンを `Unity-2018.4LTS 以降` `.Net4` のみに更新しました。
+
+## VRMShaders フォルダを独立
+
+* MToon
+* UniUnlit
+* ShaderProperty 
+
+を `VRMShaders` フォルダに移動して、独立した UPM パッケージとしました。
+UniVRM-0.55 以前からアップグレードする場合は、 `Assets/VRM` を一度削除してからインストールしなおすことをおすすめします(unitypackageはファイルの移動に対応していないため)。
 
 - [**closed**] **Separate vrmshaders** [\#436](https://github.com/vrm-c/UniVRM/pull/436)
   * `VRM`からパッケージを分割して、`VRMShaders`が独立。シェーダは`VRMShaders`に移動した
 - [**closed**] **update MToon** [\#435](https://github.com/vrm-c/UniVRM/pull/435)
   * MToonバージョンはv3.3に更新した
-- [**closed**] **Add mesh utility** [\#434](https://github.com/vrm-c/UniVRM/pull/434)
-  * メッシュを分割するUtilityを追加した
-- [**closed**] **Update BlendShapeKey interface** [\#427](https://github.com/vrm-c/UniVRM/pull/427)
-  * BlendShapeKeyのインタフェースを厳格化、整理
-  - [**closed**] **Add blendshape options to export dialog** [\#421](https://github.com/vrm-c/UniVRM/pull/421)
-  * BlendShapeオプションをエクスポートダイアログに追加した
-- [**closed**] **ExporterWindowに警告メッセージを実装** [\#404](https://github.com/vrm-c/UniVRM/pull/404)
+- [**closed**] add constant UniGLTF.UniUnlit.Utils.ShaderName [\#442](https://github.com/vrm-c/UniVRM/pull/442)
+
+## UniVRM の UPM 対応
+
+`Unity-2019.3` で導入された `git url` によるパッケージ指定に対応しました。
+以下の２つを登録することで UniVRM を使用できます。
+VRM が VRMShaders に依存しています。
+
+* `https://github.com/vrm-c/UniVRM.git?path=/Assets/VRM`
+* `https://github.com/vrm-c/UniVRM.git?path=/Assets/VRMShaders`
+
 - [**closed**] **Add Basic UPM integration** [\#393](https://github.com/vrm-c/UniVRM/pull/393) ([eelstork](https://github.com/eelstork))
   * UniVRMはパッケージとして使えるようになった
+
+## BlendShape周りの API 更新
+
+BlendShapeKeyを作成する方法が間違えやすく分かりにくかったため、
+明示的な API に置き換えました。
+
+- [**closed**] **Update BlendShapeKey interface** [\#427](https://github.com/vrm-c/UniVRM/pull/427)
+  * BlendShapeKeyのインタフェースを厳格化、整理
+
+## MeshUtility の追加
+
+* `https://github.com/vrm-c/UniVRM.git?path=/Assets/MeshUtilty`
+
+で導入できます。
+SkinnedMeshRenderer + Mesh を 
+
+* SkinnedMeshRenderer + Mesh(BlendShapeのある三角形を含むコピー)
+* SkinnedMeshRenderer + Mesh(BlednShapeの無い三角形を含むコピー)
+
+に分解します。
+
+- [**closed**] **Add mesh utility** [\#434](https://github.com/vrm-c/UniVRM/pull/434)
+  * メッシュを分割するUtilityを追加した
+
+# その他のChangelog
+
+[Full Changelog](https://github.com/vrm-c/UniVRM/compare/v0.55.0...HEAD)
+
+- [**closed**] **Add blendshape options to export dialog** [\#421](https://github.com/vrm-c/UniVRM/pull/421)
+  * BlendShapeオプションをエクスポートダイアログに追加した
+- [**closed**] **ExporterWindowに警告メッセージを実装** [\#404](https://github.com/vrm-c/UniVRM/pull/404)
 - [**closed**] **Add texture transform extensions** [\#229](https://github.com/vrm-c/UniVRM/pull/229)
   * textureInfoの拡張であるKHR_texture_transformの対応
 - [**closed**] Fix vrm look at blend shape applyer [\#449](https://github.com/vrm-c/UniVRM/pull/449)
@@ -36,7 +95,6 @@ UniVRMのv0.56.0リリースです。以下の変更を注意してください�
   * エクスポート時、ルートに移動・回転・スケールがある場合にメッセージを出す
 - [**closed**] check invalid file name [\#445](https://github.com/vrm-c/UniVRM/pull/445)
   * テクスチャ名前が長すぎるとVRMファイルがエクスポート禁止。インポート時に制御文字のエスケープを追加した
-- [**closed**] add constant UniGLTF.UniUnlit.Utils.ShaderName [\#442](https://github.com/vrm-c/UniVRM/pull/442)
 - [**closed**] update export UnityPackage menu [\#441](https://github.com/vrm-c/UniVRM/pull/441)
   * VRMShadersを追加してUniJSON-standalone、UniHumanoid-standaloneとUniGLTF-standaloneを削除した
 - [**closed**] EditorExport時にアセットが見つかったTextureは、それを使う [\#433](https://github.com/vrm-c/UniVRM/pull/433)
