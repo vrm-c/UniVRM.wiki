@@ -32,8 +32,8 @@ Starting from `Unity-2019.3`, you can specify the package you want to import via
 
 By adding the following git urls, UniVRM can be imported into the Unity project: 
 
-* `https://github.com/vrm-c/UniVRM.git?path=/Assets/VRM` => depends on `VRMShaders`
 * `https://github.com/vrm-c/UniVRM.git?path=/Assets/VRMShaders`
+* `https://github.com/vrm-c/UniVRM.git?path=/Assets/VRM` => depends on `VRMShaders`
 
 - [**closed**] **Add Basic UPM integration** [\#393](https://github.com/vrm-c/UniVRM/pull/393) ([eelstork](https://github.com/eelstork))
   * Integrated UniVRM with Unity Package manager
@@ -130,7 +130,7 @@ If some of triangles contain BlendShape in the skinned mesh, SkinnedMeshRenderer
 - [**closed**] Fix export nonactive mesh [\#401](https://github.com/vrm-c/UniVRM/pull/401)
   * Nonactive meshes referenced by BlendShapeBinding will not be exported. If there is no active mesh in a GameObject, Export is not allowed
 - [**closed**] Check bone names duplicate when export vrm file. [\#378](https://github.com/vrm-c/UniVRM/pull/378) ([neon-izm](https://github.com/neon-izm))
-  * Export bones with same name is not allowed
+  * Export bones with the same name is not allowed
 
 ## unitypackage
 
