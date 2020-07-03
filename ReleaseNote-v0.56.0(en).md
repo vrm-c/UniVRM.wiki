@@ -32,8 +32,15 @@ Starting from `Unity-2019.3`, you can specify the package you want to import via
 
 By adding the following git urls, UniVRM can be imported into the Unity project: 
 
-* `https://github.com/vrm-c/UniVRM.git?path=/Assets/VRMShaders`
-* `https://github.com/vrm-c/UniVRM.git?path=/Assets/VRM` => depends on `VRMShaders`
+```json
+// part of manifest.json
+{
+  "dependencies": {
+    "com.vrmc.univrm": "https://github.com/vrm-c/UniVRM.git?path=/Assets/VRM#v0.56.1",
+    "com.vrmc.vrmshaders": "https://github.com/vrm-c/UniVRM.git?path=/Assets/VRMShaders#v0.56.1",
+  }
+}
+```
 
 - [**closed**] **Add Basic UPM integration** [\#393](https://github.com/vrm-c/UniVRM/pull/393) ([eelstork](https://github.com/eelstork))
   * Integrated UniVRM with Unity Package manager
