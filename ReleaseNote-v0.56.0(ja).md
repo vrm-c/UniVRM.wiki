@@ -33,8 +33,8 @@ UniVRM-0.55 以前からアップグレードする場合は、 `Assets/VRM` を
 以下の２つを登録することで UniVRM を使用できます。
 VRM が VRMShaders に依存しています。
 
-* `https://github.com/vrm-c/UniVRM.git?path=/Assets/VRM`
 * `https://github.com/vrm-c/UniVRM.git?path=/Assets/VRMShaders`
+* `https://github.com/vrm-c/UniVRM.git?path=/Assets/VRM`
 
 - [**closed**] **Add Basic UPM integration** [\#393](https://github.com/vrm-c/UniVRM/pull/393) ([eelstork](https://github.com/eelstork))
   * UniVRMはパッケージとして使えるようになった
