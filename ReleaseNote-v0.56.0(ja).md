@@ -37,8 +37,8 @@ VRM が VRMShaders に依存しています。
 // manifest.json 抜粋
 {
   "dependencies": {
-    "com.vrmc.univrm": "https://github.com/vrm-c/UniVRM.git?path=/Assets/VRM#v0.56.1",
     "com.vrmc.vrmshaders": "https://github.com/vrm-c/UniVRM.git?path=/Assets/VRMShaders#v0.56.1",
+    "com.vrmc.univrm": "https://github.com/vrm-c/UniVRM.git?path=/Assets/VRM#v0.56.1",
   }
 }
 ```
