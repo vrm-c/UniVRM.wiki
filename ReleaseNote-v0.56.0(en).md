@@ -32,6 +32,8 @@ Starting from `Unity-2019.3`, you can specify the package you want to import via
 
 By adding the following git urls, UniVRM can be imported into the Unity project: 
 
+- https://github.com/vrm-c/UniVRM/releases
+
 - [**closed**] **Add Basic UPM integration** [\#393](https://github.com/vrm-c/UniVRM/pull/393) ([eelstork](https://github.com/eelstork))
   * Integrated UniVRM with Unity Package manager
 
