@@ -30,7 +30,7 @@ If you upgrade UniVRM from v0.55, it may require you to delete `Assets/VRM` in a
 We have adopted `Unity Package manager` (UPM), a handy way to manage projects for developers.
 Starting from `Unity-2019.3`, you can specify the package you want to import via [git url](https://docs.unity3d.com/Manual/upm-ui-giturl.html).
 
-By adding the following git urls, UniVRM can be imported into the Unity project: 
+By adding the package's git url provided in Release page, UniVRM can be imported into the Unity project: 
 
 - https://github.com/vrm-c/UniVRM/releases
 
