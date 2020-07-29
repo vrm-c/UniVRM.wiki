@@ -8,8 +8,8 @@
 ## Exporter
 
 - [**closed**] ボーン名重複と、RootのTRSを警告に下げてエクスポートできるようにした [\#478](https://github.com/vrm-c/UniVRM/pull/478)
-  * A VRM model is allowed to export if there are bones with the same name in this model. Only the warning message will be given in Export dialog. Those bones will be renamed automatically
-  * A VRM model is allowed to export if Root's translation, rotation and scale are not Default values. However, those values will be lost
+  * A model is allowed to export if there are bones with the same name in this model. Only the warning message will be given in Export dialog. Those bones will be renamed automatically
+  * A model is allowed to export if Root's translation, rotation and scale are not Default values. However, those values will be lost
 - [**closed**] Experimental Exporterでjsonに空の配列が含まれglTF違反になってしまうことがあるのを修正 [\#486](https://github.com/vrm-c/UniVRM/pull/486) ([saturday06](https://github.com/saturday06))
   * Fixed invalid glTF syntax regarding empty array being included in Json when `Experimental Exporter` is used
 - [**closed**] 空のモーフターゲットが出力されglTF違反になってしまうことがあるのを修正 [\#487](https://github.com/vrm-c/UniVRM/pull/487) ([saturday06](https://github.com/saturday06))
@@ -22,7 +22,7 @@
 # Others
 
 - [**closed**] UnitTestが通らなくなったのを修正 [\#495](https://github.com/vrm-c/UniVRM/pull/495)
-  * fixed an issue that UnitTest failed
+  * Fixed an issue that UnitTest failed
 - [**closed**] Fix warning [\#489](https://github.com/vrm-c/UniVRM/pull/489)
 - [**closed**] Fix unitypackage [\#488](https://github.com/vrm-c/UniVRM/pull/488)
 - [**closed**] Add upm documentation [\#483](https://github.com/vrm-c/UniVRM/pull/483)
