@@ -20,7 +20,6 @@
 - [**closed**] UnitTestが通らなくなったのを修正 [\#495](https://github.com/vrm-c/UniVRM/pull/495)
 - [**closed**] Fix warning [\#489](https://github.com/vrm-c/UniVRM/pull/489)
 - [**closed**] Fix unitypackage [\#488](https://github.com/vrm-c/UniVRM/pull/488)
-(https://github.com/saturday06))
 - [**closed**] Add upm documentation [\#483](https://github.com/vrm-c/UniVRM/pull/483)
 - [**closed**] component that has reference to self hierarchy may cause freeze editor [\#482](https://github.com/vrm-c/UniVRM/pull/482)
 - [**closed**] Version番号更新ダイアログ [\#481](https://github.com/vrm-c/UniVRM/pull/481)
