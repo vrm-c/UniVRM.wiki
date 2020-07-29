@@ -5,21 +5,23 @@
 
 # 主な変更
 
-* ボーン名重複をエラーを警告に下げ。そのままエクスポートした場合に自動でリネームするようになりました
-* ルートに TRS が含まれているエラーを警告に下げ。そのままエクスポートした場合、ルートの TRS は破棄されます。移動に関しては問題ない場合が多いと思われますが、回転・スケールに関しては意図したとおりにならないこともありそうなのでご注意ください
-* sparse オプションをデフォルトで `false` に変更。json 部分のバリデーションが改善したら `true` にする予定です。 #490
-* エクスポートで空のBlendShapeがある場合にスキップする
+## Exporter
+- [**closed**] ボーン名重複と、RootのTRSを警告に下げてエクスポートできるようにした [\#478](https://github.com/vrm-c/UniVRM/pull/478)
+  * `ボーン名重複エラー`を警告に下げ。そのままエクスポートした場合に自動でリネームするようになりました
+  * `ルートに TRS が含まれているエラー`を警告に下げ。そのままエクスポートした場合、ルートの TRS は無くなります。移動に関しては問題がない場合が多いと思われますが、回転・スケールに関しては意図したとおりにならないこともありそうなのでご注意ください
+- [**closed**] Experimental Exporterでjsonに空の配列が含まれglTF違反になってしまうことがあるのを修正 [\#486](https://github.com/vrm-c/UniVRM/pull/486) ([saturday06](https://github.com/saturday06))
+- [**closed**] 空のモーフターゲットが出力されglTF違反になってしまうことがあるのを修正 [\#487](https://github.com/vrm-c/UniVRM/pull/487) ([saturday06]
+- [**closed**] Sparse機能(BlendShapeの容量削減)のデフォルトをオフに変更。UniVRM以外のローダーで読み込めないエラー
+[\#490](https://github.com/vrm-c/UniVRM/issues/490)
+[\#491](https://github.com/vrm-c/UniVRM/pull/491)
 
-# その他のChangelog
+## その他のChangelog
 
 - [**closed**] UnitTestが通らなくなったのを修正 [\#495](https://github.com/vrm-c/UniVRM/pull/495)
-- [**closed**] Sparse default false [\#491](https://github.com/vrm-c/UniVRM/pull/491)
 - [**closed**] Fix warning [\#489](https://github.com/vrm-c/UniVRM/pull/489)
 - [**closed**] Fix unitypackage [\#488](https://github.com/vrm-c/UniVRM/pull/488)
-- [**closed**] 空のモーフターゲットが出力されglTF違反になってしまうことがあるのを修正 [\#487](https://github.com/vrm-c/UniVRM/pull/487) ([saturday06](https://github.com/saturday06))
-- [**closed**] Experimental Exporterでjsonに空の配列が含まれglTF違反になってしまうことがあるのを修正 [\#486](https://github.com/vrm-c/UniVRM/pull/486) ([saturday06](https://github.com/saturday06))
+(https://github.com/saturday06))
 - [**closed**] Add upm documentation [\#483](https://github.com/vrm-c/UniVRM/pull/483)
 - [**closed**] component that has reference to self hierarchy may cause freeze editor [\#482](https://github.com/vrm-c/UniVRM/pull/482)
 - [**closed**] Version番号更新ダイアログ [\#481](https://github.com/vrm-c/UniVRM/pull/481)
-- [**closed**] ボーン名重複と、RootのTRSを警告に下げてエクスポートできるようにした [\#478](https://github.com/vrm-c/UniVRM/pull/478)
 - [**closed**] 別管理になった JsonSchema を削除 [\#473](https://github.com/vrm-c/UniVRM/pull/473)
