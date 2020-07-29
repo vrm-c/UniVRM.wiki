@@ -15,6 +15,7 @@
 * [[BlendShapeProxyの使い方]] ([[How to Use BlendShapeProxy]])
 
 # ReleaseNote
+* [[ReleaseNote v0.57.0(ja)]] ([[ReleaseNote-v0.57.0(en)]])
 * [[ReleaseNote v0.56.0(ja)]] ([[ReleaseNote-v0.56.0(en)]])
 * [[ReleaseNote v0.55.0(ja)]] ([[ReleaseNote-v0.55.0(en)]])
 * [[ReleaseNote v0.54.0(ja)]] ([[ReleaseNote-v0.54.0(en)]])
