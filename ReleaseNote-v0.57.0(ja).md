@@ -15,7 +15,7 @@
 [\#490](https://github.com/vrm-c/UniVRM/issues/490)
 [\#491](https://github.com/vrm-c/UniVRM/pull/491)
 
-## その他のChangelog
+# その他のChangelog
 
 - [**closed**] UnitTestが通らなくなったのを修正 [\#495](https://github.com/vrm-c/UniVRM/pull/495)
 - [**closed**] Fix warning [\#489](https://github.com/vrm-c/UniVRM/pull/489)
