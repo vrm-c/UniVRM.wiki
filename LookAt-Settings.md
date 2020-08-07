@@ -51,6 +51,8 @@ Please select the `LookLeft` asset in the Project window
 
 <img src="images/blendshape_applyer.png" width=300>
 
+### DegreeMapping
+
 In the default setting, when the look angle between the target and the model's head reaches 90 degrees, the BlendShape value is set to 1. Any angle greater than 90 degrees will clamp the BlendShape value to 1. If `Curve X Range Degree` is set to a lower degree, the pupil will move widely even at a small angle change.
 
 * yaw, pitch maximum angle  => `Curve X Range Degree`
