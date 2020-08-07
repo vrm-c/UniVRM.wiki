@@ -1,9 +1,9 @@
 # 目ボーンによる視線制御
-https://vrm.dev/univrm/components/univrm_lookat/
+https://vrm.dev/docs/univrm/lookat/lookat_bone/
 を参照してください。
 
 # BlendShapeによる視線制御
-https://vrm.dev/univrm/components/univrm_lookat/
+https://vrm.dev/docs/univrm/lookat/lookat_blendshape/
 を参照してください。
 
 # TextureのUV操作による視線制御
@@ -50,7 +50,20 @@ Textureを上下左右にスライドさせることで目線を移動させる�
 
 <img src="images/blendshape_applyer.png" width=300>
 
+### DegreeMapping
+
+以下の設定で、目標物への相対角度 yaw, pitch の適用度合を調整できます。
+
+* yaw, pitch 角の上限値 => Curve X Range Degree
+* yaw, pitch が上限の時の blendShape の適用割合(0 ～ 1)。1にしてください => Curve Y Range Degree
+
 初期設定では、目標物が頭部から見て90度の角度になったときにBlendShpaeを1.0にセットするという意味になります。90以上は1.0にクランプされます。
 90を減らすことでより少ない角度で大きく瞳を動かすことが出来ます。
+
+次の３つを設定してください。
+
+* VerticalDown
+* VerticalUp
+* Horizontal
 
 以上で完了です。
