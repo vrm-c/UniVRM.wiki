@@ -1,12 +1,13 @@
 # Control the Eye Gaze with the Eye Bone
-Please refer to https://vrm.dev/en/univrm/components/univrm_lookat/.
+Please refer to https://vrm.dev/en/docs/univrm/lookat/lookat_bone/.
 
 # Control the Eye Gaze with the BlendShape
-Please refer to https://vrm.dev/en/univrm/components/univrm_lookat/.
+Please refer to https://vrm.dev/en/docs/univrm/lookat/lookat_blendshape/.
 
 # Control the Eye Gaze with the UV Texture
+
 A method that can move the model's eyes by sliding Texture up, down, left, or right.
-`Unity chan` belongs to this type.
+`Unity Chan` belongs to this type.
 
 ## Search the eye material
 
@@ -20,7 +21,8 @@ Now you can try to change the values of `Offset` X and Y. X value is left or rig
 Since we have found where the eye materials are, we set the X and Y values back to `0` and proceed to the next step.
 
 ## Set up LookUp, LookDown, LookLeft and LookRight
-In the following example, we choose `unlit/transparent cutout` for material
+
+In the following example, we will set up the eye movement based on UV value for the material `eye_L1` (see the above image). `unlit/transparent cutout` is applied in the material.
 
 ### LookLeft example
 Please select the `LookLeft` asset in the Project window
@@ -49,4 +51,9 @@ Please select the `LookLeft` asset in the Project window
 
 <img src="images/blendshape_applyer.png" width=300>
 
-In the default setting, when the look angle between the target and the model's head reaches 90 degrees, the BlendShape value is set to 1. Any angle greater than 90 degrees will clamp the BlendShape value to 1. By setting Curve X Range Degree to a lower degree, the pupil will move widely even at a small angle change.
+In the default setting, when the look angle between the target and the model's head reaches 90 degrees, the BlendShape value is set to 1. Any angle greater than 90 degrees will clamp the BlendShape value to 1. If `Curve X Range Degree` is set to a lower degree, the pupil will move widely even at a small angle change.
+
+* yaw, pitch maximum angle  => `Curve X Range Degree`
+* yaw, pitch angle range is mapped to BlendShape [0, 1]. Please set `Curve Y Range Degree` to 1
+
+Please set up `VerticalDown`, `VerticalUp` and `Horizontal`.
