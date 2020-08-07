@@ -1,13 +1,17 @@
+The definition for Animation is available in GLTF.
+
+> VRM specification does not include the Animation.
+
 ### Version
 * v0.44
 
 ### Support Status
-| KeyName |  |
-|:-----------|:------------:|
+| KeyName        |   |
+|:---------------|:-:|
 | TranslationKey | ○ |
-| RotationKey | ○ |
-| ScaleKey | ○ |
-| BlendShapeKey | × |
+| RotationKey    | ○ |
+| ScaleKey       | ○ |
+| BlendShapeKey  | × |
 
 ***
 
