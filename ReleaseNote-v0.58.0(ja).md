@@ -12,11 +12,14 @@
 
 - [**closed**] Refactor BlendShapeKey && BlendShapePreset.Unknown 以外のプリセットは独自の Name を持てない仕様に変更 [\#501](https://github.com/vrm-c/UniVRM/pull/501)
 
+## エクスポートダイアログの作り直し
+
+- [**closed**] エクスポートダイアログをScriptableWizardからEditorWindowで作り直し [\#505](https://github.com/vrm-c/UniVRM/pull/505)
+- [**closed**] add language support in export dialog [\#512](https://github.com/vrm-c/UniVRM/pull/512)
+
 ## その他のChangelog
 
 - [**closed**] NO\_ACTIVE\_MESH の判定方法を変更 [\#513](https://github.com/vrm-c/UniVRM/pull/513)
-- [**closed**] add language support in export dialog [\#512](https://github.com/vrm-c/UniVRM/pull/512)
 - [**closed**] \* implement SpringBone validation \#474 [\#510](https://github.com/vrm-c/UniVRM/pull/510)
 - [**closed**] Prefab であるかどうかの判定が、間違えて Prefab が存在するか否かになっている [\#509](https://github.com/vrm-c/UniVRM/pull/509)
-- [**closed**] エクスポートダイアログをScriptableWizardからEditorWindowで作り直し [\#505](https://github.com/vrm-c/UniVRM/pull/505)
 - [**closed**] BlendShape AccumulateValue will not be over 100 [\#497](https://github.com/vrm-c/UniVRM/pull/497)
