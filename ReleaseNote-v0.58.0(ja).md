@@ -12,7 +12,15 @@
 
 - [**closed**] Refactor BlendShapeKey && BlendShapePreset.Unknown 以外のプリセットは独自の Name を持てない仕様に変更 [\#501](https://github.com/vrm-c/UniVRM/pull/501)
 
+## 未対応のSpringBone設定
+
+https://github.com/vrm-c/UniVRM/issues/474
+
 ## エクスポートダイアログの作り直し
+
+機能はほぼ同じですが、画面と操作が変わっています
+
+http://localhost:1313/docs/univrm/export/univrm_export/
 
 - [**closed**] エクスポートダイアログをScriptableWizardからEditorWindowで作り直し [\#505](https://github.com/vrm-c/UniVRM/pull/505)
 - [**closed**] add language support in export dialog [\#512](https://github.com/vrm-c/UniVRM/pull/512)
