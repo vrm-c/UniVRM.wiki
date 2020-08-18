@@ -14,7 +14,7 @@
 
 ## 未対応のSpringBone設定
 
-https://github.com/vrm-c/UniVRM/issues/474
+- https://github.com/vrm-c/UniVRM/issues/474
 
 ## エクスポートダイアログの作り直し
 
@@ -29,5 +29,4 @@ http://localhost:1313/docs/univrm/export/univrm_export/
 
 - [**closed**] NO\_ACTIVE\_MESH の判定方法を変更 [\#513](https://github.com/vrm-c/UniVRM/pull/513)
 - [**closed**] \* implement SpringBone validation \#474 [\#510](https://github.com/vrm-c/UniVRM/pull/510)
-- [**closed**] Prefab であるかどうかの判定が、間違えて Prefab が存在するか否かになっている [\#509](https://github.com/vrm-c/UniVRM/pull/509)
 - [**closed**] BlendShape AccumulateValue will not be over 100 [\#497](https://github.com/vrm-c/UniVRM/pull/497)
