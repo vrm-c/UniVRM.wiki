@@ -5,7 +5,11 @@
 
 # 主な変更
 
-## 巨大なテクスチャー
+## テクスチャの元ファイルがそのままエクスポートされて、大きくなりすぎる問題の修正
+
+UnityEditor で VRM ファイルを出力する際に、すべてのテクスチャがテクスチャのインポートサイズ設定を考慮するように修正しました。
+この修正によって VRM ファイルのサイズ減少が大きく期待できます。
+
 - [**closed**] In Editor, resized exporting texture if MasSize setting value is smaller than original image size. [\#503](https://github.com/vrm-c/UniVRM/pull/503)
 
 ## BlendShapeKey
