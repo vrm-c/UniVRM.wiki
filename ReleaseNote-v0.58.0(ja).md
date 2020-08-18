@@ -14,7 +14,7 @@
 
 ## 未対応のSpringBone設定
 
-- https://github.com/vrm-c/UniVRM/issues/474
+- [**closed**] 新規のエクスポート警告 https://github.com/vrm-c/UniVRM/issues/474
 
 ## エクスポートダイアログの作り直し
 
