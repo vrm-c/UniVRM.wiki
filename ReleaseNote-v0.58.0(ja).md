@@ -20,7 +20,7 @@
 
 機能はほぼ同じですが、画面と操作が変わっています
 
-http://localhost:1313/docs/univrm/export/univrm_export/
+https://vrm.dev/docs/univrm/export/univrm_export/
 
 - [**closed**] エクスポートダイアログをScriptableWizardからEditorWindowで作り直し [\#505](https://github.com/vrm-c/UniVRM/pull/505)
 - [**closed**] add language support in export dialog [\#512](https://github.com/vrm-c/UniVRM/pull/512)
