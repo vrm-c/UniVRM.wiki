@@ -14,6 +14,8 @@ UnityEditor で VRM ファイルを出力する際に、すべてのテクスチ
 
 ## BlendShapeKey
 
+https://vrm.dev/dev/univrm-0.xx/programming/univrm_use_blendshape/
+
 - [**closed**] Refactor BlendShapeKey && BlendShapePreset.Unknown 以外のプリセットは独自の Name を持てない仕様に変更 [\#501](https://github.com/vrm-c/UniVRM/pull/501)
 
 ## 未対応のSpringBone設定
