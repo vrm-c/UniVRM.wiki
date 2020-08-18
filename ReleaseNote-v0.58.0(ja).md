@@ -19,6 +19,11 @@ UnityEditor で VRM ファイルを出力する際に、すべてのテクスチ
 ## 未対応のSpringBone設定
 
 - [**closed**] 新規のエクスポート警告 https://github.com/vrm-c/UniVRM/issues/474
+- [**closed**] \* implement SpringBone validation \#474 [\#510](https://github.com/vrm-c/UniVRM/pull/510)
+
+## prefab エクスポートの復活
+
+- [**closed**] NO\_ACTIVE\_MESH の判定方法を変更 [\#513](https://github.com/vrm-c/UniVRM/pull/513)
 
 ## エクスポートダイアログの作り直し
 
@@ -31,6 +36,4 @@ https://vrm.dev/docs/univrm/export/univrm_export/
 
 ## その他のChangelog
 
-- [**closed**] NO\_ACTIVE\_MESH の判定方法を変更 [\#513](https://github.com/vrm-c/UniVRM/pull/513)
-- [**closed**] \* implement SpringBone validation \#474 [\#510](https://github.com/vrm-c/UniVRM/pull/510)
 - [**closed**] BlendShape AccumulateValue will not be over 100 [\#497](https://github.com/vrm-c/UniVRM/pull/497)
