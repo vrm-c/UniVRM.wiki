@@ -24,6 +24,8 @@
 
 We re-designed the interface of the export dialog. Export functions are pretty much the same.
 
+Check out the details [here](https://vrm.dev/en/docs/univrm/export/univrm_export/).
+
 - [**closed**] エクスポートダイアログをScriptableWizardからEditorWindowで作り直し [\#505](https://github.com/vrm-c/UniVRM/pull/505)
 - [**closed**] add language support in export dialog [\#512](https://github.com/vrm-c/UniVRM/pull/512)
 
