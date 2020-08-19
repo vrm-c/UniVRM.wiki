@@ -10,6 +10,8 @@
 UnityEditor で VRM ファイルを出力する際に、すべてのテクスチャがテクスチャのインポートサイズ設定を考慮するように修正しました。
 この修正によって VRM ファイルのサイズ減少が大きく期待できます。
 
+> v0.56.0, v0.57.0 で以前に比べて画像サイズが原因でファイルサイズが大きくなってしまう問題
+
 - [**closed**] In Editor, resized exporting texture if MasSize setting value is smaller than original image size. [\#503](https://github.com/vrm-c/UniVRM/pull/503)
 
 ## BlendShapeKey
