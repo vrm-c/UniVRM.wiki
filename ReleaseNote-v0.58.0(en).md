@@ -16,7 +16,7 @@
   * Presets other than BlendShapeKey and BlendShapePreset.Unknown will not have their own unique `Name`
 
 ## Invalid SpringBone Setting
-
+- [**closed**] \* implement SpringBone validation \#474 [\#510](https://github.com/vrm-c/UniVRM/pull/510)
   * The warning message will be given if invalid SpringBone configurations (multiple SpringBones use the same GameObject as their RootBones) are found during export validation 
   * See https://github.com/vrm-c/UniVRM/issues/474
 
@@ -33,5 +33,4 @@ Check out the details [here](https://vrm.dev/en/docs/univrm/export/univrm_export
 
 - [**closed**] NO\_ACTIVE\_MESH の判定方法を変更 [\#513](https://github.com/vrm-c/UniVRM/pull/513)
   * The way to identify active mesh is changed
-- [**closed**] \* implement SpringBone validation \#474 [\#510](https://github.com/vrm-c/UniVRM/pull/510)
 - [**closed**] BlendShape AccumulateValue will not be over 100 [\#497](https://github.com/vrm-c/UniVRM/pull/497)
