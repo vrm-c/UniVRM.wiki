@@ -12,6 +12,8 @@
 
 ## BlendShapeKey
 
+https://vrm.dev/en/docs/univrm/programming/univrm_use_blendshape/
+
 - [**closed**] Refactor BlendShapeKey && BlendShapePreset.Unknown 以外のプリセットは独自の Name を持てない仕様に変更 [\#501](https://github.com/vrm-c/UniVRM/pull/501)
   * Presets other than BlendShapeKey and BlendShapePreset.Unknown will not have their own unique `Name`
 
