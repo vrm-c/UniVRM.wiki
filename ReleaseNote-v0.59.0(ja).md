@@ -7,6 +7,7 @@
 
 ## その他のChangelog
 
+- [**closed**] MToon v3.4 [\#535](https://github.com/vrm-c/UniVRM/pull/535)
 - [**closed**] Make the mesh name unique [\#533](https://github.com/vrm-c/UniVRM/pull/533)
 - [**closed**] NullReferenceException [\#532](https://github.com/vrm-c/UniVRM/pull/532)
 - [**closed**] Fix/exporter validation nullcheck [\#531](https://github.com/vrm-c/UniVRM/pull/531)
