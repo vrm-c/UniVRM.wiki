@@ -8,18 +8,25 @@
 ## Exporter
 
 - [**closed**] エクスポートダイアログの修正 [\#537](https://github.com/vrm-c/UniVRM/pull/537)
+  * Improved validation checks on VRMFirstPerson and VRMSpringBone settings in Export dialog
 - [**closed**] Fix/exporter validation nullcheck [\#531](https://github.com/vrm-c/UniVRM/pull/531)
 - [**closed**] FACE\_Z\_POSITIVE\_DIRECTION を顎の前に修正 [\#530](https://github.com/vrm-c/UniVRM/pull/530)
+  * Reorganized the validation priority for FACE\_Z\_POSITIVE\_DIRECTION
 - [**closed**] 初回Export時のmeta受け渡し方法を修正 [\#529](https://github.com/vrm-c/UniVRM/pull/529)
+  * Fixed an issue where VRM meta is not set up correctly when exporting FBX file as VRM
 - [**closed**] OnEnable で GUI 呼んじゃだめ [\#527](https://github.com/vrm-c/UniVRM/pull/527)
+  * Removed the method of calling GUI in OnEnable
 - [**closed**] 多言語化更新 [\#525](https://github.com/vrm-c/UniVRM/pull/525)
+  * The language in Export dialog can be switched between Japanese and English
 
 ## MToon
 - [**closed**] MToon v3.4 [\#535](https://github.com/vrm-c/UniVRM/pull/535)
+  * Upgraded MToon to v3.4
 
 ## MeshUtility
 - [**closed**] Squashed commit of the following: [\#521](https://github.com/vrm-c/UniVRM/pull/521)
 - [**closed**] MeshIntegrator と MeshNormalizer を MeshUtility に移動 [\#523](https://github.com/vrm-c/UniVRM/pull/523)
+  * Moved MeshIntegrator and MeshNormalizer to MeshUtility
 
 ## Others
 - [**closed**] Make the mesh name unique [\#533](https://github.com/vrm-c/UniVRM/pull/533)
