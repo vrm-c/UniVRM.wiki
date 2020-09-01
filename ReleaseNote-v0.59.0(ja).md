@@ -6,7 +6,7 @@
 # 主な変更
 
 ## エクスポーター
-エラーの出やすかった、SpringBone の Missing を検知してメッセージを出すようにしました。
+エラーの出やすかった SpringBone の Missing、 を検知してメッセージを出すようにしました。
 - [**closed**] エクスポートダイアログの修正 [\#537](https://github.com/vrm-c/UniVRM/pull/537)
 - [**closed**] Fix/exporter validation nullcheck [\#531](https://github.com/vrm-c/UniVRM/pull/531)
 
