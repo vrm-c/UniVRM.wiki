@@ -1,20 +1,5 @@
-# Setup Guide
-
-* [[T Poseとモデルの正規化の詳細]] ([[T Pose Normalization for Model]])
-* [[Material設定]] ([[Material Settings]])
-* [[LookAtの設定]] ([[LookAt Settings]])
-* [[glbファイルの作り方]] ([[How to create glb file]])
-* [[アニメーションのエクスポート対応状況]] ([[Support Status for Animation Exporter]])
-* [[BlendShapeのセットアップ]] ([[BlendShape Setup]])
-* [[PrefabがImportされるタイミングと上書きの注意]] ([[Prefab Importer Behaviour]])
-
-# Programming Guide
-
-* [[Runtime import]] ([[Runtime import(en)]])
-* [[Runtime export]]
-* [[BlendShapeProxyの使い方]] ([[How to Use BlendShapeProxy]])
-
 # ReleaseNote
+
 * [[ReleaseNote v0.59.0(ja)]] ([[ReleaseNote-v0.59.0(en)]])
 * [[ReleaseNote v0.58.0(ja)]] ([[ReleaseNote-v0.58.0(en)]])
 * [[ReleaseNote v0.57.0(ja)]] ([[ReleaseNote-v0.57.0(en)]])
@@ -35,6 +20,24 @@
 * [[ReleaseNote v0.42]]
 * [[ReleaseNote v0.41]]
 * [[ReleaseNote v0.40]]
+
+Release Note 以外は、 https://vrm.dev/docs/univrm/ に引越ししました。
+
+# Setup Guide
+
+* [[T Poseとモデルの正規化の詳細]] ([[T Pose Normalization for Model]])
+* [[Material設定]] ([[Material Settings]])
+* [[LookAtの設定]] ([[LookAt Settings]])
+* [[glbファイルの作り方]] ([[How to create glb file]])
+* [[アニメーションのエクスポート対応状況]] ([[Support Status for Animation Exporter]])
+* [[BlendShapeのセットアップ]] ([[BlendShape Setup]])
+* [[PrefabがImportされるタイミングと上書きの注意]] ([[Prefab Importer Behaviour]])
+
+# Programming Guide
+
+* [[Runtime import]] ([[Runtime import(en)]])
+* [[Runtime export]]
+* [[BlendShapeProxyの使い方]] ([[How to Use BlendShapeProxy]])
 
 # その他
 
