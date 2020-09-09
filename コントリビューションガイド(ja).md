@@ -41,7 +41,7 @@
 1. ブランチを作る `git checkout -b hogehoge`
 1. 変更を加える
 1. テストを追加して、テストが通ることを確認する（オプション）
-1. 変更をコミットする＃
+1. 変更をコミットする
 1. forkしたリポジトリにpushする
 1. Pull Requestを送る
 
@@ -62,6 +62,6 @@
 
 ### `UniVRM`のテスト方法
 
-Unity Editorからは、(Unity `2018.4.25f1`では)メニューの``Window -> General -> Test Runner`からテストを実行することができます。
+Unity Editorからは、(Unity `2018.4.25f1`では)メニューの`Window -> General -> Test Runner`からテストを実行することができます。
 
 現時点ではPull requestを作成する前に、必ず全てのテストが通っていることを確認するようにお願いいたします。
