@@ -7,16 +7,16 @@
 
 ### Issues
 
-バグ報告や改善の提案、実装の方針の相談などは、GitHubの[Issues](https://github.com/dwango/UniVRM/issues)より行うことができます。
+バグ報告や改善の提案、実装の方針の相談などは、GitHubの[Issues](https://github.com/vrm-c/UniVRM/issues)より行うことができます。
 
 * タイトルを見ただけで話題が分かるようにしてください
 * ひとつのIssueの話題はひとつにしてください
 
-[issueの作成はこちらから行えます](https://github.com/dwango/UniVRM/issues/new/choose)。
+[issueの作成はこちらから行えます](https://github.com/vrm-c/UniVRM/issues/new/choose)。
 
 ### Pull requests
 
-バグ修正・改善の実装は、GitHubの[Pull requests](https://github.com/dwango/UniVRM/pulls)より行うことができます。
+バグ修正・改善の実装は、GitHubの[Pull requests](https://github.com/vrm-c/UniVRM/pulls)より行うことができます。
 
 基本的にドキュメントやコードの変更は直接Pull requestで送っていただければと思います。  
 しかし、新機能の追加や規格の制約の変更、実装の方針の相談があるものなどは、まずIssueの作成をしてください。
@@ -32,20 +32,20 @@
 ### GitHub上で編集する
 
 ドキュメントの小さな変更や、コメント中のtypoの修正などは、GitHub上での編集が便利です。  
-[Editing files in another user's repository](https://help.github.com/articles/editing-files-in-another-user-s-repository/) を参考にしてください。
+[他のユーザーのリポジトリ内のファイルを編集する](https://docs.github.com/ja/github/managing-files-in-a-repository/editing-files-in-another-users-repository) を参考にしてください。
 
 ### ローカルで編集する
 
-1. `dwango/UniVRM`をforkし、手元にcloneする
+1. `vrm-c/UniVRM`をforkし、手元にcloneする
 1. サブモジュールの準備を行う `git submodule update --init --recursive`
 1. ブランチを作る `git checkout -b hogehoge`
-1. 変更を加える (+ テストを追加する)
-1. テストが通ることを確認する
-1. 変更をコミットする
+1. 変更を加える
+1. テストを追加して、テストが通ることを確認する（オプション）
+1. 変更をコミットする＃
 1. forkしたリポジトリにpushする
 1. Pull Requestを送る
 
-詳細は以下の[Pull requestの作成方法](#pull-requestの作成方法)を参考にしてください。
+詳細は以下の[ローカルでの`UniVRM`の開発方法](##ローカルでの`UniVRM`の開発方法)を参考にしてください。
 
 ## ローカルでの`UniVRM`の開発方法
 
@@ -58,10 +58,10 @@
 ビルドに関する注意点は以下の2点です。
 
 - **submoudleを含んでいるため、`git submodule update --init --recursive`を初回に忘れないようにしてください。**
-- **Unityのプロジェクトバージョンは`5.6.7f1`としています。git commit時にバージョンに関する設定の変更を含まないようにしてください。**
+- **Unityのプロジェクトバージョンは`2018.4.25f1`としています。git commit時にバージョンに関する設定の変更を含まないようにしてください。**
 
 ### `UniVRM`のテスト方法
 
-Unity Editorからは、(Unity `5.6.7f1`では)メニューの`Window/Test Runner`からテストを実行することができます。
+Unity Editorからは、(Unity `2018.4.25f1`では)メニューの``Window -> General -> Test Runner`からテストを実行することができます。
 
 現時点ではPull requestを作成する前に、必ず全てのテストが通っていることを確認するようにお願いいたします。
