@@ -7,8 +7,7 @@
 
 ## Exporter
 
-Renderer.Materials や BlendShapeClip に無効な参照が含まれている場合に、エラーメッセージが出るようになりました。
-警告メッセージの場合は無視してエクスポートできます(その項目は、スキップされて消滅する)。
+`null check` 的なものが増えて、モデル改変してもエラーが出にくくなりました。
 
 - [**closed**] fix null in Renderer.sharedMaterials [\#557](https://github.com/vrm-c/UniVRM/pull/557)
 - [**closed**] add BlendShapeClip Validation [\#556](https://github.com/vrm-c/UniVRM/pull/556)
