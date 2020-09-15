@@ -1,0 +1,18 @@
+* commit: https://github.com/vrm-c/UniVRM/releases/tag/v0.60.0
+* milestone: https://github.com/vrm-c/UniVRM/milestone/19?closed=1
+
+[Full Changelog](https://github.com/vrm-c/UniVRM/compare/v0.59.0...v0.60.0)
+
+# 主な変更
+
+## その他のChangelog
+
+- [**closed**] fix null in Renderer.sharedMaterials [\#557](https://github.com/vrm-c/UniVRM/pull/557)
+- [**closed**] add BlendShapeClip Validation [\#556](https://github.com/vrm-c/UniVRM/pull/556)
+- [**closed**] Export Dialog の更新 [\#550](https://github.com/vrm-c/UniVRM/pull/550)
+- [**closed**] set name if name is null [\#549](https://github.com/vrm-c/UniVRM/pull/549)
+- [**closed**] 正規化するときは、 `ExportRootに回転・拡大縮小` があってもよい。 [\#548](https://github.com/vrm-c/UniVRM/pull/548)
+- [**closed**] `is null` を `== null` に修正 [\#547](https://github.com/vrm-c/UniVRM/pull/547)
+- [**closed**] 親をたどる時、非アクティブなTransformが取得できなくなっていたのを修正 [\#546](https://github.com/vrm-c/UniVRM/pull/546) ([faidra](https://github.com/faidra))
+- [**closed**] 1.0 からバックポート。こっちで管理する。 [\#541](https://github.com/vrm-c/UniVRM/pull/541)
+- [**closed**] activeInHierarchy が prefab にヒットする件 [\#540](https://github.com/vrm-c/UniVRM/pull/540)
