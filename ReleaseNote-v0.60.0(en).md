@@ -27,6 +27,6 @@
 - [**closed**] 親をたどる時、非アクティブなTransformが取得できなくなっていたのを修正 [\#546](https://github.com/vrm-c/UniVRM/pull/546) ([faidra](https://github.com/faidra))
   * Fixed an issue where the `Transform` of the inactive parent GameObject could not be obtained 
 - [**closed**] 1.0 からバックポート。こっちで管理する。 [\#541](https://github.com/vrm-c/UniVRM/pull/541)
-  * Added HumanoidEditor in `MeshUtility` for UniVRM1.0
+  * Added HumanoidEditor in `MeshUtility` for UniVRM1.0 and UniVRM0.60~
 - [**closed**] activeInHierarchy が prefab にヒットする件 [\#540](https://github.com/vrm-c/UniVRM/pull/540)
   * Fixed a bug where GameObjects containing SpringBone/FirstPerson settings would be recognized as inactive GameObjects when exporting a Prefab file directly from the Project window, not from the Scene
