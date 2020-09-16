@@ -11,7 +11,7 @@
   * Added null checks for materials
 - [**closed**] add BlendShapeClip Validation [\#556](https://github.com/vrm-c/UniVRM/pull/556)
 - [**closed**] Export Dialog の更新 [\#550](https://github.com/vrm-c/UniVRM/pull/550)
-  * Export Dialog has been updated. Now VRM model's mesh size can see estimated based on your export settings
+  * Export Dialog has been updated. Now VRM model's mesh size can be estimated based on your export settings
 - [**closed**] 正規化するときは、 `ExportRootに回転・拡大縮小` があってもよい。 [\#548](https://github.com/vrm-c/UniVRM/pull/548)
   * Allow rotation/scaling changes
 
