@@ -37,7 +37,6 @@ Release Note 以外は、 https://vrm.dev/docs/univrm/ に引越ししました�
 # Programming Guide
 
 * [[Runtime import]] ([[Runtime import(en)]])
-* [[Runtime export]]
 * [[BlendShapeProxyの使い方]] ([[How to Use BlendShapeProxy]])
 
 # その他
