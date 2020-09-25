@@ -24,25 +24,6 @@
 
 Release Note 以外は、 https://vrm.dev/docs/univrm/ に引越ししました。
 
-# Setup Guide
-
-* [[T Poseとモデルの正規化の詳細]] ([[T Pose Normalization for Model]])
-* [[Material設定]] ([[Material Settings]])
-* [[LookAtの設定]] ([[LookAt Settings]])
-* [[glbファイルの作り方]] ([[How to create glb file]])
-* [[アニメーションのエクスポート対応状況]] ([[Support Status for Animation Exporter]])
-* [[BlendShapeのセットアップ]] ([[BlendShape Setup]])
-* [[PrefabがImportされるタイミングと上書きの注意]] ([[Prefab Importer Behaviour]])
-
-# Programming Guide
-
-* [[Runtime import]] ([[Runtime import(en)]])
-* [[BlendShapeProxyの使い方]] ([[How to Use BlendShapeProxy]])
-
-# その他
-
-* 仕様補足: [[ヒューマノイド]] ([[Humanoid]])
-
 # 開発者向け
 
 * [[コード生成]]
