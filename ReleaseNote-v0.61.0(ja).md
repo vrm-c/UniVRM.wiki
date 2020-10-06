@@ -18,7 +18,7 @@
 
 ### Mesh Export サイズの概要表示
 
-![Mesh export size](https://user-images.githubusercontent.com/68057/94888324-ab07bc00-04b3-11eb-9232-ea3bfde2d371.jpg)
+<img width=400 src=https://user-images.githubusercontent.com/68057/94888324-ab07bc00-04b3-11eb-9232-ea3bfde2d371.jpg>
 
 ## シリアライザの更新
 
