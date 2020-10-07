@@ -18,7 +18,7 @@
 
 ### Mesh Size Information
 
-The export mesh size can be estimated as shown in the image below. You can customize your export settings to reduce the export mesh size.
+The export mesh size can be estimated as shown in the image below. Based on your export settings, the new estimated mesh size will be reflected.
 
 <img width=400 src=https://user-images.githubusercontent.com/68057/94888324-ab07bc00-04b3-11eb-9232-ea3bfde2d371.jpg>
 
