@@ -24,7 +24,7 @@
 
 - 生成シリアライザをデフォルトにする [\#564](https://github.com/vrm-c/UniVRM/pull/564)
 
-* AOTで禁止されている Reflection 系の関数を使わなくなった
+* AOTで実行時にエラーになる `Reflection.Emit` などを使わなくなった
 
 ## Runtime
 
