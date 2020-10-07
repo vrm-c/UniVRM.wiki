@@ -13,7 +13,7 @@
 
 - UniUnlitでMultiply設定の時以外に自動で頂点カラーを落とす変更 [\#569](https://github.com/vrm-c/UniVRM/pull/569)
 
-* UniVRM では Unlit のみが 頂点カラーに対応しています
+* UniVRM では UniUnlit のみが 頂点カラーに対応しています
 * Unlit で 頂点カラーが Multiply 設定の場合にのみ頂点カラーをエクスポートするように変更しました。それ以外(Standard, MToon, UnlitかつMultiplyでない)のときは、頂点カラーを削除します。
 
 ### Mesh Export サイズの概要表示
