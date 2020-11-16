@@ -1,12 +1,13 @@
 * commit: https://github.com/vrm-c/UniVRM/releases/tag/v0.62.0
 * milestone: https://github.com/vrm-c/UniVRM/milestone/21?closed=1
 
-[Full Changelog](https://github.com/vrm-c/UniVRM/compare/v0.61.1...HEAD)
+[Full Changelog](https://github.com/vrm-c/UniVRM/compare/v0.61.1...v0.62.0)
 
 # 主な変更
 
 ## その他のChangelog
 
+- retry random name [\#614](https://github.com/vrm-c/UniVRM/pull/614)
 - fix cast error [\#613](https://github.com/vrm-c/UniVRM/pull/613) ([momoandbanana22](https://github.com/momoandbanana22))
 - MeshImporter修正 [\#609](https://github.com/vrm-c/UniVRM/pull/609)
 - UnityのAnimationClipでVRMBlendShapeProxyを動かす例 [\#607](https://github.com/vrm-c/UniVRM/pull/607)
