@@ -5,19 +5,30 @@
 
 # 主な変更
 
-## その他のChangelog
+## BlendShape bake 関連
 
+* https://vrm.dev/docs/univrm/blendshape/univrm_bake_blendshape/
+
+バグ修正
+- fix NormalizeSkinnedMesh [\#605](https://github.com/vrm-c/UniVRM/pull/605)
+
+シーンに選択されたBlendShapeを適用するボタン
+- Feature/tpose button [\#601](https://github.com/vrm-c/UniVRM/pull/601)
+
+## Importer
 - retry random name [\#614](https://github.com/vrm-c/UniVRM/pull/614)
 - fix cast error [\#613](https://github.com/vrm-c/UniVRM/pull/613) ([momoandbanana22](https://github.com/momoandbanana22))
 - MeshImporter修正 [\#609](https://github.com/vrm-c/UniVRM/pull/609)
-- UnityのAnimationClipでVRMBlendShapeProxyを動かす例 [\#607](https://github.com/vrm-c/UniVRM/pull/607)
-- fix NormalizeSkinnedMesh [\#605](https://github.com/vrm-c/UniVRM/pull/605)
-- スクリーンショットを作成するボタン [\#604](https://github.com/vrm-c/UniVRM/pull/604)
-- Feature/tpose button [\#601](https://github.com/vrm-c/UniVRM/pull/601)
 - set head to SkinnedMeshRenderer.probeAnchor [\#600](https://github.com/vrm-c/UniVRM/pull/600)
-- Export dialog のバリデーターを整理 [\#599](https://github.com/vrm-c/UniVRM/pull/599)
-- member field to public [\#598](https://github.com/vrm-c/UniVRM/pull/598)
 - 同名メッシュが100以上あるときにも対応 [\#586](https://github.com/vrm-c/UniVRM/pull/586) ([fantom1x](https://github.com/fantom1x))
 - fix\_animationImporter\_blendShape [\#584](https://github.com/vrm-c/UniVRM/pull/584)
 - Feature/multi uv serialization [\#582](https://github.com/vrm-c/UniVRM/pull/582)
+
+## Exporter
+- スクリーンショットを作成するボタン [\#604](https://github.com/vrm-c/UniVRM/pull/604)
+- Export dialog のバリデーターを整理 [\#599](https://github.com/vrm-c/UniVRM/pull/599)
 - Add gltf export and fix morphTarget sparse [\#581](https://github.com/vrm-c/UniVRM/pull/581)
+
+## その他のChangelog
+- UnityのAnimationClipでVRMBlendShapeProxyを動かす例 [\#607](https://github.com/vrm-c/UniVRM/pull/607)
+- member field to public [\#598](https://github.com/vrm-c/UniVRM/pull/598)
