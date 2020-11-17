@@ -16,6 +16,8 @@
 - Feature/tpose button [\#601](https://github.com/vrm-c/UniVRM/pull/601)
 
 ## Importer
+
+- Fix/target names length [\#619](https://github.com/vrm-c/UniVRM/pull/619)
 - retry random name [\#614](https://github.com/vrm-c/UniVRM/pull/614)
 - fix cast error [\#613](https://github.com/vrm-c/UniVRM/pull/613) ([momoandbanana22](https://github.com/momoandbanana22))
 - MeshImporter修正 [\#609](https://github.com/vrm-c/UniVRM/pull/609)
@@ -26,10 +28,13 @@
 - メッシュ名が「.」で始まるとインポートに失敗する [\#611](https://github.com/vrm-c/UniVRM/issues/611)
 
 ## Exporter
+
 - スクリーンショットを作成するボタン [\#604](https://github.com/vrm-c/UniVRM/pull/604)
 - Export dialog のバリデーターを整理 [\#599](https://github.com/vrm-c/UniVRM/pull/599)
 - Add gltf export and fix morphTarget sparse [\#581](https://github.com/vrm-c/UniVRM/pull/581)
 
 ## その他のChangelog
+
+- add null check [\#620](https://github.com/vrm-c/UniVRM/pull/620)
 - UnityのAnimationClipでVRMBlendShapeProxyを動かす例 [\#607](https://github.com/vrm-c/UniVRM/pull/607)
 - member field to public [\#598](https://github.com/vrm-c/UniVRM/pull/598)
