@@ -23,6 +23,7 @@
 - 同名メッシュが100以上あるときにも対応 [\#586](https://github.com/vrm-c/UniVRM/pull/586) ([fantom1x](https://github.com/fantom1x))
 - fix\_animationImporter\_blendShape [\#584](https://github.com/vrm-c/UniVRM/pull/584)
 - Feature/multi uv serialization [\#582](https://github.com/vrm-c/UniVRM/pull/582)
+- メッシュ名が「.」で始まるとインポートに失敗する [\#611](https://github.com/vrm-c/UniVRM/issues/611)
 
 ## Exporter
 - スクリーンショットを作成するボタン [\#604](https://github.com/vrm-c/UniVRM/pull/604)
