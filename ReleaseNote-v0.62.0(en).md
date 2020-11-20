@@ -39,11 +39,13 @@ Added BlendShape button: apply a selected BlendShapeClip and export it without u
 - Export dialog のバリデーターを整理 [\#599](https://github.com/vrm-c/UniVRM/pull/599)
   * Organized vrm export validators
 - Add gltf export and fix morphTarget sparse [\#581](https://github.com/vrm-c/UniVRM/pull/581)
-  * From menu bar: click `VRM -> UniGLTF-1.28 -> Export(gltf)`
+  * From menu bar: click `VRM -> UniGLTF-1.28 -> Export(gltf)`. The VRM information will not be exported (meta, etc.)
 
 ## Others
 
 - add null check [\#620](https://github.com/vrm-c/UniVRM/pull/620)
   * Validate the array of spring bone ColliderGroup if it is not null
 - UnityのAnimationClipでVRMBlendShapeProxyを動かす例 [\#607](https://github.com/vrm-c/UniVRM/pull/607)
+  * Made an example of how to enable VRMBlendShapeProxy using Unity's Animation instead of Animator
 - member field to public [\#598](https://github.com/vrm-c/UniVRM/pull/598)
+  * Set member fields in Blinker class to public
