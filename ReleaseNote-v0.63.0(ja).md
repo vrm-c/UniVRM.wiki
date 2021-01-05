@@ -8,16 +8,21 @@
 
 ## UniGLTF の分離
 
-UniGLTFとUniVRMが一体化していたのを分離しました
-
-* GLTFのExtensionを組み込みやすくなります(例えば VCI や VRM-1.0)
+UniGLTFとUniVRMが一体化していたのを分離しました。
+GLTFのExtensionを組み込みやすくなります(例えば VCI や VRM-1.0)。
 
 - Separate unigltf [\#625](https://github.com/vrm-c/UniVRM/pull/625)
 - fix unitypackage [\#648](https://github.com/vrm-c/UniVRM/pull/648)
 
-## bug fix
+フォルダ `Assets/UniGLTF` が追加になり、 このフォルダが UPM `com.vrmc.unigltf` になります。
 
-- スクリーンショット作成時に、JpegEncodeしているのに拡張子がpng [\#646](https://github.com/vrm-c/UniVRM/pull/646)
+## import
+
+- [UniVRM0.62でモノによってはGLBロードに失敗する](https://github.com/vrm-c/UniVRM/issues/642) [\#644](https://github.com/vrm-c/UniVRM/pull/644)
+
+## export dialog
+
+- [スクリーンショット作成ボタンで作成される画像が中身はJPEGなのにMIMEがimage/pngになっている](https://github.com/vrm-c/UniVRM/issues/639) [\#646](https://github.com/vrm-c/UniVRM/pull/646)
 
 # その他のChangelog
 
