@@ -15,9 +15,12 @@ UniGLTFとUniVRMが一体化していたのを分離しました
 - Separate unigltf [\#625](https://github.com/vrm-c/UniVRM/pull/625)
 - fix unitypackage [\#648](https://github.com/vrm-c/UniVRM/pull/648)
 
-## その他のChangelog
+## bug fix
+
+- スクリーンショット作成時に、JpegEncodeしているのに拡張子がpng [\#646](https://github.com/vrm-c/UniVRM/pull/646)
+
+# その他のChangelog
 
 - version 0.63.0 [\#647](https://github.com/vrm-c/UniVRM/pull/647)
-- スクリーンショット作成時に、JpegEncodeしているのに拡張子がpng [\#646](https://github.com/vrm-c/UniVRM/pull/646)
 - fix version check [\#645](https://github.com/vrm-c/UniVRM/pull/645)
 - gltfのAnimationImporterをインターフェース化 [\#641](https://github.com/vrm-c/UniVRM/pull/641)
