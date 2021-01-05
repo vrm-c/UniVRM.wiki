@@ -13,7 +13,7 @@
 
 ## import
 
-- [Fixed GLB import failed](https://github.com/vrm-c/UniVRM/issues/642) [\#644](https://github.com/vrm-c/UniVRM/pull/644)
+- [Fixed GLB import error](https://github.com/vrm-c/UniVRM/issues/642) [\#644](https://github.com/vrm-c/UniVRM/pull/644)
 
 ## export dialog
 
