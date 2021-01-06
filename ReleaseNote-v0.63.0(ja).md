@@ -1,3 +1,5 @@
+v0.63.1 準備中・・・
+
 ## [v0.63.0](https://github.com/vrm-c/UniVRM/tree/v0.63.0) (2021-01-04)
 * commit: https://github.com/vrm-c/UniVRM/releases/tag/v0.63.0
 * milestone: https://github.com/vrm-c/UniVRM/milestone/25?closed=1
@@ -17,10 +19,12 @@ GLTFのExtensionを組み込みやすくなります(例えば VCI や VRM-1.0)�
 フォルダ `Assets/UniGLTF` が追加になり、 このフォルダが UPM `com.vrmc.unigltf` になります。
 
 ## import
+`v0.63.1` でマージ。
 
 - [UniVRM0.62でモノによってはGLBロードに失敗する](https://github.com/vrm-c/UniVRM/issues/642) [\#644](https://github.com/vrm-c/UniVRM/pull/644)
 
 ## export dialog
+`v0.63.1` でさらに修正。 `jpg` やめる。
 
 - [スクリーンショット作成ボタンで作成される画像が中身はJPEGなのにMIMEがimage/pngになっている](https://github.com/vrm-c/UniVRM/issues/639) [\#646](https://github.com/vrm-c/UniVRM/pull/646)
 
