@@ -1,4 +1,4 @@
-v0.63.1 準備中・・・
+[v0.63.1](https://github.com/vrm-c/UniVRM/releases/tag/v0.63.1) 修正しました。
 
 ## [v0.63.0](https://github.com/vrm-c/UniVRM/tree/v0.63.0) (2021-01-04)
 * commit: https://github.com/vrm-c/UniVRM/releases/tag/v0.63.0
@@ -11,7 +11,7 @@ v0.63.1 準備中・・・
 ## UniGLTF の分離
 
 UniGLTFとUniVRMが一体化していたのを分離しました。
-GLTFのExtensionを組み込みやすくなります(例えば VCI や VRM-1.0)。
+MeshUtility は UniGLTF の下に移動しました(`v0.63.1`)。
 
 - Separate unigltf [\#625](https://github.com/vrm-c/UniVRM/pull/625)
 - fix unitypackage [\#648](https://github.com/vrm-c/UniVRM/pull/648)
