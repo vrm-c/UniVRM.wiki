@@ -9,6 +9,7 @@
 ## UniGLTF
 
 - Separate unigltf [\#625](https://github.com/vrm-c/UniVRM/pull/625)
+  - https://vrm.dev/docs/univrm/gltf/unigltf/
 - fix unitypackage [\#648](https://github.com/vrm-c/UniVRM/pull/648)
 
 ## import
