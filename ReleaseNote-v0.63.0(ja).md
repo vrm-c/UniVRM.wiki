@@ -11,6 +11,8 @@
 ## UniGLTF の分離
 
 UniGLTFとUniVRMが一体化していたのを分離しました。
+https://vrm.dev/docs/univrm/gltf/unigltf/
+
 MeshUtility は UniGLTF の下に移動しました(`v0.63.1`)。
 
 - Separate unigltf [\#625](https://github.com/vrm-c/UniVRM/pull/625)
