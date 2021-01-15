@@ -9,19 +9,24 @@
 
 ## exporter
 - skip empty submesh [\#665](https://github.com/vrm-c/UniVRM/pull/665)
+  * Submesh without any triangle contained will not be exported
 - Feature/unique joints [\#668](https://github.com/vrm-c/UniVRM/pull/668)
+  * Repeated joints in `SkinnedMeshRenderer.bones` will be removed when exporting the model. The warning message with regard to repeated joints issue will be displayed in the export dialog
 - fix AlphaCutoff's \(UniUnlit\) import/export [\#667](https://github.com/vrm-c/UniVRM/pull/667)
 
 ## importer
 
 - Fix/animation import [\#674](https://github.com/vrm-c/UniVRM/pull/674)
+  * Fixed import errors (animation) in `v0.63.2`
 - fix tiling import [\#660](https://github.com/vrm-c/UniVRM/pull/660)
+  * Fixed import errors (material's tiling) in `v0.63.2`
 
 ## VRM-1.0 (Experimental)
 
 - fix semicolon [\#677](https://github.com/vrm-c/UniVRM/pull/677)
 - MeshUtilityファイルの移動、vrm10のpackage.json [\#676](https://github.com/vrm-c/UniVRM/pull/676)
 - Feature/rename menu [\#672](https://github.com/vrm-c/UniVRM/pull/672)
+  * Restructured menu layout
 
 # Others
 
