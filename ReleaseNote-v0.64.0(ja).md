@@ -7,18 +7,26 @@
 
 # 主な変更
 
-# その他のChangelog
+## exporter
+- skip empty submesh [\#665](https://github.com/vrm-c/UniVRM/pull/665) メッシュの一部を削除したときなどに発生する現象の回避
+- Feature/unique joints [\#668](https://github.com/vrm-c/UniVRM/pull/668) メッシュを統合したときなどに発生する現象の回避
+- fix AlphaCutoff's \(UniUnlit\) import/export [\#667](https://github.com/vrm-c/UniVRM/pull/667)
+
+## importer
+
+- Fix/animation import [\#674](https://github.com/vrm-c/UniVRM/pull/674) `v0.63.2` のバグ修正
+- fix tiling import [\#660](https://github.com/vrm-c/UniVRM/pull/660) `v0.63.2` のバグ修正
+
+## VRM-1.0 準備
 
 - fix semicolon [\#677](https://github.com/vrm-c/UniVRM/pull/677)
 - MeshUtilityファイルの移動、vrm10のpackage.json [\#676](https://github.com/vrm-c/UniVRM/pull/676)
-- Fix/animation import [\#674](https://github.com/vrm-c/UniVRM/pull/674)
 - Feature/rename menu [\#672](https://github.com/vrm-c/UniVRM/pull/672)
+
+# その他のChangelog
+
 - update MToon-3.5 [\#671](https://github.com/vrm-c/UniVRM/pull/671)
 - update README.md [\#670](https://github.com/vrm-c/UniVRM/pull/670)
 - Update docs [\#669](https://github.com/vrm-c/UniVRM/pull/669)
-- Feature/unique joints [\#668](https://github.com/vrm-c/UniVRM/pull/668)
-- fix AlphaCutoff's \(UniUnlit\) import/export [\#667](https://github.com/vrm-c/UniVRM/pull/667)
-- skip empty submesh [\#665](https://github.com/vrm-c/UniVRM/pull/665)
 - add VRMFirstPerson.SetVisiblity [\#662](https://github.com/vrm-c/UniVRM/pull/662)
-- fix tiling import [\#660](https://github.com/vrm-c/UniVRM/pull/660)
 - Importerが対応するまでの簡易な方法 [\#591](https://github.com/vrm-c/UniVRM/pull/591)
