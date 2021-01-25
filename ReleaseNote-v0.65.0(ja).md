@@ -6,15 +6,21 @@
 [Full Changelog](https://github.com/vrm-c/UniVRM/compare/v0.64.0...v0.65.0)
 
 # 主な変更
+## bug fix
+- fix asmdef [\#687](https://github.com/vrm-c/UniVRM/pull/687)
 
-# その他のChangelog
+asmdefの不要な参照を修正しました。
+空のプロジェクトに `UniVRM` をインストールする場合は何故かエラーにならないようです。
 
-- updated MeshUtility editor [\#693](https://github.com/vrm-c/UniVRM/pull/693)
-- add Validation.Extended [\#691](https://github.com/vrm-c/UniVRM/pull/691)
 - set dirty when add Clip [\#690](https://github.com/vrm-c/UniVRM/pull/690)
 - FixNodeName [\#689](https://github.com/vrm-c/UniVRM/pull/689)
-- fix asmdef [\#687](https://github.com/vrm-c/UniVRM/pull/687)
-- add ITextureExporter [\#686](https://github.com/vrm-c/UniVRM/pull/686)
+
+## MeshUtility
+- updated MeshUtility editor [\#693](https://github.com/vrm-c/UniVRM/pull/693)
 - MeshUtility editor [\#685](https://github.com/vrm-c/UniVRM/pull/685)
+
+# その他のChangelog
+- add Validation.Extended [\#691](https://github.com/vrm-c/UniVRM/pull/691)
+- add ITextureExporter [\#686](https://github.com/vrm-c/UniVRM/pull/686)
 - Feature10/spring exclude [\#679](https://github.com/vrm-c/UniVRM/pull/679)
 - add enumSerialization as string [\#681](https://github.com/vrm-c/UniVRM/pull/681)
