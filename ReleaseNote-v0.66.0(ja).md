@@ -7,9 +7,14 @@
 
 # 主な変更
 
-## bug fix
+## Export
+正規化時にSpringBoneColliderがスケールに追従するようになりました。
 
 - Fix/springbone scaling [\#720](https://github.com/vrm-c/UniVRM/pull/720)
+
+## Import
+JSON文字列の `\u8868` 形式のUnicodeを読めるようになりました。
+
 - Fix/json unicode escape [\#719](https://github.com/vrm-c/UniVRM/pull/719)
 
 ## MeshUtility
