@@ -18,6 +18,7 @@
 
 ## VRM-1.0 準備
 
+- fix UNITY_EDITOR [\#725](https://github.com/vrm-c/UniVRM/pull/725)
 - use SetWeight [\#724](https://github.com/vrm-c/UniVRM/pull/724)
 - Implemented VrmLib.ExpressionPreset.Surprised [\#722](https://github.com/vrm-c/UniVRM/pull/722)
 - Fix ExpressionPreset conversion problem in migration. [\#715](https://github.com/vrm-c/UniVRM/pull/715)
