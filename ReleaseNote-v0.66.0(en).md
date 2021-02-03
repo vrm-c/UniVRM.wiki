@@ -7,9 +7,12 @@
 
 # Major Changes
 
-## bug fix
+## Export
 
 - Fix/springbone scaling [\#720](https://github.com/vrm-c/UniVRM/pull/720)
+
+## Import
+
 - Fix/json unicode escape [\#719](https://github.com/vrm-c/UniVRM/pull/719)
 
 ## MeshUtility
