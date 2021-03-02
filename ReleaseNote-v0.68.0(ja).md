@@ -9,6 +9,7 @@
 
 # その他のChangelog
 
+- Fix/textuerloader from external [\#765](https://github.com/vrm-c/UniVRM/pull/765)
 - MeshExporter に Renderer を必要としない Export 関数を追加 [\#764](https://github.com/vrm-c/UniVRM/pull/764)
 - restore SaveSpringBoneToJSON [\#763](https://github.com/vrm-c/UniVRM/pull/763)
 - Implemented the loader of JOINTS\_0 which is 5121 \(UNSIGNED\_BYTE\) [\#762](https://github.com/vrm-c/UniVRM/pull/762)
