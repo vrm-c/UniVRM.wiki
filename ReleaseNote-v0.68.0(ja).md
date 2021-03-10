@@ -1,7 +1,7 @@
 ## [v0.68.0](https://github.com/vrm-c/UniVRM/tree/v0.68.0) (2021-03-11)
 
 * commit: https://github.com/vrm-c/UniVRM/releases/tag/v0.68.0
-* milestone: https://github.com/vrm-c/UniVRM/milestone/28?closed=1
+* milestone: https://github.com/vrm-c/UniVRM/milestone/30?closed=1
 
 [Full Changelog](https://github.com/vrm-c/UniVRM/compare/v0.67.0...v0.68.0)
 
