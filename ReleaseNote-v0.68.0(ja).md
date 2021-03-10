@@ -1,4 +1,4 @@
-## [v0.68.0](https://github.com/vrm-c/UniVRM/tree/v0.68.0) (2021-03-03)
+## [v0.68.0](https://github.com/vrm-c/UniVRM/tree/v0.68.0) (2021-03-11)
 
 * commit: https://github.com/vrm-c/UniVRM/releases/tag/v0.68.0
 * milestone: https://github.com/vrm-c/UniVRM/milestone/28?closed=1
@@ -9,6 +9,12 @@
 
 # その他のChangelog
 
+- update UniGLTF VERSION [\#778](https://github.com/vrm-c/UniVRM/pull/778)
+- cherry pick \#771 [\#776](https://github.com/vrm-c/UniVRM/pull/776)
+- ExportRoot を animate する Animation を Export するときの挙動を修正 [\#775](https://github.com/vrm-c/UniVRM/pull/775)
+- exclude meshes with no vertices [\#771](https://github.com/vrm-c/UniVRM/pull/771)
+- UnitTest修正 [\#768](https://github.com/vrm-c/UniVRM/pull/768)
+- UniVRM-0.68.0 [\#767](https://github.com/vrm-c/UniVRM/pull/767)
 - Fix/textuerloader from external [\#765](https://github.com/vrm-c/UniVRM/pull/765)
 - MeshExporter に Renderer を必要としない Export 関数を追加 [\#764](https://github.com/vrm-c/UniVRM/pull/764)
 - restore SaveSpringBoneToJSON [\#763](https://github.com/vrm-c/UniVRM/pull/763)
