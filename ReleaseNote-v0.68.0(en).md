@@ -1,4 +1,4 @@
-## [v0.68.0](https://github.com/vrm-c/UniVRM/tree/v0.68.0) (2021-03-10)
+## [v0.68.0](https://github.com/vrm-c/UniVRM/tree/v0.68.0) (2021-03-11)
 
 * commit: https://github.com/vrm-c/UniVRM/releases/tag/v0.68.0
 * milestone: https://github.com/vrm-c/UniVRM/milestone/30?closed=1
@@ -19,6 +19,7 @@ Remade glb/gltf AssetImporter.
 # Export
 
 Added glb/gltf ExportDialog.
+* https://vrm.dev/docs/univrm/gltf/how_to_create_glb/
 
 - ExportRoot を animate する Animation を Export するときの挙動を修正 [\#775](https://github.com/vrm-c/UniVRM/pull/775)
 - exclude meshes with no vertices [\#771](https://github.com/vrm-c/UniVRM/pull/771)
