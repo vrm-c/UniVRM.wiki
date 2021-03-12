@@ -19,7 +19,7 @@ Remade glb/gltf AssetImporter.
 # Export
 
 Added glb/gltf ExportDialog.
-* https://vrm.dev/docs/univrm/gltf/how_to_create_glb/
+* https://vrm.dev/en/docs/univrm/gltf/how_to_create_glb/
 
 - ExportRoot を animate する Animation を Export するときの挙動を修正 [\#775](https://github.com/vrm-c/UniVRM/pull/775)
 - exclude meshes with no vertices [\#771](https://github.com/vrm-c/UniVRM/pull/771)
