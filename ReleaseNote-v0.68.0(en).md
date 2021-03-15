@@ -29,7 +29,8 @@ Added glb/gltf ExportDialog.
 
 # API
 
-Redesigned ImporterContext.
+Reworked ImporterContext.
+* https://vrm.dev/en/docs/univrm/programming/univrm_api_history/
 
 - Feature/destroy on destroy [\#760](https://github.com/vrm-c/UniVRM/pull/760)
 
