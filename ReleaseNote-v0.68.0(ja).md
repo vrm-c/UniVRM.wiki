@@ -7,6 +7,10 @@
 
 # 主な変更
 
+* ImporterContext の整理。ロードを繰り返すアプリケーションでリソースリークが起きないように Asset 解放(Destroy) のサポートを強化
+  * https://vrm.dev/docs/univrm/programming/runtime_import/
+* glb/gltf の AssetImporter を更新。ScriptedImporter を採用。座標軸の変換オプションを追加
+
 # import
 
 glb/gltf の AssetImporter を作りなおしました。
