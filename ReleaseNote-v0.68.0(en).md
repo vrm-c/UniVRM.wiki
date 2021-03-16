@@ -7,6 +7,12 @@
 
 # Major Changes
 
+* Organize the ImporterContext. Enhanced support for asset releases to prevent resource leaks in applications that repeatedly load VRMs
+  * https://vrm.dev/docs/univrm/programming/runtime_import/
+* Updated glb / gltf import / export. Use ScriptedImporter. Added coordinate axis conversion option
+  * https://vrm.dev/docs/univrm/gltf/glb_import/
+  * https://vrm.dev/docs/univrm/gltf/how_to_create_glb/
+
 # Import
 
 Remade glb/gltf AssetImporter.
