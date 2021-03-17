@@ -7,15 +7,17 @@
 
 # Major Changes
 
-* Organize the ImporterContext. Enhanced support for asset releases to prevent resource leaks in applications that repeatedly load VRMs
-  * https://vrm.dev/docs/univrm/programming/runtime_import/
-* Updated glb / gltf import / export. Use ScriptedImporter. Added coordinate axis conversion option
-  * https://vrm.dev/docs/univrm/gltf/glb_import/
-  * https://vrm.dev/docs/univrm/gltf/how_to_create_glb/
+* Reworked ImporterContext. Enhanced support for asset releases to prevent resource leaks in applications that use VRM loading function frequently
+  * https://vrm.dev/en/docs/univrm/programming/runtime_import/
+
+* Updated glb/gltf import/export. Adopt ScriptedImporter. Added an option that can reverse axis direction
+  * https://vrm.dev/en/docs/univrm/gltf/glb_import/
+  * https://vrm.dev/en/docs/univrm/gltf/how_to_create_glb/
 
 # Import
 
 Remade glb/gltf AssetImporter.
+* https://vrm.dev/en/docs/univrm/gltf/glb_import/
 
 - Implemented the loader of JOINTS\_0 which is 5121 \(UNSIGNED\_BYTE\) [\#762](https://github.com/vrm-c/UniVRM/pull/762)
 - Fix/textuerloader from external [\#765](https://github.com/vrm-c/UniVRM/pull/765)
