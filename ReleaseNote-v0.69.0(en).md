@@ -17,10 +17,10 @@
 - base.OnEnable が必用 [\#797](https://github.com/vrm-c/UniVRM/pull/797)
 - Fix/prefab unity2020 [\#796](https://github.com/vrm-c/UniVRM/pull/796)
 
-## Standard Shader's MetallicRoughnessOcclusion Texture
+## Standard Shader's MetallicRoughness/Occlusion Texture
 
-* Smoothness(glTFのRoughnessから変換) のバグ修正 [\#388](https://github.com/vrm-c/UniVRM/pull/388)
-* MetallicSmooth テクスチャーと Occlusion テクスチャーを１枚にまとめる https://vrm.dev/docs/univrm/shaders/texture_import/
+* Fixed Smoothness bugs (converted from glTF's Roughness) [\#388](https://github.com/vrm-c/UniVRM/pull/388)
+* Integrate MetallicSmooth texture adn Occlusion texture into one: https://vrm.dev/en/docs/univrm/shaders/texture_import/
   - MetallicRoughnessOcclusion テクスチャーの取り廻しを中心に改修 [\#780](https://github.com/vrm-c/UniVRM/pull/780)
 
 # Other Changes
