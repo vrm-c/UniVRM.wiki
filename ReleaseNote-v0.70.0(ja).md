@@ -13,8 +13,6 @@
 
 https://github.com/vrm-c/UniVRM/pull/831
 
-<img width=400 src=https://user-images.githubusercontent.com/68057/113099094-62e40f00-9234-11eb-80a3-edf823eb7603.png>
-
 `v0.69.0` で、エクスポートするテクスチャーをコピーする処理が抜けたのを修正しました。
 (コピーすると read 可能になるので、EncodeToPng できる)
 
