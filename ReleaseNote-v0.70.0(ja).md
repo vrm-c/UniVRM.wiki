@@ -7,15 +7,28 @@
 
 # 主な変更
 
-## バグ修正
+## テクスチャーのエクスポートに失敗する
+
+テクスチャーの EncodeToPng に失敗するエラーを修正しました。
+
+https://github.com/vrm-c/UniVRM/pull/831
+
+<img width=400 src=https://user-images.githubusercontent.com/68057/113099094-62e40f00-9234-11eb-80a3-edf823eb7603.png>
+
+`v0.69.0` で、エクスポートするテクスチャーをコピーする処理が抜けたのを修正しました。
+(コピーすると read 可能になるので、EncodeToPng できる)
+
+- copy if EncodeToPng is failed [\#831](https://github.com/vrm-c/UniVRM/pull/831) ([ousttrue](https://github.com/ousttrue))
+- VRMShaders にテスト移動。IsReadable=false のときにコピーしないとエラーになるテスト [\#834](https://github.com/vrm-c/UniVRM/pull/834) ([ousttrue](https://github.com/ousttrue))
+
+## WEIGHT_0 が byte4 もしくは ushort4 である場合に対応
+
+- Implement WEIGHTS\_0 accessor for byte and ushort. [\#823](https://github.com/vrm-c/UniVRM/pull/823) ([ousttrue](https://github.com/ousttrue))
 
 # その他のChangelog
 
 - UniVRM-0.70.0 [\#835](https://github.com/vrm-c/UniVRM/pull/835) ([ousttrue](https://github.com/ousttrue))
-- VRMShaders にテスト移動。IsReadable=false のときにコピーしないとエラーになるテスト [\#834](https://github.com/vrm-c/UniVRM/pull/834) ([ousttrue](https://github.com/ousttrue))
-- copy if EncodeToPng is failed [\#831](https://github.com/vrm-c/UniVRM/pull/831) ([ousttrue](https://github.com/ousttrue))
 - マテリアル生成を VRMShaders に移動 [\#830](https://github.com/vrm-c/UniVRM/pull/830) ([ousttrue](https://github.com/ousttrue))
 - Add support for single pass instanced stereo rendering to UniUnlit shader [\#826](https://github.com/vrm-c/UniVRM/pull/826) ([amamagi](https://github.com/amamagi))
-- Implement WEIGHTS\_0 accessor for byte and ushort. [\#823](https://github.com/vrm-c/UniVRM/pull/823) ([ousttrue](https://github.com/ousttrue))
 - VRMShaders に TextureConverter などを移動。gltf 依存を分離 [\#822](https://github.com/vrm-c/UniVRM/pull/822) ([ousttrue](https://github.com/ousttrue))
 - Material, Texture生成の責務をVRMShadersに移動する準備 [\#819](https://github.com/vrm-c/UniVRM/pull/819) ([ousttrue](https://github.com/ousttrue))
