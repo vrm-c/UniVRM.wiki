@@ -7,16 +7,18 @@
 
 # Major Changes
 
-## Texture Export Error
+## Texture Export
+
+Fixed an issue where texture export errors occurred due to png encoding failure.
 
 https://github.com/vrm-c/UniVRM/pull/831
 
 - copy if EncodeToPng is failed [\#831](https://github.com/vrm-c/UniVRM/pull/831) ([ousttrue](https://github.com/ousttrue))
 - VRMShaders にテスト移動。IsReadable=false のときにコピーしないとエラーになるテスト [\#834](https://github.com/vrm-c/UniVRM/pull/834) ([ousttrue](https://github.com/ousttrue))
 
-## WEIGHT_0
+## Weight Attribute
 
-- Implement WEIGHTS\_0 accessor for byte and ushort. [\#823](https://github.com/vrm-c/UniVRM/pull/823) ([ousttrue](https://github.com/ousttrue))
+- Implemented WEIGHTS\_0 accessor for byte and ushort. [\#823](https://github.com/vrm-c/UniVRM/pull/823) ([ousttrue](https://github.com/ousttrue))
 
 # Other Changes
 
