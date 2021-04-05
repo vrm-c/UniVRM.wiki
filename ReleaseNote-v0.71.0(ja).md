@@ -5,14 +5,15 @@
 
 [Full Changelog](https://github.com/vrm-c/UniVRM/compare/v0.70.0...v0.71.0)
 
-# 主な変更
+# Metallic または Occlusion テクスチャーエクスポートのバグ修正
+- Fix/metallic or occlusion only [\#838](https://github.com/vrm-c/UniVRM/pull/838) ([ousttrue](https://github.com/ousttrue))
+
+# MToon update
+- update MToon-3.6 [\#844](https://github.com/vrm-c/UniVRM/pull/844) ([ousttrue](https://github.com/ousttrue))
 
 # その他のChangelog
-
+- add null check [\#839](https://github.com/vrm-c/UniVRM/pull/839) ([ousttrue](https://github.com/ousttrue))
 - includePlatforms is only Editor [\#845](https://github.com/vrm-c/UniVRM/pull/845) ([ousttrue](https://github.com/ousttrue))
-- update MToon-3.6 [\#844](https://github.com/vrm-c/UniVRM/pull/844) ([ousttrue](https://github.com/ousttrue))
 - コード整理 [\#842](https://github.com/vrm-c/UniVRM/pull/842) ([ousttrue](https://github.com/ousttrue))
 - UniVRM-0.71.0 [\#840](https://github.com/vrm-c/UniVRM/pull/840) ([ousttrue](https://github.com/ousttrue))
-- add null check [\#839](https://github.com/vrm-c/UniVRM/pull/839) ([ousttrue](https://github.com/ousttrue))
-- Fix/metallic or occlusion only [\#838](https://github.com/vrm-c/UniVRM/pull/838) ([ousttrue](https://github.com/ousttrue))
 - vrm1のローダー更新 [\#837](https://github.com/vrm-c/UniVRM/pull/837) ([ousttrue](https://github.com/ousttrue))
