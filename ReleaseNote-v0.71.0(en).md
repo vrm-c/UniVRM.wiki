@@ -1,0 +1,22 @@
+## [v0.71.0](https://github.com/vrm-c/UniVRM/tree/v0.71.0) (2021-04-05)
+
+* commit: https://github.com/vrm-c/UniVRM/releases/tag/v0.71.0
+* milestone: https://github.com/vrm-c/UniVRM/milestone/33?closed=1
+
+[Full Changelog](https://github.com/vrm-c/UniVRM/compare/v0.70.0...v0.71.0)
+
+# PBR Texture Export
+
+- Fix/metallic or occlusion only [\#838](https://github.com/vrm-c/UniVRM/pull/838) ([ousttrue](https://github.com/ousttrue))
+
+# MToon update
+
+- update MToon-3.6 [\#844](https://github.com/vrm-c/UniVRM/pull/844) ([ousttrue](https://github.com/ousttrue))
+
+# Other Changes
+
+- includePlatforms is only Editor [\#845](https://github.com/vrm-c/UniVRM/pull/845) ([ousttrue](https://github.com/ousttrue))
+- コード整理 [\#842](https://github.com/vrm-c/UniVRM/pull/842) ([ousttrue](https://github.com/ousttrue))
+- UniVRM-0.71.0 [\#840](https://github.com/vrm-c/UniVRM/pull/840) ([ousttrue](https://github.com/ousttrue))
+- add null check [\#839](https://github.com/vrm-c/UniVRM/pull/839) ([ousttrue](https://github.com/ousttrue))
+- vrm1のローダー更新 [\#837](https://github.com/vrm-c/UniVRM/pull/837) ([ousttrue](https://github.com/ousttrue))
