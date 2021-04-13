@@ -21,7 +21,9 @@
 
 ## T-Pose にするボタン
 
-実験的に fbx の humanoid 設定の `Force T-Pose` ボタンぽい機能を呼び出すボタンを追加しました
+実験的に fbx の humanoid 設定の `Enforce T-Pose` ボタンぽい機能を呼び出すボタンを追加しました
+
+<img width=500 src=https://user-images.githubusercontent.com/68057/114511732-4227aa80-9c73-11eb-84b1-4e4c80d14f34.jpg>
 
 - T-Pose にするボタン2 [\#868](https://github.com/vrm-c/UniVRM/pull/868) ([ousttrue](https://github.com/ousttrue))
 
