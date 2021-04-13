@@ -41,7 +41,8 @@ Unity の頂点バッファをなるべく変えないで書き出すために�
 以下に注意してください。
 
 * UniVRM-0.72.0 より前のバージョンは、分割方式にBlendShapeが含まれているとうまくロードできません
-　　- BlendShapeの連結バグの修正 [\#860](https://github.com/vrm-c/UniVRM/pull/860) ([ousttrue](https://github.com/ousttrue))
+  - BlendShapeの連結バグの修正 [\#860](https://github.com/vrm-c/UniVRM/pull/860) ([ousttrue](https://github.com/ousttrue))
+
 * UniVRM以外の実装では、分割版の方がうまく行く可能性がある
 
 # その他のChangelog
