@@ -11,7 +11,8 @@
 
 - "Recommended settings" window [\#867](https://github.com/vrm-c/UniVRM/pull/867) ([Santarh](https://github.com/Santarh))
 
-<img width-400 src=https://user-images.githubusercontent.com/68057/114508088-f246e480-9c6e-11eb-8188-a42079b69643.jpg>
+<img width=400 src=https://user-images.githubusercontent.com/68057/114508088-f246e480-9c6e-11eb-8188-a42079b69643.jpg>
+
 プロジェクトのカラースペース設定が `linear` でないときに出てきます。
 
 ## bug修正
