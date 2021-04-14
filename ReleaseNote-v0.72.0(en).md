@@ -31,8 +31,8 @@ Added `Enforce T-Pose` option in the fbx humanoid setting.
 
 ## Export Option: Divide Vertex Buffer
 
-Before v0.72, multiple submeshes access Vertex index in the same vertex buffer in a Mesh.  
-Starting with v0.72, the vertex buffer can be divided so that each submesh can has its own vertex buffer (VRM-1 Standard).
+Before v0.72, multiple submeshes access Vertex indices in the same vertex buffer in a Mesh.  
+Starting with v0.72, the vertex buffer can be divided so that each submesh can have its own vertex buffer (VRM-1 Standard).
 
 - VertexBufferをSubMeshで分割してエクスポートするオプション [\#861](https://github.com/vrm-c/UniVRM/pull/861) ([ousttrue](https://github.com/ousttrue))
 
