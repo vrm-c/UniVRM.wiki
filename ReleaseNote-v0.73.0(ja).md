@@ -6,15 +6,23 @@
 [Full Changelog](https://github.com/vrm-c/UniVRM/compare/v0.72.0...v0.73.0)
 
 # 主な変更
+## Metaの編集画面から other permission url が隠れていたのを修正
+from `v0.59.0`
+- Fix/other permission url [\#897](https://github.com/vrm-c/UniVRM/pull/897) ([ousttrue](https://github.com/ousttrue))
+
+## Exporter
+- Feature/tpose button [\#895](https://github.com/vrm-c/UniVRM/pull/895) ([ousttrue](https://github.com/ousttrue))
+- 正規化するときにBlendShapeを使うLookAtがExportされない [\#894](https://github.com/vrm-c/UniVRM/pull/894) ([ousttrue](https://github.com/ousttrue))
+- 同一のMeshとMaterialを参照しているNodeをExportする場合に、重複をチェックして同じMeshIndexを参照するように変更 [\#899](https://github.com/vrm-c/UniVRM/pull/899) ([hiroj](https://github.com/hiroj))
+
+## Preference
+
+- 言語設定の自動判定と保存( `Edit - Preference` の `UniGLTF` と `VRM0` が設定です)
 
 # その他のChangelog
 
-- 同一のMeshとMaterialを参照しているNodeをExportする場合に、重複をチェックして同じMeshIndexを参照するように変更 [\#899](https://github.com/vrm-c/UniVRM/pull/899) ([hiroj](https://github.com/hiroj))
 - UniVRM-0.73.0 [\#898](https://github.com/vrm-c/UniVRM/pull/898) ([ousttrue](https://github.com/ousttrue))
-- Fix/other permission url [\#897](https://github.com/vrm-c/UniVRM/pull/897) ([ousttrue](https://github.com/ousttrue))
 - \[1.0\]MToon export の実装 [\#896](https://github.com/vrm-c/UniVRM/pull/896) ([ousttrue](https://github.com/ousttrue))
-- Feature/tpose button [\#895](https://github.com/vrm-c/UniVRM/pull/895) ([ousttrue](https://github.com/ousttrue))
-- 正規化するときにBlendShapeを使うLookAtがExportされない [\#894](https://github.com/vrm-c/UniVRM/pull/894) ([ousttrue](https://github.com/ousttrue))
 - Feature10/mesh export validator [\#893](https://github.com/vrm-c/UniVRM/pull/893) ([ousttrue](https://github.com/ousttrue))
 - SubAssetKey == を実装した [\#891](https://github.com/vrm-c/UniVRM/pull/891) ([ousttrue](https://github.com/ousttrue))
 - Fix/texture extract subassetkey [\#890](https://github.com/vrm-c/UniVRM/pull/890) ([ousttrue](https://github.com/ousttrue))
