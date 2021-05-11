@@ -8,11 +8,12 @@
 # 主な変更
 
 - UniVRM-0.74.0 [\#936](https://github.com/vrm-c/UniVRM/pull/936) ([ousttrue](https://github.com/ousttrue))
-- #922 ランタイムロード後にスケールを変更して運用する場合に影響があります。(import/export には影響しない)
+- [\#922](https://github.com/vrm-c/UniVRM/issues/922) ランタイムロード後にスケールを変更して運用する場合に影響があります。(import/export には影響しない)
   - スプリングボーンのスケールの動作を修正 [\#935](https://github.com/vrm-c/UniVRM/pull/935) ([ousttrue](https://github.com/ousttrue))
 - Add null check to MeshWithRenderer [\#925](https://github.com/vrm-c/UniVRM/pull/925) ([oocytanb](https://github.com/oocytanb))
-- #909
+- [\#909](https://github.com/vrm-c/UniVRM/issues/909)
   - mesh.vertices = 0 の場合にmeshとmaterialをexportしないように修正 [\#918](https://github.com/vrm-c/UniVRM/pull/918) ([hiroj](https://github.com/hiroj))
+  - [\#919](https://github.com/vrm-c/UniVRM/issues/919)
 - add ValidationContext [\#931](https://github.com/vrm-c/UniVRM/pull/931) ([ousttrue](https://github.com/ousttrue))
 - Feature/mesh validator [\#929](https://github.com/vrm-c/UniVRM/pull/929) ([ousttrue](https://github.com/ousttrue))
 - Fix/mesh export divided [\#912](https://github.com/vrm-c/UniVRM/pull/912) ([ousttrue](https://github.com/ousttrue))
