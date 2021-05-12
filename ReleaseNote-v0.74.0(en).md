@@ -8,19 +8,20 @@
 # Major Changes
 
 - UniVRM-0.74.0 [\#936](https://github.com/vrm-c/UniVRM/pull/936) ([ousttrue](https://github.com/ousttrue))
-- [\#922](https://github.com/vrm-c/UniVRM/issues/922) ランタイムロード後にスケールを変更して運用する場合に影響があります。(import/export には影響しない)
-  - スプリングボーンのスケールの動作を修正 [\#935](https://github.com/vrm-c/UniVRM/pull/935) ([ousttrue](https://github.com/ousttrue))
+- [\#922](https://github.com/vrm-c/UniVRM/issues/922) VRM Spring Bone does not work properly if the model's scale is changed after runtime import
+  - Fixed the behavior of the SpringBone scale [\#935](https://github.com/vrm-c/UniVRM/pull/935) ([ousttrue](https://github.com/ousttrue))
 - Add null check to MeshWithRenderer [\#925](https://github.com/vrm-c/UniVRM/pull/925) ([oocytanb](https://github.com/oocytanb))
 - [\#909](https://github.com/vrm-c/UniVRM/issues/909)
-  - mesh.vertices = 0 の場合にmeshとmaterialをexportしないように修正 [\#918](https://github.com/vrm-c/UniVRM/pull/918) ([hiroj](https://github.com/hiroj))
+  - If there is no vertices contained in a mesh, that mesh and its materials will not be exported [\#918](https://github.com/vrm-c/UniVRM/pull/918) ([hiroj](https://github.com/hiroj))
   - Feature/mesh validator [\#929](https://github.com/vrm-c/UniVRM/pull/929) ([ousttrue](https://github.com/ousttrue))
   - add ValidationContext [\#931](https://github.com/vrm-c/UniVRM/pull/931) ([ousttrue](https://github.com/ousttrue))
 - Fix/mesh export divided [\#912](https://github.com/vrm-c/UniVRM/pull/912) ([ousttrue](https://github.com/ousttrue))
 
 # 1.0
-- VRM1.0 で MToon の Import ができる [\#938](https://github.com/vrm-c/UniVRM/pull/938) ([Santarh](https://github.com/Santarh))
-- vrm1 の Extract 先を vrm0 と別になるように修正。 [\#937](https://github.com/vrm-c/UniVRM/pull/937) ([ousttrue](https://github.com/ousttrue))
-- VRM1.0 MToon の Texture をすべて Import できる [\#934](https://github.com/vrm-c/UniVRM/pull/934) ([Santarh](https://github.com/Santarh))
+
+- MToon can be imported in VRM1.0 [\#938](https://github.com/vrm-c/UniVRM/pull/938) ([Santarh](https://github.com/Santarh))
+- VRM1.0's assets will be saved in the different folder [\#937](https://github.com/vrm-c/UniVRM/pull/937) ([ousttrue](https://github.com/ousttrue))
+- All of VRM1.0 MToon textures can be imported [\#934](https://github.com/vrm-c/UniVRM/pull/934) ([Santarh](https://github.com/Santarh))
 - 色プロパティのシリアライズ・デシリアライズ時に色空間をコードで明示 [\#933](https://github.com/vrm-c/UniVRM/pull/933) ([Santarh](https://github.com/Santarh))
 - otherPermissionUrl と otherLiceneseUrl の両方が有効で内容が異なる場合はマイグレーションできない [\#917](https://github.com/vrm-c/UniVRM/pull/917) ([ousttrue](https://github.com/ousttrue))
 - Generate MToon format.g.cs in VRMShaders [\#927](https://github.com/vrm-c/UniVRM/pull/927) ([Santarh](https://github.com/Santarh))
