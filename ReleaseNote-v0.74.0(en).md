@@ -12,7 +12,7 @@
   - Fixed the behavior of the SpringBone scale [\#935](https://github.com/vrm-c/UniVRM/pull/935) ([ousttrue](https://github.com/ousttrue))
 - Add null check to MeshWithRenderer [\#925](https://github.com/vrm-c/UniVRM/pull/925) ([oocytanb](https://github.com/oocytanb))
 - [\#909](https://github.com/vrm-c/UniVRM/issues/909)
-  - If there is no vertices contained in a mesh, that mesh and its materials will not be exported [\#918](https://github.com/vrm-c/UniVRM/pull/918) ([hiroj](https://github.com/hiroj))
+  - If there is no vertex contained in a mesh, that mesh and its materials will not be exported [\#918](https://github.com/vrm-c/UniVRM/pull/918) ([hiroj](https://github.com/hiroj))
   - Feature/mesh validator [\#929](https://github.com/vrm-c/UniVRM/pull/929) ([ousttrue](https://github.com/ousttrue))
   - add ValidationContext [\#931](https://github.com/vrm-c/UniVRM/pull/931) ([ousttrue](https://github.com/ousttrue))
 - Fix/mesh export divided [\#912](https://github.com/vrm-c/UniVRM/pull/912) ([ousttrue](https://github.com/ousttrue))
