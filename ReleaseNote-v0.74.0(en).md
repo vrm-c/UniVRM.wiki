@@ -8,7 +8,7 @@
 # Major Changes
 
 - UniVRM-0.74.0 [\#936](https://github.com/vrm-c/UniVRM/pull/936) ([ousttrue](https://github.com/ousttrue))
-- [\#922](https://github.com/vrm-c/UniVRM/issues/922) VRM Spring Bone does not work properly if the model's scale is changed after runtime import
+- [\#922](https://github.com/vrm-c/UniVRM/issues/922) VRM Spring Bone will not work properly if the model's scale is changed after runtime import
   - Fixed the behavior of the SpringBone scale [\#935](https://github.com/vrm-c/UniVRM/pull/935) ([ousttrue](https://github.com/ousttrue))
 - Add null check to MeshWithRenderer [\#925](https://github.com/vrm-c/UniVRM/pull/925) ([oocytanb](https://github.com/oocytanb))
 - [\#909](https://github.com/vrm-c/UniVRM/issues/909)
