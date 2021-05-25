@@ -40,3 +40,4 @@ Release Note 以外は、 https://vrm.dev/docs/univrm/ に引越ししました�
 # 開発者向け
 
 * [[コード生成]]
+* [[ReleaseNote 生成]]
