@@ -1,5 +1,6 @@
 # ReleaseNote
 
+* [[ReleaseNote v0.75.0(ja)]] ([[ReleaseNote-v0.75.0(en)]])
 * [[ReleaseNote v0.74.0(ja)]] ([[ReleaseNote-v0.74.0(en)]])
 * [[ReleaseNote v0.73.0(ja)]] ([[ReleaseNote-v0.73.0(en)]])
 * [[ReleaseNote v0.72.0(ja)]] ([[ReleaseNote-v0.72.0(en)]])
