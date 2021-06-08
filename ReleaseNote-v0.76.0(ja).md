@@ -15,6 +15,7 @@
 
 # その他のChangelog
 
+- 古いvrmのTextureImportを修正 [\#1013](https://github.com/vrm-c/UniVRM/pull/1013) ([ousttrue](https://github.com/ousttrue))
 - UniVRM-0.76.0 [\#1012](https://github.com/vrm-c/UniVRM/pull/1012) ([ousttrue](https://github.com/ousttrue))
 - 古いシェーダー名をフォールバック [\#1011](https://github.com/vrm-c/UniVRM/pull/1011) ([ousttrue](https://github.com/ousttrue))
 - Fix/export divided test [\#1010](https://github.com/vrm-c/UniVRM/pull/1010) ([ousttrue](https://github.com/ousttrue))
