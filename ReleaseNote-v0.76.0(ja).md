@@ -5,31 +5,29 @@
 
 [Full Changelog](https://github.com/vrm-c/UniVRM/compare/v0.75.0...v0.76.0)
 
-**Closed issues:**
+# 主な修正
 
 - namespace MeshUtilityがUnityEditor.MeshUtility classと競合する [\#973](https://github.com/vrm-c/UniVRM/issues/973)
-- ボーン回転バックアップ、ボーン回転復旧機能 [\#731](https://github.com/vrm-c/UniVRM/issues/731)
-- Blend shape normals broken after export/import via VRM format [\#415](https://github.com/vrm-c/UniVRM/issues/415)
-- UniVRM0.54以降で BaseColorFactor の Linear 変換が入ったので、過去にエクスポートしたモデルが 白っぽくなったり、黒っぽくなったり、見た目が以前と異なってしまうものがある [\#375](https://github.com/vrm-c/UniVRM/issues/375)
-- MatcapテクスチャがMipmap関連の何かでリムがジャギってしまう問題 [\#49](https://github.com/vrm-c/UniVRM/issues/49)
+- Feature/animation extract [\#998](https://github.com/vrm-c/UniVRM/pull/998) ([ousttrue](https://github.com/ousttrue))
+
+# Shaderの整理
+- remove legacy shaders [\#1004](https://github.com/vrm-c/UniVRM/pull/1004) ([ousttrue](https://github.com/ousttrue))
+- 古いvrmのTextureImportを修正 [\#1013](https://github.com/vrm-c/UniVRM/pull/1013) ([ousttrue](https://github.com/ousttrue))
+- 古いシェーダー名をフォールバック [\#1011](https://github.com/vrm-c/UniVRM/pull/1011) ([ousttrue](https://github.com/ousttrue))
+- fix VRMMaterialTests.ExportTest. Shaders \(vrm/unlitXXX\) are not exists. [\#1009](https://github.com/vrm-c/UniVRM/pull/1009) ([ousttrue](https://github.com/ousttrue))
 
 # その他のChangelog
 
-- 古いvrmのTextureImportを修正 [\#1013](https://github.com/vrm-c/UniVRM/pull/1013) ([ousttrue](https://github.com/ousttrue))
 - UniVRM-0.76.0 [\#1012](https://github.com/vrm-c/UniVRM/pull/1012) ([ousttrue](https://github.com/ousttrue))
-- 古いシェーダー名をフォールバック [\#1011](https://github.com/vrm-c/UniVRM/pull/1011) ([ousttrue](https://github.com/ousttrue))
 - Fix/export divided test [\#1010](https://github.com/vrm-c/UniVRM/pull/1010) ([ousttrue](https://github.com/ousttrue))
-- fix VRMMaterialTests.ExportTest. Shaders \(vrm/unlitXXX\) are not exists. [\#1009](https://github.com/vrm-c/UniVRM/pull/1009) ([ousttrue](https://github.com/ousttrue))
 - glb ローダーで読めるように修正 [\#1008](https://github.com/vrm-c/UniVRM/pull/1008) ([ousttrue](https://github.com/ousttrue))
 - 既存の morphTarget の sparse export を整理して、divided 頂点バッファでも動くようにした [\#1007](https://github.com/vrm-c/UniVRM/pull/1007) ([ousttrue](https://github.com/ousttrue))
 - MeshWithRenderer を MeshExportInfo に統合 [\#1005](https://github.com/vrm-c/UniVRM/pull/1005) ([ousttrue](https://github.com/ousttrue))
-- remove legacy shaders [\#1004](https://github.com/vrm-c/UniVRM/pull/1004) ([ousttrue](https://github.com/ousttrue))
 - Implements vrmc\_materials\_mtoon shader code [\#1003](https://github.com/vrm-c/UniVRM/pull/1003) ([Santarh](https://github.com/Santarh))
 - VertexColorState を格上げ [\#1002](https://github.com/vrm-c/UniVRM/pull/1002) ([ousttrue](https://github.com/ousttrue))
 - move to folder [\#1001](https://github.com/vrm-c/UniVRM/pull/1001) ([ousttrue](https://github.com/ousttrue))
 - Fix/rename mesh exporter [\#1000](https://github.com/vrm-c/UniVRM/pull/1000) ([ousttrue](https://github.com/ousttrue))
 - fix humanoid asset path [\#999](https://github.com/vrm-c/UniVRM/pull/999) ([ousttrue](https://github.com/ousttrue))
-- Feature/animation extract [\#998](https://github.com/vrm-c/UniVRM/pull/998) ([ousttrue](https://github.com/ousttrue))
 - Fix/meshutility namespace [\#997](https://github.com/vrm-c/UniVRM/pull/997) ([ousttrue](https://github.com/ousttrue))
 - Feature10/update spring bone tail spec [\#996](https://github.com/vrm-c/UniVRM/pull/996) ([ousttrue](https://github.com/ousttrue))
 - new m\_colliderList [\#995](https://github.com/vrm-c/UniVRM/pull/995) ([ousttrue](https://github.com/ousttrue))
