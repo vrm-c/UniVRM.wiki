@@ -11,6 +11,8 @@
 - Feature/animation extract [\#998](https://github.com/vrm-c/UniVRM/pull/998) ([ousttrue](https://github.com/ousttrue))
 
 # Shaderの整理
+https://vrm.dev/docs/univrm/shaders/univrm_vrmshaders/
+
 - remove legacy shaders [\#1004](https://github.com/vrm-c/UniVRM/pull/1004) ([ousttrue](https://github.com/ousttrue))
 - 古いvrmのTextureImportを修正 [\#1013](https://github.com/vrm-c/UniVRM/pull/1013) ([ousttrue](https://github.com/ousttrue))
 - 古いシェーダー名をフォールバック [\#1011](https://github.com/vrm-c/UniVRM/pull/1011) ([ousttrue](https://github.com/ousttrue))
