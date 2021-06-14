@@ -7,7 +7,7 @@
 
 # Major Changes
 
-- namespace MeshUtilityがUnityEditor.MeshUtility classと競合する [\#973](https://github.com/vrm-c/UniVRM/issues/973)
+- Namespace MeshUtility conflicts with UnityEditor.MeshUtility [\#973](https://github.com/vrm-c/UniVRM/issues/973)
 - Feature/animation extract [\#998](https://github.com/vrm-c/UniVRM/pull/998) ([ousttrue](https://github.com/ousttrue))
 
 # Reorganized Shader
