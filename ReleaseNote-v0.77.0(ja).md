@@ -5,13 +5,20 @@
 
 [Full Changelog](https://github.com/vrm-c/UniVRM/compare/v0.76.0...v0.77.0)
 
-# 主な修正
+# API更新
 
+- https://vrm.dev/docs/univrm/programming/univrm_api_history/
+- https://vrm.dev/docs/univrm/programming/runtime_import/
+- DisposeOnGameObjectDestroyed を整理する [\#1018](https://github.com/vrm-c/UniVRM/issues/1018)
+- UnityObjectDestoyer 改め RuntimeGltfInstance [\#1021](https://github.com/vrm-c/UniVRM/pull/1021) ([ousttrue](https://github.com/ousttrue))
+
+# MToon
+- MToon 1.0: Backfaces have flipped normals when double sided. [\#1022](https://github.com/vrm-c/UniVRM/issues/1022)
+
+# 主な修正
 
 **Closed issues:**
 
-- MToon 1.0: Backfaces have flipped normals when double sided. [\#1022](https://github.com/vrm-c/UniVRM/issues/1022)
-- DisposeOnGameObjectDestroyed を整理する [\#1018](https://github.com/vrm-c/UniVRM/issues/1018)
 - BaseColor of URP/Lit shader not exported to glb/gltf [\#988](https://github.com/vrm-c/UniVRM/issues/988)
 - Does the importer work with Unity URP? [\#740](https://github.com/vrm-c/UniVRM/issues/740)
 - Using UniVRM with Universal Render Pipeline [\#683](https://github.com/vrm-c/UniVRM/issues/683)
@@ -38,7 +45,6 @@
 - とりあえず Exception 回避 [\#1027](https://github.com/vrm-c/UniVRM/pull/1027) ([ousttrue](https://github.com/ousttrue))
 - Use MToon10 in VRM1.0 implementation. [\#1024](https://github.com/vrm-c/UniVRM/pull/1024) ([Santarh](https://github.com/Santarh))
 - JsonSchema を更新 [\#1023](https://github.com/vrm-c/UniVRM/pull/1023) ([ousttrue](https://github.com/ousttrue))
-- UnityObjectDestoyer 改め RuntimeGltfInstance [\#1021](https://github.com/vrm-c/UniVRM/pull/1021) ([ousttrue](https://github.com/ousttrue))
 - fix mesh == null [\#1020](https://github.com/vrm-c/UniVRM/pull/1020) ([ousttrue](https://github.com/ousttrue))
 - Fix10/nullcheck [\#1019](https://github.com/vrm-c/UniVRM/pull/1019) ([ousttrue](https://github.com/ousttrue))
 - サンプルの動作を確認 [\#1017](https://github.com/vrm-c/UniVRM/pull/1017) ([ousttrue](https://github.com/ousttrue))
