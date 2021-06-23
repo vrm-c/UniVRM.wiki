@@ -1,3 +1,5 @@
+主に、1.0 向けと glb/gltf の ScriptdImporter の改修です。
+
 ## [v0.78.0](https://github.com/vrm-c/UniVRM/tree/v0.78.0) (2021-06-23)
 
 * commit: https://github.com/vrm-c/UniVRM/releases/tag/v0.78.0
@@ -7,6 +9,9 @@
 
 # バグ修正
 - Feature10/fix sparse [\#1049](https://github.com/vrm-c/UniVRM/pull/1049) ([ousttrue](https://github.com/ousttrue))
+
+# Exporter
+- Export 時に default 値の TRS を出力しない [\#1061](https://github.com/vrm-c/UniVRM/pull/1061) ([ousttrue](https://github.com/ousttrue))
 
 # ScriptedImporter(gltf/glb vrm-1)
 - ImporterContext.AnimationClips に External か否かの情報を追加 [\#1050](https://github.com/vrm-c/UniVRM/pull/1050) ([ousttrue](https://github.com/ousttrue))
@@ -23,4 +28,3 @@
 - Allow referencing additional chunks. [\#1065](https://github.com/vrm-c/UniVRM/pull/1065) ([Santarh](https://github.com/Santarh))
 - Add migration code about legacy roughness texture behaviour. [\#1064](https://github.com/vrm-c/UniVRM/pull/1064) ([Santarh](https://github.com/Santarh))
 - Public ITextureDeserializer [\#1063](https://github.com/vrm-c/UniVRM/pull/1063) ([Santarh](https://github.com/Santarh))
-- Export 時に default 値の TRS を出力しない [\#1061](https://github.com/vrm-c/UniVRM/pull/1061) ([ousttrue](https://github.com/ousttrue))
