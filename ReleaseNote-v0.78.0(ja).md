@@ -9,10 +9,9 @@
 
 # バグ修正
 - Feature10/fix sparse [\#1049](https://github.com/vrm-c/UniVRM/pull/1049) ([ousttrue](https://github.com/ousttrue))
-
+- ImporterContext.AnimationClips に External か否かの情報を追加 [\#1050](https://github.com/vrm-c/UniVRM/pull/1050) ([ousttrue](https://github.com/ousttrue))
 
 # その他のChangelog
-
 - fix using [\#1066](https://github.com/vrm-c/UniVRM/pull/1066) ([ousttrue](https://github.com/ousttrue))
 - Allow referencing additional chunks. [\#1065](https://github.com/vrm-c/UniVRM/pull/1065) ([Santarh](https://github.com/Santarh))
 - Add migration code about legacy roughness texture behaviour. [\#1064](https://github.com/vrm-c/UniVRM/pull/1064) ([Santarh](https://github.com/Santarh))
@@ -22,5 +21,4 @@
 - \[1.0\]MetaEditorの復旧 [\#1058](https://github.com/vrm-c/UniVRM/pull/1058) ([ousttrue](https://github.com/ousttrue))
 - Feature10/remap editor [\#1053](https://github.com/vrm-c/UniVRM/pull/1053) ([ousttrue](https://github.com/ousttrue))
 - Feature10/impl firstperson list [\#1052](https://github.com/vrm-c/UniVRM/pull/1052) ([ousttrue](https://github.com/ousttrue))
-- ImporterContext.AnimationClips に External か否かの情報を追加 [\#1050](https://github.com/vrm-c/UniVRM/pull/1050) ([ousttrue](https://github.com/ousttrue))
 - external\_object\_map に null が入っているときがある\(対象を削除したとき\) [\#1047](https://github.com/vrm-c/UniVRM/pull/1047) ([ousttrue](https://github.com/ousttrue))
