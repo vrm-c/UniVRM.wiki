@@ -1,4 +1,4 @@
-The changes in this version mainly focus on v1.0 (under development).
+The changes in this version mainly focus on v1.0 (in development).
 
 ## [v0.78.0](https://github.com/vrm-c/UniVRM/tree/v0.78.0) (2021-06-23)
 
