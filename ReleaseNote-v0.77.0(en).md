@@ -7,8 +7,8 @@
 
 # API Update
 
-- https://vrm.dev/docs/univrm/programming/univrm_api_history/
-- https://vrm.dev/docs/univrm/programming/runtime_import/
+- https://vrm.dev/en/docs/univrm/programming/univrm_api_history/
+- https://vrm.dev/en/docs/univrm/programming/runtime_import/
 - DisposeOnGameObjectDestroyed を整理する [\#1018](https://github.com/vrm-c/UniVRM/issues/1018)
 - UnityObjectDestoyer 改め RuntimeGltfInstance [\#1021](https://github.com/vrm-c/UniVRM/pull/1021) ([ousttrue](https://github.com/ousttrue))
 
