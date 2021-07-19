@@ -7,6 +7,7 @@
 
 **Closed issues:**
 
+- Add properties & Fix the bug in `RuntimeGltfInstance` [\#1109](https://github.com/vrm-c/UniVRM/pull/1109) ([Santarh](https://github.com/Santarh))
 - Make asmdef's `Auto Referenced` `true` . [\#1107](https://github.com/vrm-c/UniVRM/issues/1107)
 - Namespace "VRM" can't be found by any other script. [\#1103](https://github.com/vrm-c/UniVRM/issues/1103)
 - VRChat用に設定したVRoidモデルを再度VRMに変換する時にエラーが出て失敗する [\#1100](https://github.com/vrm-c/UniVRM/issues/1100)
