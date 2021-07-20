@@ -5,7 +5,7 @@
 
 [Full Changelog](https://github.com/vrm-c/UniVRM/compare/v0.78.0...v0.79.0)
 
-このバージョンから `pre release` をやめて通常リリースに戻ります(大きい改修は終わり)。
+このバージョンから `pre release` をやめて通常リリースに戻ります。
 
 # AutoReference
 Autoreference を有効にします。
