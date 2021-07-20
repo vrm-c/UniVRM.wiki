@@ -7,8 +7,9 @@
 
 このバージョンから `pre release` をやめて通常リリースに戻ります(大きい改修は終わり)。
 
-* AutoReference
-不評だったので Autoreference を有効にします。
+# AutoReference
+Autoreference を有効にします。
+
 - Make asmdef's `Auto Referenced` `true` . [\#1107](https://github.com/vrm-c/UniVRM/issues/1107)
 - Namespace "VRM" can't be found by any other script. [\#1103](https://github.com/vrm-c/UniVRM/issues/1103)
 - Make asmdef's auto-referenced true. [\#1108](https://github.com/vrm-c/UniVRM/pull/1108) ([Santarh](https://github.com/Santarh))
