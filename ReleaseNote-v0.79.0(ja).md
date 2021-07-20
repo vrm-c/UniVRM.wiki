@@ -5,32 +5,36 @@
 
 [Full Changelog](https://github.com/vrm-c/UniVRM/compare/v0.78.0...v0.79.0)
 
-**Closed issues:**
+このバージョンから `pre release` をやめて通常リリースに戻ります(大きい改修は終わり)。
 
-- Add properties & Fix the bug in `RuntimeGltfInstance` [\#1109](https://github.com/vrm-c/UniVRM/pull/1109) ([Santarh](https://github.com/Santarh))
+* AutoReference
+不評だったので Autoreference を有効にします。
 - Make asmdef's `Auto Referenced` `true` . [\#1107](https://github.com/vrm-c/UniVRM/issues/1107)
 - Namespace "VRM" can't be found by any other script. [\#1103](https://github.com/vrm-c/UniVRM/issues/1103)
+- Make asmdef's auto-referenced true. [\#1108](https://github.com/vrm-c/UniVRM/pull/1108) ([Santarh](https://github.com/Santarh))
+
+# 1.0
+- \[1.0\] Invalid migration of MToon screen coordinates outline [\#1069](https://github.com/vrm-c/UniVRM/issues/1069)
+- Fix MToon 1.0 functions. [\#1101](https://github.com/vrm-c/UniVRM/pull/1101) ([Santarh](https://github.com/Santarh))
+- \[1.0\] Expression の仕様更新に追随 [\#1092](https://github.com/vrm-c/UniVRM/pull/1092) ([ousttrue](https://github.com/ousttrue))
+- \[1.0\] Fix MToon 1.0 bugs [\#1071](https://github.com/vrm-c/UniVRM/pull/1071) ([Santarh](https://github.com/Santarh))
+
+# その他のChangelog
+
+- Add properties & Fix the bug in `RuntimeGltfInstance` [\#1109](https://github.com/vrm-c/UniVRM/pull/1109) ([Santarh](https://github.com/Santarh))
 - VRChat用に設定したVRoidモデルを再度VRMに変換する時にエラーが出て失敗する [\#1100](https://github.com/vrm-c/UniVRM/issues/1100)
 - Fail to convert, "IndexOutOfRange Exception" critical error [\#1099](https://github.com/vrm-c/UniVRM/issues/1099)
 - UniVRM fails to convert avatar with critical errors.  [\#1098](https://github.com/vrm-c/UniVRM/issues/1098)
 - Extract null extract の挙動 [\#1070](https://github.com/vrm-c/UniVRM/issues/1070)
-- \[1.0\] Invalid migration of MToon screen coordinates outline [\#1069](https://github.com/vrm-c/UniVRM/issues/1069)
 - TRS のデフォルト値をスキップ [\#1059](https://github.com/vrm-c/UniVRM/issues/1059)
 - Minor compatibility issues with Unity 2021.1 [\#1051](https://github.com/vrm-c/UniVRM/issues/1051)
 - Show the warning of color space because UniGLTF supports Linear color space only. [\#1006](https://github.com/vrm-c/UniVRM/issues/1006)
 - Export texture include alpha channel only when needed while exporting glTF. [\#968](https://github.com/vrm-c/UniVRM/issues/968)
 
-# 主な修正
-
-# その他のChangelog
-
-- Make asmdef's auto-referenced true. [\#1108](https://github.com/vrm-c/UniVRM/pull/1108) ([Santarh](https://github.com/Santarh))
 - UnitTestの修正 [\#1106](https://github.com/vrm-c/UniVRM/pull/1106) ([ousttrue](https://github.com/ousttrue))
 - UniVRM-0.79.0 [\#1105](https://github.com/vrm-c/UniVRM/pull/1105) ([ousttrue](https://github.com/ousttrue))
 - EditorTextureSerializer で例外になるテクスチャを事前にエラーメッセージにする [\#1102](https://github.com/vrm-c/UniVRM/pull/1102) ([ousttrue](https://github.com/ousttrue))
-- Fix MToon 1.0 functions. [\#1101](https://github.com/vrm-c/UniVRM/pull/1101) ([Santarh](https://github.com/Santarh))
 - fix MissingReferenceException [\#1095](https://github.com/vrm-c/UniVRM/pull/1095) ([Santarh](https://github.com/Santarh))
-- \[1.0\] Expression の仕様更新に追随 [\#1092](https://github.com/vrm-c/UniVRM/pull/1092) ([ousttrue](https://github.com/ousttrue))
 - Add null check in StringExtension [\#1090](https://github.com/vrm-c/UniVRM/pull/1090) ([Santarh](https://github.com/Santarh))
 - Make public resource fix method [\#1089](https://github.com/vrm-c/UniVRM/pull/1089) ([Santarh](https://github.com/Santarh))
 - Nodeの行列分解時の負のスケールの限定対応 [\#1087](https://github.com/vrm-c/UniVRM/pull/1087) ([ousttrue](https://github.com/ousttrue))
@@ -47,4 +51,3 @@
 - TextureDeserializer can await. [\#1074](https://github.com/vrm-c/UniVRM/pull/1074) ([Santarh](https://github.com/Santarh))
 - Extract/Clear 改修 [\#1073](https://github.com/vrm-c/UniVRM/pull/1073) ([ousttrue](https://github.com/ousttrue))
 - Export textures with alpha channel only if necessary [\#1072](https://github.com/vrm-c/UniVRM/pull/1072) ([Santarh](https://github.com/Santarh))
-- \[1.0\] Fix MToon 1.0 bugs [\#1071](https://github.com/vrm-c/UniVRM/pull/1071) ([Santarh](https://github.com/Santarh))
