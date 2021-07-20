@@ -10,7 +10,7 @@
 ## ToDo:
 
 * [ ] 0.66 ~ 0.79 の変更まとめ
-* [ ] ScriptedImporter と Extract の説明
+* [ ] (GLB, GLTF) ScriptedImporter の導入 と Extract の説明
 
 # AutoReference
 Autoreference を有効にします。
