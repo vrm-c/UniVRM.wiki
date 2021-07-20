@@ -7,6 +7,11 @@
 
 このバージョンから `pre release` をやめて通常リリースに戻ります。
 
+## ToDo:
+
+* [ ] 0.66 ~ 0.79 の変更まとめ
+* [ ] ScriptedImporter と Extract の説明
+
 # AutoReference
 Autoreference を有効にします。
 
