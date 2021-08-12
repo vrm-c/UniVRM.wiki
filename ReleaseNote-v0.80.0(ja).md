@@ -20,6 +20,7 @@
 
 # その他のChangelog
 
+- restore CreateUnityPackageWithBuild [\#1145](https://github.com/vrm-c/UniVRM/pull/1145) ([ousttrue](https://github.com/ousttrue))
 - OnResetClicked [\#1144](https://github.com/vrm-c/UniVRM/pull/1144) ([ousttrue](https://github.com/ousttrue))
 - UniVRM-0.80.0 [\#1143](https://github.com/vrm-c/UniVRM/pull/1143) ([ousttrue](https://github.com/ousttrue))
 - Fix1/expression UI [\#1142](https://github.com/vrm-c/UniVRM/pull/1142) ([ousttrue](https://github.com/ousttrue))
