@@ -18,6 +18,7 @@
 
 # その他のChangelog
 
+- UnityPackage に Samples を含める [\#1159](https://github.com/vrm-c/UniVRM/pull/1159) ([ousttrue](https://github.com/ousttrue))
 - 内部バージョンは維持 UniGLTF/UniGLTFVersion.cs [\#1158](https://github.com/vrm-c/UniVRM/pull/1158) ([ousttrue](https://github.com/ousttrue))
 - サンプルの構成変更 [\#1155](https://github.com/vrm-c/UniVRM/pull/1155) ([ousttrue](https://github.com/ousttrue))
 - Feature1/lookat editor tool [\#1154](https://github.com/vrm-c/UniVRM/pull/1154) ([ousttrue](https://github.com/ousttrue))
