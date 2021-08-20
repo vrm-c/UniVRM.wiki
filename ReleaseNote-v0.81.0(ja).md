@@ -4,7 +4,7 @@ UnityPackage の構成を整理しました。
 * UniVRM(VRM-0.X)
 * VRM(VRM-1.0β)
 
-３つになります。 `UniGLTF_VRMShaders` `UniVRM` の順に２つインストールしてください
+`UniGLTF_VRMShaders` `UniVRM` の順に２つインストールしてください
 
 ## [v0.81.0](https://github.com/vrm-c/UniVRM/tree/v0.81.0) (2021-08-20)
 
