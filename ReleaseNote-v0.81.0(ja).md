@@ -1,4 +1,33 @@
-UnityPackage の構成を整理しました。
+
+
+
+**Stable 安定板**
+
+`v0.81.0` から `unitypackage` が変わりました。
+
+* Install `UniGLTF_VRMShaders` and `UniVRM`
+* For `VRM-1.0Beta`, add `VRM` unitypackage
+
+|              | UniGLTF_VRMShaders                | UniVRM     | VRM1.0       |
+|--------------|-----------------------------------|------------|--------------|
+| for GLTF     | install                           |            |              |
+| for VRM-0.X  | install                           | install    |              |
+| for VRM-1.0β | install                           |            | install      |
+| folder       | Assets/VRMShaders, Assets/UniGLTF | Assets/VRM | Assets/VRM10 |
+
+## 関連情報 (Related Information)
+
+* From `v0.80.0`, Unity minimal version is `Unity-2019.4LTS`[UnityVersion](https://vrm.dev/docs/univrm/install/unity_version/)
+
+* [UniVRMバージョン](https://vrm.dev/docs/univrm/install/univrm_version/) ([UniVRM Version](https://vrm.dev/en/docs/univrm/install/univrm_version/))
+
+* [UniVRMインストール](https://vrm.dev/docs/univrm) ([UniVRM Install](https://vrm.dev/en/docs/univrm))
+
+* [UniVRMアンインストール](https://vrm.dev/docs/univrm/install/univrm_uninstall/) ([UniVRM Uninstall](https://vrm.dev/en/docs/univrm/install/univrm_uninstall/))
+
+* [VRMエクスポート](https://vrm.dev/docs/univrm/export/univrm_export/) ([VRM Export](https://vrm.dev/en/docs/univrm/export/univrm_export/))
+
+# UnityPackage の構成を整理しました
 
 * UniGLTF_VRMShaders
 * UniVRM(VRM-0.X)
