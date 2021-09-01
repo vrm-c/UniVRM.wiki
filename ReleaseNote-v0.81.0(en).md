@@ -12,7 +12,7 @@ UniVRM `v0.81.0`~
 | for VRM-1.0β | install                           |            | install      |
 | folder       | Assets/VRMShaders, Assets/UniGLTF | Assets/VRM | Assets/VRM10 |
 
-## 関連情報 (Related Information)
+## Related Information
 
 * From `v0.80.0`, Unity minimal version is `Unity-2019.4LTS`[UnityVersion](https://vrm.dev/docs/univrm/install/unity_version/)
 
@@ -24,7 +24,7 @@ UniVRM `v0.81.0`~
 
 * [VRMエクスポート](https://vrm.dev/docs/univrm/export/univrm_export/) ([VRM Export](https://vrm.dev/en/docs/univrm/export/univrm_export/))
 
-The structure of UnityPackages has been reorganized as follows:
+## UnityPackage List:
 
 * UniGLTF_VRMShaders
 * UniVRM(VRM-0.X)
