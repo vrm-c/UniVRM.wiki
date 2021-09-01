@@ -9,6 +9,8 @@
 # URP(Universal Render Pipeline)
 URP 向けに Material Import をカスタマイズする機能をはじめました (Experimental)
 
+`TODO:` アプリ開発者向けドキュメント
+
 - Add MaterialGenerator customization point \(for URP\) [\#1177](https://github.com/vrm-c/UniVRM/pull/1177) ([ousttrue](https://github.com/ousttrue))
 
 # [1.0]
