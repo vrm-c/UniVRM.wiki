@@ -1,4 +1,4 @@
-The major changes in this release are for VRM-1.0 and URP support.
+The major changes in this release are for VRM-1.0 and URP support (MaterialGenerator customization).
 
 ## [v0.82.0](https://github.com/vrm-c/UniVRM/tree/v0.82.0) (2021-09-01)
 
