@@ -2,7 +2,7 @@ https://vrm.dev/en
 
 The programming section/sample codes have been moved to:
 
-https://vrm-c.github.io/UniVRM/articles/en/
+https://vrm-c.github.io/UniVRM/en/
 
 ## [v0.83.0](https://github.com/vrm-c/UniVRM/tree/v0.83.0) (2021-09-10)
 
